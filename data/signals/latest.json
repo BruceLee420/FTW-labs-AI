@@ -1,6 +1,6 @@
 {
-  "date": "2026-11-27",
-  "generatedAt": "2026-11-27T19:48:18.208Z",
+  "date": "2026-11-28",
+  "generatedAt": "2026-11-28T18:41:22.881Z",
   "sources": [
     {
       "id": "google_trends_rss:US",
@@ -56,150 +56,57 @@
   },
   "trends": [
     {
-      "title": "broncos vs steelers",
+      "title": "florida–florida state football rivalry",
       "traffic": 100000,
       "trafficLabel": "100000+",
-      "pubDate": "Fri, 27 Nov 2026 11:10:00 -0800",
-      "geo": "CA",
+      "pubDate": "Sat, 28 Nov 2026 10:10:00 -0800",
+      "geo": "US",
       "newsItems": [
         {
-          "title": "When is the Broncos vs. Steelers game?",
-          "url": "https://www.dazn.com/en-CA/news/football/broncos-steelers-nfl-watch-week-12-news-kickoff-time-date-prediction/1i0b5m265beh61ml2b1vejdxje",
-          "source": "DAZN"
+          "title": "Multiple Florida State captains refuse handshakes with Florida at coin toss, raising sportsmanship questions",
+          "url": "https://www.foxnews.com/outkick-sports/multiple-florida-state-captains-refuse-handshakes-florida-coin-toss-raising-sportsmanship-questions",
+          "source": "Fox News"
         },
         {
-          "title": "Broncos Could Add To McCarthy’s Struggles With A Strong Game",
-          "url": "https://ca.sports.yahoo.com/news/broncos-could-add-mccarthy-struggles-142519015.html",
-          "source": "Yahoo"
+          "title": "Gators' snap counts from Florida's 26-10 win at Florida State",
+          "url": "https://247sports.com/college/florida/article/florida-football-gators-snap-counts-win-fsu-jon-sumrall-aaron-philo-regular-season-final--293443770/",
+          "source": "247Sports"
         },
         {
-          "title": "Why you should back Broncos defence to carry team to road win vs. Steelers",
-          "url": "https://www.sportsnet.ca/nfl/video/why-you-should-back-broncos-defence-to-carry-team-to-road-win-vs-steelers/",
-          "source": "Sportsnet.ca"
-        }
-      ],
-      "trademarkRisk": "high",
-      "podRelevance": 0,
-      "printable": false,
-      "reasons": [
-        "Contains \"vs\" — commonly a protected mark or event name."
-      ]
-    },
-    {
-      "title": "bom radar melbourne",
-      "traffic": 20000,
-      "trafficLabel": "20000+",
-      "pubDate": "Fri, 27 Nov 2026 11:10:00 -0800",
-      "geo": "AU",
-      "newsItems": [
-        {
-          "title": "Wild weekend of storms caps off wettest ever El Niño spring",
-          "url": "https://www.abc.net.au/news/2026-11-28/australia-wild-weekend-weather-caps-off-wettest-el-nino-spring/107435544",
-          "source": "ABC News & Headlines – Australian Broadcasting Corporation"
-        },
-        {
-          "title": "Heatwaves, floods, fires and rain: weekend of weather extremes expected across Australia",
-          "url": "https://www.theguardian.com/world/2026/nov/27/heatwaves-floods-fires-and-rain-weekend-of-extreme-weather-expected-across-australia",
-          "source": "The Guardian"
-        },
-        {
-          "title": "‘Intense’: Storms, wild winds to lash Aust",
-          "url": "https://www.theaustralian.com.au/breaking-news/severe-storms-and-100mm-rain-to-batter-australias-east-coast-across-the-weekend/news-story/3e8a3c5168270529a9755013f58173a0",
-          "source": "The Australian"
+          "title": "FSU football's season ends in a miserable 26-10 loss to Florida",
+          "url": "https://www.tallahassee.com/story/sports/college/fsu/football/2026/11/27/florida-state-seminoles-football-florida-highlights-takeaways/92918408007/",
+          "source": "Tallahassee Democrat"
         }
       ],
       "trademarkRisk": "medium",
-      "podRelevance": 0,
+      "podRelevance": 0.1,
       "printable": false,
       "reasons": [
-        "Short proper-noun query — likely a person or brand (likeness/name rights).",
-        "Mainstream news coverage — event-driven, not a durable merch niche.",
-        "Reads as news/current affairs (\"weather\") rather than an aesthetic."
+        "Contains \"season\" — commonly a protected mark or event name.",
+        "Mainstream news coverage — event-driven, not a durable merch niche."
       ]
     },
     {
-      "title": "nottm forest vs chelsea",
-      "traffic": 10000,
-      "trafficLabel": "10000+",
-      "pubDate": "Fri, 27 Nov 2026 11:00:00 -0800",
-      "geo": "US",
-      "newsItems": [
-        {
-          "title": "Nottingham Forest vs Chelsea LIVE: Premier League score, lineups, commentary & updates",
-          "url": "https://www.bbc.com/sport/football/live/cme3d91zygp8t",
-          "source": "BBC"
-        },
-        {
-          "title": "Nottingham Forest vs. Chelsea LIVE: Premier League score, updates and commentary",
-          "url": "https://www.espn.com/soccer/story/_/id/50612653/nottingham-forest-chelsea-live-premier-league-updates",
-          "source": "ESPN"
-        },
-        {
-          "title": "Chavarria: We're going to treat it like it's the last game we play | News | Official Site",
-          "url": "https://www.chelseafc.com/en/news/article/chavarria-were-going-to-treat-it-like-its-the-last-game-we-play",
-          "source": "Chelsea Football Club"
-        }
-      ],
-      "trademarkRisk": "high",
-      "podRelevance": 0.35,
-      "printable": false,
-      "reasons": [
-        "Coverage from espn.com — league/studio/label IP very likely.",
-        "Mainstream news coverage — event-driven, not a durable merch niche.",
-        "Matches print-on-demand vocabulary (\"forest\")."
-      ]
-    },
-    {
-      "title": "tim tawa",
+      "title": "ucf vs colorado",
       "traffic": 5000,
       "trafficLabel": "5000+",
-      "pubDate": "Fri, 27 Nov 2026 10:40:00 -0800",
+      "pubDate": "Sat, 28 Nov 2026 10:00:00 -0800",
       "geo": "US",
       "newsItems": [
         {
-          "title": "C Davis -- 2021 No. 1 pick -- headed to Arizona; Bucs get utility man Tawa (source)",
-          "url": "https://www.mlb.com/news/henry-davis-traded-to-d-backs-for-tim-tawa",
-          "source": "MLB.com"
+          "title": "CU Buffs vs. UCF football: How to watch, keys to the game, odds, staff predictions",
+          "url": "https://www.denverpost.com/2026/11/27/cu-buffs-ucf-football-2026-tv-predictions/",
+          "source": "The Denver Post"
         },
         {
-          "title": "Pirates reportedly trading former first-overall pick Henry Davis to Arizona",
-          "url": "https://www.cbsnews.com/pittsburgh/news/pirates-trading-henry-davis-to-arizona/",
-          "source": "CBS News"
-        },
-        {
-          "title": "Diamondbacks make trade, acquire former No. 1 overall pick from Pirates",
-          "url": "https://sports.yahoo.com/mlb/articles/diamondbacks-trade-acquire-former-no-185156464.html",
-          "source": "Yahoo Sports"
-        }
-      ],
-      "trademarkRisk": "high",
-      "podRelevance": 0,
-      "printable": false,
-      "reasons": [
-        "Coverage from mlb.com — league/studio/label IP very likely."
-      ]
-    },
-    {
-      "title": "app state vs south alabama",
-      "traffic": 2000,
-      "trafficLabel": "2000+",
-      "pubDate": "Fri, 27 Nov 2026 11:10:00 -0800",
-      "geo": "US",
-      "newsItems": [
-        {
-          "title": "App State vs South Alabama Prediction, Pick, College Football Odds for Friday, Nov. 27",
-          "url": "https://sports.yahoo.com/betting/articles/app-state-vs-south-alabama-120123925.html",
+          "title": "Colorado Buffaloes vs. UCF Knights Final Prediction",
+          "url": "https://sports.yahoo.com/college-football/articles/colorado-buffaloes-vs-ucf-knights-135500035.html",
           "source": "Yahoo Sports"
         },
         {
-          "title": "Scouting report: What you need to know for South Alabama’s game vs. Appalachian State",
-          "url": "https://www.al.com/sports/2026/11/scouting-report-what-you-need-to-know-for-south-alabamas-game-vs-appalachian-state.html",
-          "source": "AL.com"
-        },
-        {
-          "title": "Mountaineers aim to conquer Jaguars’ territory in season finale",
-          "url": "https://theappalachianonline.com/mountaineers-aim-to-conquer-jaguars-territory-in-season-finale/",
-          "source": "The Appalachian Online"
+          "title": "Where to watch UCF vs Colorado today: Time, TV channel for Week 13",
+          "url": "https://www.coloradoan.com/story/sports/college/2026/11/28/ucf-colorado-channel-today-time-tv-schedule-streaming-info/92946645007/",
+          "source": "The Coloradoan"
         }
       ],
       "trademarkRisk": "high",
@@ -210,116 +117,208 @@
       ]
     },
     {
-      "title": "levante - racing de santander",
+      "title": "retirement",
       "traffic": 2000,
       "trafficLabel": "2000+",
-      "pubDate": "Fri, 27 Nov 2026 11:10:00 -0800",
+      "pubDate": "Sat, 28 Nov 2026 10:20:00 -0800",
       "geo": "US",
       "newsItems": [
         {
-          "title": "Levante - Racing en directo: LaLiga EA Sports hoy en vivo",
-          "url": "https://as.com/futbol/primera/levante-racing-en-directo-laliga-ea-sports-hoy-en-vivo-f202611-d/",
-          "source": "Diario AS"
+          "title": "6 Retirement Expenses Nobody Warns You About",
+          "url": "https://www.moneylion.com/trending/money/big-retirement-expenses-nobody-warns-too-late",
+          "source": "MoneyLion"
         },
         {
-          "title": "Demasiada rabia como para caer en la frustración",
-          "url": "https://www.superdeporte.es/levante-ud/2026/11/27/rabia-caer-frustracion-136886094.html",
-          "source": "Superdeporte"
+          "title": "The Retirement Expense That Could Cost $129,575 a Year (And Medicare May Not Cover)",
+          "url": "https://midmichigannow.com/newsletter-daily/retirement-expense-medicare-may-not-cover",
+          "source": "WSMH"
         },
         {
-          "title": "La previa: Levante UD-Real Racing Club",
-          "url": "https://www.levanteud.com/noticias/la-previa-levante-ud-real-racing-club",
-          "source": "Levante UD | Web Oficial"
+          "title": "He'll Get a Brain Scan at 61 to Brace for Alzheimer's. An Early Warning in His Records Could Get His LTC Insurance Declined, Leaving Him Facing $129,575 a Year for a Nursing Home",
+          "url": "https://247wallst.com/personal-finance/2026/11/22/hell-get-a-brain-scan-at-61-to-brace-for-alzheimers-an-early-warning-in-his-records-could-get-his-ltc-insurance-declined-leaving-him-facing-129575-a-year-for-a-nursing-home/",
+          "source": "24/7 Wall St."
         }
       ],
-      "trademarkRisk": "low",
+      "trademarkRisk": "medium",
       "podRelevance": 0.25,
       "printable": false,
-      "reasons": []
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
     },
     {
-      "title": "panthers vs capitals",
+      "title": "kansas state vs iowa state",
       "traffic": 2000,
       "trafficLabel": "2000+",
-      "pubDate": "Fri, 27 Nov 2026 11:10:00 -0800",
+      "pubDate": "Sat, 28 Nov 2026 10:10:00 -0800",
       "geo": "US",
       "newsItems": [
         {
-          "title": "Caps Power Play Quietly Surging",
-          "url": "https://www.nhl.com/capitals/news/caps-power-play-quietly-surging",
-          "source": "NHL.com"
+          "title": "How to watch Iowa State vs Kansas State football on Saturday, time, TV",
+          "url": "https://www.desmoinesregister.com/story/sports/college/iowa-state/football/2026/11/28/iowa-state-football-kansas-state-k-state-where-to-watch-tv-channel/92942499007/",
+          "source": "The Des Moines Register"
         },
         {
-          "title": "How to watch Panthers vs. Capitals: TV channel and streaming options for November 27 - The Athletic",
-          "url": "https://www.nytimes.com/athletic/7816340/2026/11/27/panthers-vs-capitals-stream-how-to-watch-nov-27/",
-          "source": "The New York Times"
+          "title": "Kansas State at Iowa State: 2026 Game 12",
+          "url": "https://sports.yahoo.com/college-football/articles/kansas-state-iowa-state-2026-180000490.html",
+          "source": "Yahoo Sports"
         },
         {
-          "title": "Florida visits Washington in Eastern Conference action",
-          "url": "https://apnews.com/article/florida-panthers-washington-capitals-florida-a0077350d73c4950a8a1f5ee0e8d251b",
-          "source": "AP News"
+          "title": "Iowa State football vs. Kansas State: Score updates and highlights from Senior Day",
+          "url": "https://www.kcci.com/article/iowa-state-kansas-state-football-farmageddon-score-updates-highlights/74554510",
+          "source": "KCCI"
         }
       ],
       "trademarkRisk": "high",
       "podRelevance": 0,
       "printable": false,
       "reasons": [
-        "Coverage from nhl.com — league/studio/label IP very likely.",
-        "Mainstream news coverage — event-driven, not a durable merch niche."
+        "Contains \"vs\" — commonly a protected mark or event name."
       ]
     },
     {
-      "title": "canucks vs flyers",
+      "title": "england vs new zealand",
       "traffic": 2000,
       "trafficLabel": "2000+",
-      "pubDate": "Fri, 27 Nov 2026 11:10:00 -0800",
-      "geo": "US",
+      "pubDate": "Sat, 28 Nov 2026 08:10:00 -0800",
+      "geo": "AU",
       "newsItems": [
         {
-          "title": "Matvei Michkov Suspended by Flyers For Canucks Game, Latest NHL Rumors Amid Trade Buzz",
-          "url": "https://bleacherreport.com/articles/25538099-matvei-michkov-suspended-flyers-canucks-game-latest-nhl-rumors-amid-trade-buzz",
-          "source": "Bleacher Report"
+          "title": "England vs New Zealand LIVE: Nations Championship 2026 - latest score, live text, radio commentary, lineups",
+          "url": "https://www.bbc.com/sport/rugby-union/live/cqgm38rjnej2t",
+          "source": "BBC"
         },
         {
-          "title": "Flyers’ Matvei Michkov scratched vs. Canucks due to internal team matter",
-          "url": "https://www.nytimes.com/athletic/7817096/2026/11/27/flyers-matvei-michkov-scratched-team-violation/",
-          "source": "The New York Times"
+          "title": "England vs New Zealand LIVE: Latest updates, score, commentary from Twickenham",
+          "url": "https://www.espn.com.au/rugby/story/_/id/50620321/england-new-zealand-rugby-live-latest-updates-score",
+          "source": "ESPN"
         },
         {
-          "title": "Flyers’ Michkov removed from Canucks game over ‘internal team matter’",
-          "url": "https://www.tsn.ca/nhl/article/flyers-michkov-out-of-canucks-game-over-internal-team-matter/",
-          "source": "TSN"
+          "title": "England target historic All Blacks treble after finally clicking into gear",
+          "url": "https://www.theguardian.com/sport/2026/nov/27/england-target-historic-all-blacks-treble-after-finally-clicking-into-gear",
+          "source": "The Guardian"
         }
       ],
       "trademarkRisk": "high",
       "podRelevance": 0,
       "printable": false,
       "reasons": [
-        "Coverage from bleacherreport.com — league/studio/label IP very likely.",
+        "Contains \"vs\" — commonly a protected mark or event name.",
         "Mainstream news coverage — event-driven, not a durable merch niche."
       ]
     },
     {
-      "title": "russia",
+      "title": "wrexham vs portsmouth",
       "traffic": 2000,
       "trafficLabel": "2000+",
-      "pubDate": "Fri, 27 Nov 2026 11:10:00 -0800",
+      "pubDate": "Sat, 28 Nov 2026 07:10:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "Ryan Reynolds pays tribute as key assistant behind Wrexham's rise announces exit",
+          "url": "https://www.espn.com/soccer/story/_/id/50603679/wrexham-ryan-reynolds-rob-mcelhenney-assistant-manager",
+          "source": "ESPN"
+        },
+        {
+          "title": "Wrexham news: Sky still the limit for Red Dragons - Steve Parkin",
+          "url": "https://www.bbc.com/sport/football/articles/cx7v21l9mgpzo",
+          "source": "BBC"
+        },
+        {
+          "title": "An awful job offer, beating ‘p***-poor’ Arsenal and history at Wrexham: Steve Parkin signs off - The Athletic",
+          "url": "https://www.nytimes.com/athletic/7808925/2026/11/26/wrexham-parkin-steps-down-assistant/",
+          "source": "The New York Times"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Coverage from espn.com — league/studio/label IP very likely.",
+        "Mainstream news coverage — event-driven, not a durable merch niche."
+      ]
+    },
+    {
+      "title": "coastal carolina vs james madison",
+      "traffic": 1000,
+      "trafficLabel": "1000+",
+      "pubDate": "Sat, 28 Nov 2026 10:10:00 -0800",
+      "geo": "US",
+      "newsItems": [
+        {
+          "title": "How to watch Coastal Carolina vs James Madison: Live stream NCAA College Football, TV channel",
+          "url": "https://sports.yahoo.com/college-football/articles/watch-coastal-carolina-vs-james-175500520.html",
+          "source": "Yahoo Sports"
+        },
+        {
+          "title": "Ryan Beard, Coastal Carolina football embracing opportunity in season finale at JMU",
+          "url": "https://www.dnronline.com/sports/level/college/james_madison_university/ryan-beard-coastal-carolina-football-embracing-opportunity-in-season-finale-at-jmu/article_24ef76d7-8270-509f-8625-4916ab213fdd.html",
+          "source": "Daily News-Record"
+        },
+        {
+          "title": "CCU has quarterback intrigue entering season finale at James Madison",
+          "url": "https://www.myhorrynews.com/sports/college/ccu-has-quarterback-intrigue-entering-season-finale-at-james-madison/article_5653fa91-18cc-4139-baf0-e872077fb625.html",
+          "source": "MyHorryNews.com"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Contains \"vs\" — commonly a protected mark or event name."
+      ]
+    },
+    {
+      "title": "grambling st vs southern u",
+      "traffic": 1000,
+      "trafficLabel": "1000+",
+      "pubDate": "Sat, 28 Nov 2026 10:10:00 -0800",
+      "geo": "US",
+      "newsItems": [
+        {
+          "title": "Bayou Classic TV broadcast changes due to Macy's parade postponement",
+          "url": "https://www.wwltv.com/article/sports/local-sports/bayou-classic-tv-broadcast-changes-due-to-macys-parade-postponement/289-4702ae29-122c-41d2-9a86-10e0fa300939",
+          "source": "WWLTV.com"
+        },
+        {
+          "title": "Bayou Classic returns Saturday for its 53rd year",
+          "url": "https://sports.yahoo.com/college-football/articles/bayou-classic-returns-saturday-53rd-170000353.html",
+          "source": "Yahoo Sports"
+        },
+        {
+          "title": "NOPD warns against unauthorized rideshare drivers during Bayou Classic weekend",
+          "url": "https://www.wdsu.com/article/nopd-warns-against-unauthorized-rideshare-drivers-during-bayou-classic-weekend/74552784",
+          "source": "WDSU"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Contains \"vs\" — commonly a protected mark or event name."
+      ]
+    },
+    {
+      "title": "uk championship",
+      "traffic": 1000,
+      "trafficLabel": "1000+",
+      "pubDate": "Sat, 28 Nov 2026 10:20:00 -0800",
       "geo": "GB",
       "newsItems": [
         {
-          "title": "‘Mass-casualty event’ in Europe possible amid rise in Russian sabotage, says thinktank",
-          "url": "https://www.theguardian.com/world/2026/nov/27/mass-casualty-event-europe-possible-russian-sabotage-says-thinktank",
-          "source": "The Guardian"
+          "title": "Watch: UK Championship - Defending champion Selby advances; Williams & Maguire in decider",
+          "url": "https://www.bbc.co.uk/sport/snooker/live/c6j9m09x8dy2t",
+          "source": "BBC"
         },
         {
-          "title": "Russia’s sabotage attacks on Europe grow in number and complexity",
-          "url": "https://www.thetimes.com/uk/defence/article/russia-sabotage-attacks-europe-grow-number-complexity-bnh0r3k78",
-          "source": "The Times"
+          "title": "Lisowski Sets Up O'Sullivan Clash",
+          "url": "https://www.wst.tv/news/2026/november/26/Lisowski-Sets-Up-O-Sullivan-Clash/",
+          "source": "World Snooker Tour"
         },
         {
-          "title": "Alleged Russia-directed sabotage in Europe risks mass-casualty event, think tank warns",
-          "url": "https://www.cnn.com/2026/11/26/europe/russias-europe-ukraine-iiss-report-intl-hnk-ml",
-          "source": "CNN"
+          "title": "UK Championship predictions, odds and snooker betting tips: Wizard of Wishaw a magic bet",
+          "url": "https://www.racingpost.com/sport/snooker-tips/uk-championship-predictions-odds-and-snooker-betting-tips-aatLd2T1lWpc/",
+          "source": "Racing Post"
         }
       ],
       "trademarkRisk": "medium",
@@ -331,58 +330,636 @@
       ]
     },
     {
-      "title": "nottm forest vs chelsea",
-      "traffic": 2000,
-      "trafficLabel": "2000+",
-      "pubDate": "Fri, 27 Nov 2026 11:10:00 -0800",
+      "title": "la earthquake",
+      "traffic": 1000,
+      "trafficLabel": "1000+",
+      "pubDate": "Sat, 28 Nov 2026 09:50:00 -0800",
       "geo": "CA",
       "newsItems": [
         {
-          "title": "Nottingham Forest vs. Chelsea: Former Blues eye win | DAZN News Canada",
-          "url": "https://www.dazn.com/en-CA/news/soccer/nottingham-forest-chelsea-premier-league-preview-liam-delap/18unq4cb9wo4019qluuyoe80nj",
-          "source": "DAZN"
+          "title": "Preliminary 5.0 earthquake rattles Manhattan Beach: USGS",
+          "url": "https://www.nbclosangeles.com/news/local/earthquake-rattles-manhattan-beach/3975678/",
+          "source": "NBC Los Angeles"
         },
         {
-          "title": "Nottingham Forest vs Chelsea LIVE: Premier League score, lineups, commentary & updates",
-          "url": "https://www.bbc.com/sport/football/live/cme3d91zygp8t",
+          "title": "A 4.7 magnitude earthquake rattles Southern California",
+          "url": "https://www.latimes.com/california/story/2026-11-28/la-me-quake-so-cal",
+          "source": "Los Angeles Times"
+        },
+        {
+          "title": "Earthquake Impacts Rose Bowl Ahead of USC vs. UCLA Rivalry Game in Los Angeles",
+          "url": "https://bleacherreport.com/articles/25538459-earthquake-impacts-rose-bowl-ahead-usc-vs-ucla-rivalry-game-los-angeles",
+          "source": "Bleacher Report"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Coverage from bleacherreport.com — league/studio/label IP very likely.",
+        "Reads as news/current affairs (\"earthquake\") rather than an aesthetic."
+      ]
+    },
+    {
+      "title": "tua tagovailoa",
+      "traffic": 500,
+      "trafficLabel": "500+",
+      "pubDate": "Sat, 28 Nov 2026 10:20:00 -0800",
+      "geo": "US",
+      "newsItems": [
+        {
+          "title": "Atlanta Falcons: List of offensive free agents in 2027",
+          "url": "https://thefalconswire.usatoday.com/picture-gallery/sports/nfl/falcons/2026/11/28/atlanta-falcons-offensive-free-agents/92994105007/",
+          "source": "Falcons Wire"
+        },
+        {
+          "title": "Steelers, fueled by jabs over Aaron Rodgers drama, 'come together' to rout Broncos",
+          "url": "https://www.espn.com/nfl/story/_/id/50618077/steelers-fueled-jabs-aaron-rodgers-drama-rout-broncos",
+          "source": "ESPN"
+        },
+        {
+          "title": "Bo Nix: I saw Jalen Ramsey, just didn’t throw it high enough over his head on interception",
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bo-nix-i-saw-jalen-ramsey-just-didnt-throw-it-high-enough-over-his-head-on-interception",
+          "source": "NBC Sports"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Coverage from espn.com — league/studio/label IP very likely.",
+        "Mainstream news coverage — event-driven, not a durable merch niche."
+      ]
+    },
+    {
+      "title": "sam houston vs fiu",
+      "traffic": 500,
+      "trafficLabel": "500+",
+      "pubDate": "Sat, 28 Nov 2026 10:10:00 -0800",
+      "geo": "US",
+      "newsItems": [
+        {
+          "title": "(NCAAF WEEK) Florida International vs Sam Houston live score update: Football (Nov 28, 2026)",
+          "url": "https://www.tallahatchienews.ms/node/482198",
+          "source": "tallahatchienews.ms"
+        },
+        {
+          "title": "FIU seeks positive finish at Pitbull Stadium in 2026",
+          "url": "https://www.miamiherald.com/sports/college/conference-usa/florida-international-university/article318257415.html",
+          "source": "Miami Herald"
+        },
+        {
+          "title": "Sam Houston State vs. Florida International prediction favors Panthers in Week 13, 2026",
+          "url": "https://www.dimers.com/cfb/news/sam-houston-state-vs-florida-international-prediction-11-28-2026-ac",
+          "source": "Dimers"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Contains \"vs\" — commonly a protected mark or event name."
+      ]
+    },
+    {
+      "title": "cam roigard",
+      "traffic": 500,
+      "trafficLabel": "500+",
+      "pubDate": "Sat, 28 Nov 2026 10:20:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "Roigard brilliance sees All Blacks increase lead",
+          "url": "https://www.nzherald.co.nz/sport/rugby/all-blacks/all-blacks-v-england-live-updates-from-the-nations-championship-test-at-twickenham/ZSE546HNJJGHTKZBKVIWFZEBFE/",
+          "source": "NZ Herald"
+        },
+        {
+          "title": "All Blacks Name Team for Nations Championship Third-Place Playoff",
+          "url": "https://www.allblacks.com/news/all-blacks/all-blacks-name-team-for-nations-championship-third-place-playoff",
+          "source": "All Blacks"
+        },
+        {
+          "title": "Why the All Blacks made surprise call to start Leicester Fainga’anuku at No 13 against England",
+          "url": "https://www.stuff.co.nz/sport/361064276/why-all-blacks-made-surprise-call-start-leicester-faingaanuku-no-13-against-england",
+          "source": "Stuff"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Contains \"playoff\" — commonly a protected mark or event name."
+      ]
+    },
+    {
+      "title": "marcus smith",
+      "traffic": 500,
+      "trafficLabel": "500+",
+      "pubDate": "Sat, 28 Nov 2026 10:00:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "Snubbed Marcus Smith reveals his dream of swapping nations",
+          "url": "https://www.ruck.co.uk/england-rugby-news/marcus-smith-england-rugby-switch-nations-philippines",
+          "source": "Ruck.co.uk"
+        },
+        {
+          "title": "Marcus Smith Eyes Philippines Switch Amid French Club Interest",
+          "url": "https://demokratis.co.id/en/marcus-smith-philippines-switch",
+          "source": "Demokratis.co.id"
+        },
+        {
+          "title": "Marcus Smith transfer latest: England star could follow in Jonny Wilkinson's footsteps",
+          "url": "https://www.ruck.co.uk/england-rugby-news/marcus-smith-transfer-latest-jonny-wilkinson",
+          "source": "Ruck.co.uk"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "starmer smith",
+      "traffic": 500,
+      "trafficLabel": "500+",
+      "pubDate": "Sat, 28 Nov 2026 10:00:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "Nigel Starmer-Smith: Former England international and commentator dies aged 81",
+          "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c6rrg20xdq2vo",
           "source": "BBC"
         },
         {
-          "title": "Liam Delap has a chance to show Chelsea what they're missing when they travel to Nottingham Forest",
-          "url": "https://www.skysports.com/football/news/13615913/liam-delap-has-a-chance-to-show-chelsea-what-theyre-missing-when-they-travel-to-nottingham-forest",
+          "title": "Nigel Starmer-Smith obituary",
+          "url": "https://www.theguardian.com/sport/2026/nov/27/nigel-starmer-smith-obituary",
+          "source": "The Guardian"
+        },
+        {
+          "title": "Iconic BBC sports commentator dies aged 81 after 11-year health battle",
+          "url": "https://www.oxfordmail.co.uk/news/26769235.iconic-bbc-sports-commentator-dies-aged-81-11-year-battle/",
+          "source": "Oxford Mail"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights).",
+        "Mainstream news coverage — event-driven, not a durable merch niche.",
+        "Reads as news/current affairs (\"obituary\") rather than an aesthetic."
+      ]
+    },
+    {
+      "title": "canada border",
+      "traffic": 500,
+      "trafficLabel": "500+",
+      "pubDate": "Sat, 28 Nov 2026 10:20:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "Canada To Change Border Entry Rules for Thousands of Americans In Days",
+          "url": "https://www.newsweek.com/canada-change-border-entry-rules-americans-12775451",
+          "source": "Newsweek"
+        },
+        {
+          "title": "Canada new border entry laws, modeled after CBP, to go into effect in December",
+          "url": "https://thehill.com/policy/international/6246114-new-canadian-border-rules-cbp/",
+          "source": "The Hill"
+        },
+        {
+          "title": "Canada is scrapping its C$30 remote-border permit. What 11,000 travelers, mostly Americans, must do instea",
+          "url": "https://m.economictimes.com/world/us/canada-is-scrapping-its-c30-remote-border-permit-what-11000-travelers-mostly-americans-must-do-instead/articleshow/136251632.cms",
+          "source": "The Economic Times"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "earthquake",
+      "traffic": 500,
+      "trafficLabel": "500+",
+      "pubDate": "Sat, 28 Nov 2026 09:50:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "A 6.7 magnitude earthquake strikes near Yelizovo in the Kamchatka Peninsula of eastern Russia",
+          "url": "https://www.voiceofemirates.com/en/news/2026/11/28/a-6-7-magnitude-earthquake-strikes-near-yelizovo-in-the-kamchatka-peninsula-of-eastern-russia/",
+          "source": "صوت الإمارات"
+        },
+        {
+          "title": "Magnitude 6.7 quake strikes 188 km beneath Kamchatka; no tsunami expected",
+          "url": "https://mlq.ai/news/magnitude-67-quake-strikes-188-km-beneath-kamchatka-no-tsunami-expected/",
+          "source": "MLQ.ai"
+        },
+        {
+          "title": "Magnitude 6.2 earthquake strikes Russia’s Kamchatka Peninsula",
+          "url": "https://www.aa.com.tr/en/world/magnitude-62-earthquake-strikes-russia-s-kamchatka-peninsula/4141551",
+          "source": "Anadolu Ajansı"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.1,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights).",
+        "Reads as news/current affairs (\"earthquake\") rather than an aesthetic."
+      ]
+    },
+    {
+      "title": "ipswich town vs aston villa",
+      "traffic": 500,
+      "trafficLabel": "500+",
+      "pubDate": "Sat, 28 Nov 2026 09:20:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "Match Summary",
+          "url": "https://www.bbc.com/sport/football/live/cmz9823qpznet?page=4",
+          "source": "BBC"
+        },
+        {
+          "title": "Watch Ipswich Town vs Aston Villa live today: Who is broadcasting the match on TV and via live stream?",
+          "url": "https://www.goal.com/en-au/news/live-stream-online-tv-where-to-watch-ipswich-town-v-aston-villa/bltc6770b1053fe26f7",
+          "source": "Goal.com"
+        },
+        {
+          "title": "Why Alysson holds the key to prolonging Unai Emery streak in Ipswich vs Aston Villa",
+          "url": "https://sports.yahoo.com/articles/why-alysson-holds-key-prolonging-121641626.html",
+          "source": "Yahoo Sports"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Contains \"vs\" — commonly a protected mark or event name.",
+        "Mainstream news coverage — event-driven, not a durable merch niche."
+      ]
+    },
+    {
+      "title": "west ham vs stoke city",
+      "traffic": 500,
+      "trafficLabel": "500+",
+      "pubDate": "Sat, 28 Nov 2026 07:10:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "West Ham United 1-0 Stoke City: Scott Parker earns first win as Hammers boss",
+          "url": "https://www.bbc.com/sport/football/live/cj20qn30ke1nt",
+          "source": "BBC"
+        },
+        {
+          "title": "West Ham 1-0 Stoke: Konstantinos Mavropanos scores winner as Scott Parker gets first win as Hammers boss despite Jarrod Bowen injury | Football News",
+          "url": "https://www.skysports.com/football/news/13616469/west-ham-1-0-stoke-konstantinos-mavropanos-scores-winner-as-scott-parker-gets-first-win-as-hammers-boss-despite-jarrod-bowen-injury",
+          "source": "Sky Sports"
+        },
+        {
+          "title": "Match Preview: West Ham v Stoke",
+          "url": "https://www.westhamtillidie.com/posts/match-preview-west-ham-v-stoke-af83bd19-3a13-450f-b182-0f0985a6f118",
+          "source": "West Ham Till I Die"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Coverage from skysports.com — league/studio/label IP very likely.",
+        "Mainstream news coverage — event-driven, not a durable merch niche."
+      ]
+    },
+    {
+      "title": "nm state vs middle tenn.",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Sat, 28 Nov 2026 10:20:00 -0800",
+      "geo": "US",
+      "newsItems": [
+        {
+          "title": "MTSU vs. New Mexico State live updates from college football Week 13 game",
+          "url": "https://sports.yahoo.com/college-football/articles/mtsu-vs-mexico-state-live-160030837.html",
+          "source": "Yahoo Sports"
+        },
+        {
+          "title": "New Mexico State vs Middle Tennessee Prediction, Picks & Odds | 28 Nov 2026",
+          "url": "https://www.sportsgambler.com/betting-tips/ncaaf/new-mexico-state-vs-middle-tennessee-blue-raiders-prediction-odds-2026-11-28/",
+          "source": "Sportsgambler"
+        },
+        {
+          "title": "James Jones chases rushing history as NM State closes season at Middle Tennessee",
+          "url": "https://www.organmountainnews.com/nm-state-middle-tennessee-football-season-finale-2026/",
+          "source": "Organ Mountain News"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Contains \"vs\" — commonly a protected mark or event name."
+      ]
+    },
+    {
+      "title": "nolan james jr",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Sat, 28 Nov 2026 10:10:00 -0800",
+      "geo": "US",
+      "newsItems": [
+        {
+          "title": "Notre Dame Has an All-Purpose Star in Running Back Nolan James Jr.",
+          "url": "https://www.si.com/college/notredame/football/notre-dame-running-back-nolan-james-jr-all-purpose-star",
+          "source": "Sports Illustrated"
+        },
+        {
+          "title": "RB Nolan James Jr. keeps proving his value to Notre Dame's offense",
+          "url": "https://www.on3.com/teams/notre-dame-fighting-irish/news/rb-nolan-james-jr-keeps-proving-his-value-to-notre-dames-offense/",
+          "source": "On3"
+        },
+        {
+          "title": "Nolan James Jr. Looking to Stay Hot in Regular Season Finale - College Football News | Fantasy CFB",
+          "url": "https://www.rotoballer.com/player-news/nolan-james-jr-looking-to-stay-hot-in-regular-season-finale/2002872",
+          "source": "RotoBaller"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Contains \"season\" — commonly a protected mark or event name."
+      ]
+    },
+    {
+      "title": "jamie george",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Sat, 28 Nov 2026 10:20:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "England vs New Zealand LIVE: Nations Championship 2026 - latest score, live text, radio commentary, lineups",
+          "url": "https://www.bbc.co.uk/sport/rugby-union/live/cqgm38rjnej2t",
+          "source": "BBC"
+        },
+        {
+          "title": "England target historic All Blacks treble after finally clicking into gear",
+          "url": "https://www.theguardian.com/sport/2026/nov/27/england-target-historic-all-blacks-treble-after-finally-clicking-into-gear",
+          "source": "The Guardian"
+        },
+        {
+          "title": "England primed to put All Blacks to the sword again in Nations Championship",
+          "url": "https://www.irishtimes.com/sport/rugby/2026/11/28/england-primed-to-put-all-blacks-to-the-sword-again/",
+          "source": "The Irish Times"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.1,
+      "printable": false,
+      "reasons": [
+        "Contains \"vs\" — commonly a protected mark or event name.",
+        "Mainstream news coverage — event-driven, not a durable merch niche."
+      ]
+    },
+    {
+      "title": "lloyds app not working",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Sat, 28 Nov 2026 10:20:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "Lloyds and Bank of Scotland apps down",
+          "url": "https://www.telegraph.co.uk/money/banking/current-accounts/lloyds-and-bank-of-scotland-apps-down/",
+          "source": "The Telegraph"
+        },
+        {
+          "title": "Lloyds and Bank of Scotland apps fall over on payday",
+          "url": "https://www.theregister.com/applications/2026/11/27/lloyds-and-bank-of-scotland-apps-fall-over-on-payday/5312566",
+          "source": "The Register"
+        },
+        {
+          "title": "Lloyds apologises after customers face difficulty accessing app",
+          "url": "https://www.lse.co.uk/news/lloyds-apologises-after-customers-face-difficulty-accessing-app-dj0ufsen3qpessu.html",
+          "source": "London South East"
+        }
+      ],
+      "trademarkRisk": "low",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": []
+    },
+    {
+      "title": "qatar",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Sat, 28 Nov 2026 10:20:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "F1 LIVE: Qatar Grand Prix 2026 qualifying UK time, start time, grid, radio & updates",
+          "url": "https://www.bbc.co.uk/sport/formula1/live/c80m5ymrzevt",
+          "source": "BBC"
+        },
+        {
+          "title": "2026 Qatar Grand Prix FP3 report and highlights: Kimi Antonelli and Mercedes sweep fastest practice times in Qatar",
+          "url": "https://www.formula1.com/en/latest/article/fp3-antonelli-and-mercedes-sweep-fastest-practice-times-in-qatar.1mqTYzM7bK8pChk9n7szdO",
+          "source": "Formula 1"
+        },
+        {
+          "title": "Qatar Grand Prix: Formula One qualifying – live",
+          "url": "https://www.theguardian.com/sport/live/2026/nov/28/qatar-grand-prix-formula-1-qualifying-live",
+          "source": "The Guardian"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Coverage from formula1.com — league/studio/label IP very likely.",
+        "Mainstream news coverage — event-driven, not a durable merch niche."
+      ]
+    },
+    {
+      "title": "al-ahli vs al-taawoun",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Sat, 28 Nov 2026 10:20:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "Video: New escalation as Al-Ahli fans resign over Pušić",
+          "url": "https://www.goal.com/en-za/news/video-new-escalation-as-al-ahli-fans-resign-over-pusic/blt7931d9ee5bb8f500",
+          "source": "Goal.com"
+        },
+        {
+          "title": "How can Al-Ahli get rid of Pušić? Walid Al-Faraj's question sparks heated debate",
+          "url": "https://www.livescore.com/en/news/football/more/how-can-al-ahli-get-rid-of-pui-walid-al-farajs-question-sparks-heated-debate-goal/",
+          "source": "LiveScore"
+        },
+        {
+          "title": "Video: Are Al-Ahli hinting at Pušić's sacking?",
+          "url": "https://www.goal.com/en/news/video-are-al-ahli-hinting-at-pusic-s-sacking/blt8087b86655ffaab9",
+          "source": "Goal.com"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Contains \"vs\" — commonly a protected mark or event name."
+      ]
+    },
+    {
+      "title": "villa score",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Sat, 28 Nov 2026 10:00:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "Aston Villa quiz: Every player to score 10+ Premier League goals",
+          "url": "https://www.planetfootball.com/quizzes/aston-villa-every-player-score-10-premier-league-goals",
+          "source": "Planet Football"
+        },
+        {
+          "title": "Aston Villa quiz: Name every player to score 10+ Premier League goals",
+          "url": "https://onefootball.com/en/news/aston-villa-quiz-name-every-player-to-score-10-premier-league-goals-43858236",
+          "source": "OneFootball"
+        },
+        {
+          "title": "Galatasaray 1-0 Aston Villa: Deniz Gul breaks Villa's resistance in the Champions League",
+          "url": "https://www.bbc.co.uk/sport/football/live/c8wy5dq7dn3wt",
+          "source": "BBC"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Contains \"score\" — commonly a protected mark or event name.",
+        "Mainstream news coverage — event-driven, not a durable merch niche."
+      ]
+    },
+    {
+      "title": "canada – panama",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Sat, 28 Nov 2026 10:30:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "Olympic, World Cup berths at stake for Canada in Concacaf W Championship",
+          "url": "https://www.sportsnet.ca/soccer/article/olympic-world-cup-berths-at-stake-for-canada-at-concacaf-w-championship/",
+          "source": "Sportsnet.ca"
+        },
+        {
+          "title": "Meet budding Canadian soccer star Olivia Smith: ‘The potential to be one of the best in the world’",
+          "url": "https://www.cbc.ca/sports/soccer/olivia-smith-canada-womens-soccer-9.7437879",
+          "source": "CBC"
+        },
+        {
+          "title": "Canada’s Women’s National Team: Who Is Responsible for Building a Deeper Player Pool?",
+          "url": "https://onefootball.com/en/news/canadas-womens-national-team-who-is-responsible-for-building-a-deeper-player-pool-43856119",
+          "source": "OneFootball"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Contains \"world cup\" — commonly a protected mark or event name."
+      ]
+    },
+    {
+      "title": "f1 tv",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Sat, 28 Nov 2026 10:10:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "2026 Qatar Grand Prix FP3 report and highlights: Kimi Antonelli and Mercedes sweep fastest practice times in Qatar",
+          "url": "https://www.formula1.com/en/latest/article/fp3-antonelli-and-mercedes-sweep-fastest-practice-times-in-qatar.1mqTYzM7bK8pChk9n7szdO",
+          "source": "Formula 1"
+        },
+        {
+          "title": "F1 LIVE: Qatar Grand Prix 2026 UK time, start time, grid, radio & updates",
+          "url": "https://www.bbc.com/sport/formula1/live/c8dl9458078t",
+          "source": "BBC"
+        },
+        {
+          "title": "Qatar GP: Kimi Antonelli fastest in final practice from George Russell as Mercedes domination continues ahead of qualifying",
+          "url": "https://www.skysports.com/f1/news/13617464/qatar-gp-kimi-antonelli-fastest-in-final-practice-from-george-russell-as-mercedes-domination-continues-ahead-of-qualifying",
           "source": "Sky Sports"
         }
       ],
       "trademarkRisk": "high",
-      "podRelevance": 0.35,
+      "podRelevance": 0,
       "printable": false,
       "reasons": [
-        "Coverage from skysports.com — league/studio/label IP very likely.",
-        "Mainstream news coverage — event-driven, not a durable merch niche.",
-        "Matches print-on-demand vocabulary (\"forest\")."
+        "Coverage from formula1.com — league/studio/label IP very likely.",
+        "Mainstream news coverage — event-driven, not a durable merch niche."
       ]
     },
     {
-      "title": "canucks vs flyers",
-      "traffic": 2000,
-      "trafficLabel": "2000+",
-      "pubDate": "Fri, 27 Nov 2026 11:10:00 -0800",
+      "title": "psv vs go ahead eagles",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Sat, 28 Nov 2026 10:00:00 -0800",
       "geo": "CA",
       "newsItems": [
         {
-          "title": "Flyers' Matvei Michkov won't play vs. Canucks after violating team rules",
-          "url": "https://www.sportsnet.ca/nhl/article/flyers-matvei-michkov-wont-play-vs-canucks-after-violating-team-rules/",
-          "source": "Sportsnet.ca"
+          "title": "PSV vs Go Ahead Eagles: Dutch Eredivisie stats & head-to-head",
+          "url": "https://www.bbc.com/sport/football/live/cw8dv1ld93e6t",
+          "source": "BBC"
         },
         {
-          "title": "Matvei Michkov Suspended by Flyers For Canucks Game, Latest NHL Rumors Amid Trade Buzz",
-          "url": "https://bleacherreport.com/articles/25538099-matvei-michkov-suspended-flyers-canucks-game-latest-nhl-rumors-amid-trade-buzz",
+          "title": "Preview: PSV Eindhoven vs. Go Ahead Eagles - prediction, team news, lineups",
+          "url": "https://www.sportsmole.co.uk/football/psv-eindhoven/preview/psv-vs-go-ahead-eagles-prediction-team-news-lineups_609867.html",
+          "source": "Sports Mole"
+        },
+        {
+          "title": "PSV v Go Ahead Eagles Odds",
+          "url": "https://sportsbook.fanduel.com/soccer/dutch-eredivisie/psv-v-go-ahead-eagles-36352146",
+          "source": "FanDuel Sportsbook"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Contains \"vs\" — commonly a protected mark or event name.",
+        "Mainstream news coverage — event-driven, not a durable merch niche."
+      ]
+    },
+    {
+      "title": "jeremiah smith",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Sat, 28 Nov 2026 09:50:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "Jeremiah Smith Hyped as Ohio State's Greatest Ever WR by Jaxon Smith-Njigba in Video",
+          "url": "https://bleacherreport.com/articles/25538442-jeremiah-smith-hyped-ohio-states-greatest-ever-wr-jaxon-smith-njigba-video",
           "source": "Bleacher Report"
         },
         {
-          "title": "Flyers’ Michkov removed from Canucks game over ‘internal team matter’",
-          "url": "https://www.tsn.ca/nhl/article/flyers-michkov-out-of-canucks-game-over-internal-team-matter/",
-          "source": "TSN"
+          "title": "Licensable picture: Ohio State wide receiver Jeremiah Smith (4) walks towards the tunnel before practice at Ohio Stadium in Columbus ahead of the",
+          "url": "https://www.reutersconnect.com/item/ohio-state-wide-receiver-jeremiah-smith-4-walks-towards-the-tunnel-before-practice-at-ohio-stadium-in-columbus-ahead-of-the/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVVTQVRPREFZMzA0NjM1NDM",
+          "source": "Reuters Connect"
+        },
+        {
+          "title": "Former Ohio State coach Jim Tressel at Skull Session before Michigan game",
+          "url": "https://www.dispatch.com/videos/sports/college/football/2026/11/28/jim-tressel-ohio-state-coach-michigan-rivalry-game/92993320007/",
+          "source": "The Columbus Dispatch"
         }
       ],
       "trademarkRisk": "high",
@@ -393,151 +970,205 @@
       ]
     },
     {
-      "title": "ireland vs australia",
-      "traffic": 2000,
-      "trafficLabel": "2000+",
-      "pubDate": "Fri, 27 Nov 2026 11:10:00 -0800",
+      "title": "real estate",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Sat, 28 Nov 2026 08:50:00 -0800",
       "geo": "AU",
       "newsItems": [
         {
-          "title": "Twickenham set to be half empty for Nations Championship finals opening night",
-          "url": "https://www.bbc.com/sport/rugby-union/articles/c65y1k8428qdo",
-          "source": "BBC"
+          "title": "Where Does Martin Short Live? Exploring the Comedian’s Real Estate Portfolio",
+          "url": "https://www.architecturaldigest.com/story/where-does-martin-short-live-exploring-the-comedians-real-estate",
+          "source": "Architectural Digest"
         },
         {
-          "title": "Ireland v Australia: Nations Championship finals weekend – live",
-          "url": "https://www.theguardian.com/sport/live/2026/nov/27/ireland-v-australia-nations-championship-finals-weekend-live",
-          "source": "The Guardian"
+          "title": "Brokerage umbrellas: Several D-FW real estate brands have joined larger firms",
+          "url": "https://www.dallasnews.com/business/real-estate/article/brokerage-umbrellas-d-fw-real-estate-brands-join-22540337.php",
+          "source": "Dallas News"
         },
         {
-          "title": "Ireland v Wallabies Preview",
-          "url": "https://www.rugby.com.au/news/ireland-wallabies-preview-predictions-facts-stats-players-teams-rugby-20261127",
-          "source": "RUGBY.com.au"
-        }
-      ],
-      "trademarkRisk": "high",
-      "podRelevance": 0,
-      "printable": false,
-      "reasons": [
-        "Contains \"vs\" — commonly a protected mark or event name.",
-        "Mainstream news coverage — event-driven, not a durable merch niche."
-      ]
-    },
-    {
-      "title": "red wings vs blue jackets",
-      "traffic": 1000,
-      "trafficLabel": "1000+",
-      "pubDate": "Fri, 27 Nov 2026 11:10:00 -0800",
-      "geo": "US",
-      "newsItems": [
-        {
-          "title": "Columbus Blue Jackets Lines, Defensive Pairings, & Scratches For Tonight's Game vs. Detroit Red Wings",
-          "url": "https://sports.yahoo.com/nhl/articles/columbus-blue-jackets-lines-defensive-172640419.html",
-          "source": "Yahoo Sports"
-        },
-        {
-          "title": "Red Wings at Blue Jackets projected lineups",
-          "url": "https://www.nhl.com/redwings/news/detroit-red-wings-columbus-blue-jackets-game-preview-november-27-2026",
-          "source": "NHL.com"
-        },
-        {
-          "title": "How to watch Red Wings vs. Blue Jackets: TV channel and streaming options for November 27",
-          "url": "https://www.nytimes.com/athletic/7816336/2026/11/27/red-wings-vs-blue-jackets-stream-how-to-watch-nov-27/",
-          "source": "The New York Times"
-        }
-      ],
-      "trademarkRisk": "high",
-      "podRelevance": 0,
-      "printable": false,
-      "reasons": [
-        "Coverage from nhl.com — league/studio/label IP very likely.",
-        "Mainstream news coverage — event-driven, not a durable merch niche."
-      ]
-    },
-    {
-      "title": "sophie willan",
-      "traffic": 1000,
-      "trafficLabel": "1000+",
-      "pubDate": "Fri, 27 Nov 2026 11:10:00 -0800",
-      "geo": "GB",
-      "newsItems": [
-        {
-          "title": "Sophie Willan’s life from foster care to chef partner as star joins The Repair Shop",
-          "url": "https://www.express.co.uk/showbiz/tv-radio/2269219/sophie-willans-life-foster-care-chef-partner-the-repair-shop",
-          "source": "Daily Express"
-        },
-        {
-          "title": "BBC Repair Shop guest Sophie Willan's life from 'difficult' upbringing to tragic death",
-          "url": "https://www.mirror.co.uk/tv/tv-news/bbc-repair-shop-guest-sophie-37914561",
-          "source": "The Mirror"
-        },
-        {
-          "title": "Bolton's Sophie Willan takes on heartfelt Christmas mission for BBC show",
-          "url": "https://www.theboltonnews.co.uk/news/26741521.boltons-sophie-willan-joins-repair-shop-christmas-special/",
-          "source": "The Bolton News"
+          "title": "On brand: Rayni Williams’ growing world of luxury",
+          "url": "https://therealdeal.com/la/2026/11/28/rayni-williams-talks-luxury-real-estate-fashion-and-design/",
+          "source": "The Real Deal"
         }
       ],
       "trademarkRisk": "medium",
-      "podRelevance": 0.1,
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "helicopter",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Sat, 28 Nov 2026 10:20:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "Eight killed in Peruvian military helicopter crash on rescue mission",
+          "url": "https://www.bbc.com/news/articles/cwp9d85mlp88o",
+          "source": "BBC"
+        },
+        {
+          "title": "Peruvian Air Force helicopter crashes during military mission",
+          "url": "https://www.aa.com.tr/en/americas/peruvian-air-force-helicopter-crashes-during-military-mission/4140907",
+          "source": "Anadolu Ajansı"
+        },
+        {
+          "title": "Mi-17 Helicopter Crashes in Peru Amid Clashes Eith Shining Path, Killing Eight Soldiers",
+          "url": "https://militarnyi.com/en/news/mi-17-helicopter-crashes-in-peru-amid-clashes-eith-shining-path-killing-eight-soldiers/",
+          "source": "Мілітарний"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0,
       "printable": false,
       "reasons": [
         "Short proper-noun query — likely a person or brand (likeness/name rights).",
-        "Reads as news/current affairs (\"death\") rather than an aesthetic."
+        "Mainstream news coverage — event-driven, not a durable merch niche.",
+        "Reads as news/current affairs (\"crash\") rather than an aesthetic."
       ]
     },
     {
-      "title": "nottm forest vs chelsea",
-      "traffic": 1000,
-      "trafficLabel": "1000+",
-      "pubDate": "Fri, 27 Nov 2026 11:10:00 -0800",
-      "geo": "AU",
+      "title": "bo jackson",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Sat, 28 Nov 2026 10:30:00 -0800",
+      "geo": "CA",
       "newsItems": [
         {
-          "title": "Nottingham Forest vs Chelsea LIVE: Premier League score, lineups, commentary & updates",
-          "url": "https://www.bbc.com/sport/football/live/cme3d91zygp8t",
-          "source": "BBC"
+          "title": "How Bo Jackson Relates to 2-Sport Legend, Lamar Jackson as Ohio State RB",
+          "url": "https://heavy.com/sports/college-football/ohio-state-buckeyes/how-bo-jackson-relates-2-sport-legend-lamar-jackson-ohio-state-rb/",
+          "source": "Heavy.com"
         },
         {
-          "title": "Nottingham Forest vs. Chelsea LIVE: Premier League score, updates and commentary",
-          "url": "https://www.espn.com/soccer/story/_/id/50612653/nottingham-forest-chelsea-live-premier-league-updates",
-          "source": "ESPN"
+          "title": "Ohio State Bo Jackson Shares Names With Two NFL Legends",
+          "url": "https://cwibc.co.id/en/ohio-state-bo-jackson-name-connections",
+          "source": "cwibc.co.id"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Contains \"nfl\" — commonly a protected mark or event name."
+      ]
+    },
+    {
+      "title": "lsu vs arkansas",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Sat, 28 Nov 2026 10:10:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "Four Keys for Arkansas to Beat LSU For The Golden Boot",
+          "url": "https://ca.sports.yahoo.com/news/four-keys-arkansas-beat-lsu-153112158.html",
+          "source": "Yahoo Sports"
         },
         {
-          "title": "Chavarria: We're going to treat it like it's the last game we play | News | Official Site",
-          "url": "https://www.chelseafc.com/en/news/article/chavarria-were-going-to-treat-it-like-its-the-last-game-we-play",
-          "source": "Chelsea Football Club"
+          "title": "ESPN’s SP+ projects the final score of the Battle for the Golden Boot",
+          "url": "https://bvmsports.com/2026/11/27/espns-sp-projects-the-final-score-of-the-battle-for-the-golden-boot/",
+          "source": "BVM Sports"
+        },
+        {
+          "title": "Hogs Battle for the Golden Boot in season finale - KHBS",
+          "url": "https://www.4029tv.com/article/hogs-battle-for-the-golden-boot-in-season-finale/74552032",
+          "source": "khbs"
         }
       ],
       "trademarkRisk": "high",
-      "podRelevance": 0.35,
+      "podRelevance": 0,
       "printable": false,
       "reasons": [
-        "Coverage from espn.com — league/studio/label IP very likely.",
-        "Mainstream news coverage — event-driven, not a durable merch niche.",
-        "Matches print-on-demand vocabulary (\"forest\")."
+        "Contains \"vs\" — commonly a protected mark or event name."
       ]
     },
     {
-      "title": "ireland vs australia",
-      "traffic": 500,
-      "trafficLabel": "500+",
-      "pubDate": "Fri, 27 Nov 2026 11:20:00 -0800",
-      "geo": "US",
+      "title": "chicago vs charlotte",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Sat, 28 Nov 2026 10:00:00 -0800",
+      "geo": "CA",
       "newsItems": [
         {
-          "title": "Twickenham set to be half empty for Nations Championship finals opening night",
-          "url": "https://www.bbc.com/sport/rugby-union/articles/c65y1k8428qdo",
+          "title": "Full-Time Clip: Pep Biel Last-Minute Winner Gives Charlotte FC 2-1 Win in Match One",
+          "url": "https://www.charlottefootballclub.com/news/full-time-clip-pep-biel-last-minute-winner-gives-charlotte-fc-2-1-win-in-match-one",
+          "source": "Charlotte FC"
+        },
+        {
+          "title": "Abada lauds Charlotte’s attacking strength in MLS playoffs",
+          "url": "https://www.soccernews.com/abada-lauds-charlottes-attacking-strength-in-mls-playoffs/408991/",
+          "source": "Soccer News"
+        },
+        {
+          "title": "Best bets today for all sports: Saturday's picks include Chicago vs. Charlotte MLS play [11/28/2026]",
+          "url": "https://www.dimers.com/news/best-bets-11-28-2026-ac",
+          "source": "Dimers"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Contains \"vs\" — commonly a protected mark or event name."
+      ]
+    },
+    {
+      "title": "stock market today",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Sat, 28 Nov 2026 10:10:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "Global markets rally as end of bruising month approaches",
+          "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-11-27/",
+          "source": "Reuters"
+        },
+        {
+          "title": "Wall Street rallies on tech at end of chaotic week",
+          "url": "https://www.afr.com/markets/equity-markets/wall-street-rallies-on-tech-at-end-of-chaotic-week-20261128-p61i0y",
+          "source": "AFR"
+        },
+        {
+          "title": "US Futures Rally as Tech Rebound Gains Momentum: Markets Wrap",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-26/asian-stock-futures-signal-gains-oil-climbs-again-markets-wrap",
+          "source": "Bloomberg.com"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights).",
+        "Mainstream news coverage — event-driven, not a durable merch niche.",
+        "Reads as news/current affairs (\"stock\") rather than an aesthetic."
+      ]
+    },
+    {
+      "title": "elche vs atlético",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Sat, 28 Nov 2026 10:00:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "Elche vs Atlético Madrid: Spanish La Liga stats & head-to-head",
+          "url": "https://www.bbc.com/sport/football/live/cqn70z87v6ndt",
           "source": "BBC"
         },
         {
-          "title": "Ireland v Australia: Nations Championship finals weekend – live",
-          "url": "https://www.theguardian.com/sport/live/2026/nov/27/ireland-v-australia-nations-championship-finals-weekend-live",
-          "source": "The Guardian"
+          "title": "Watch Elche vs Atletico Madrid live today: Who is broadcasting the match on TV and via live stream?",
+          "url": "https://www.goal.com/en-au/news/live-stream-online-tv-where-to-watch-elche-v-atletico-madrid/bltcc65b63772cd0c31",
+          "source": "Goal.com"
         },
         {
-          "title": "Ireland must be ruthless to back up their Springboks win",
-          "url": "https://www.rte.ie/sport/rugby/2026/1126/1600815-ireland-must-be-ruthless-to-back-up-their-springboks-win/",
-          "source": "RTE.ie"
+          "title": "¡VUELVE EL CUTI... PERO NO PARA ELCHE! | OTRA SÓLIDA Y FRÍA VICTORIA: ATLETI 2-0 VIKING",
+          "url": "https://onefootball.com/en/video/vuelve-el-cuti-pero-no-para-elche-otra-solida-y-fria-victoria-atleti-2-0-viking-43849011",
+          "source": "OneFootball"
         }
       ],
       "trademarkRisk": "high",
@@ -549,264 +1180,87 @@
       ]
     },
     {
-      "title": "venezia vs bologna",
-      "traffic": 500,
-      "trafficLabel": "500+",
-      "pubDate": "Fri, 27 Nov 2026 11:10:00 -0800",
-      "geo": "US",
-      "newsItems": [
-        {
-          "title": "Venezia vs Bologna Live Stream: How to Watch Italian Serie A in Canada (Nov. 27, 2026)",
-          "url": "https://www.fubo.tv/news/canada/venezia-vs-bologna-live-stream-how-to-watch-italian-serie-a-in-canada-nov-27-2026/",
-          "source": "Fubo"
-        },
-        {
-          "title": "✅ Official Venezia-Bologna teams: Orsolini out! The Adams and Zortea call",
-          "url": "https://sports.yahoo.com/soccer/articles/official-venezia-bologna-teams-orsolini-185200126.html",
-          "source": "Yahoo Sports"
-        },
-        {
-          "title": "November 27, 2026: Venezia FC vs Bologna FC 1909: Total Goals Prediction Market",
-          "url": "https://robinhood.com/us/en/prediction-markets/soccer/events/63c1d998-23ad-48e6-86ec-507d970d246f/",
-          "source": "Robinhood"
-        }
-      ],
-      "trademarkRisk": "high",
-      "podRelevance": 0,
-      "printable": false,
-      "reasons": [
-        "Contains \"vs\" — commonly a protected mark or event name."
-      ]
-    },
-    {
-      "title": "werder vs mönchengladbach",
-      "traffic": 500,
-      "trafficLabel": "500+",
-      "pubDate": "Fri, 27 Nov 2026 11:10:00 -0800",
-      "geo": "US",
-      "newsItems": [
-        {
-          "title": "Startelf-Debüt für Paul Erevbenagie, Justin Njinmah fällt aus",
-          "url": "https://www.werder.de/news/maenner/2026-2027/aufstellung-gladbach-27112026",
-          "source": "Werder Bremen"
-        },
-        {
-          "title": "Bundesliga live: Schießt Füllkrug Gladbach noch näher an den Abgrund?",
-          "url": "https://www.express.de/sport/fussball/bundesliga-live-alle-spiele-des-11-spieltags-im-liveticker-1091029",
-          "source": "Express"
-        },
-        {
-          "title": "Heute Heimspiel im Weserstadion",
-          "url": "https://bremennews.de/heute-heimspiel-im-weserstadion/",
-          "source": "BremenNews"
-        }
-      ],
-      "trademarkRisk": "high",
-      "podRelevance": 0,
-      "printable": false,
-      "reasons": [
-        "Contains \"vs\" — commonly a protected mark or event name."
-      ]
-    },
-    {
-      "title": "maryborough meteorite",
-      "traffic": 500,
-      "trafficLabel": "500+",
-      "pubDate": "Fri, 27 Nov 2026 11:20:00 -0800",
-      "geo": "GB",
-      "newsItems": [
-        {
-          "title": "In 2015, a prospector in Australia dug up a heavy reddish rock and hoped for gold inside. Three years later, a museum told him it was a 4.6-billion-year-old meteorite",
-          "url": "https://www.futura-sciences.com/en/in-2015-a-prospector-in-australia-dug-up-a-heavy-reddish-rock-and-hoped-for-gold-inside-three-years-later-a-museum-told-him-it-was-a-4-6-billion-year-old-meteorite_903345/",
-          "source": "Futura, le média qui explore le monde"
-        },
-        {
-          "title": "Man Keeps a Rock For Years, Hoping It's Gold. It Turned Out to Be So Much More Valuable",
-          "url": "https://www.sciencealert.com/man-keeps-a-rock-for-years-hoping-its-gold-it-turned-out-to-be-even-more-valuable",
-          "source": "ScienceAlert"
-        },
-        {
-          "title": "Australian prospector's 17-kilogram find confirmed as 4.6-billion-year-old meteorite",
-          "url": "https://www.geo.tv/latest/692934-australian-prospectors-17-kilogram-find-confirmed-as-46-billion-year-old-meteorite",
-          "source": "Geo News"
-        }
-      ],
-      "trademarkRisk": "medium",
-      "podRelevance": 0.25,
-      "printable": false,
-      "reasons": [
-        "Short proper-noun query — likely a person or brand (likeness/name rights)."
-      ]
-    },
-    {
-      "title": "tom brady",
-      "traffic": 500,
-      "trafficLabel": "500+",
-      "pubDate": "Fri, 27 Nov 2026 11:10:00 -0800",
-      "geo": "CA",
-      "newsItems": [
-        {
-          "title": "Brady disappointed in Rodgers' McCarthy comments: 'Nobody wins'",
-          "url": "https://www.espn.com/nfl/story/_/id/50607635/tom-brady-disappointed-aaron-rodgers-mccarthy-comments",
-          "source": "ESPN"
-        },
-        {
-          "title": "Tom Brady Reacts to Aaron Rodgers' Remarks on Steelers' McCarthy, Reflects on Belichick Relationship",
-          "url": "https://bleacherreport.com/articles/25537966-tom-brady-reacts-aaron-rodgers-remarks-steelers-mccarthy-reflects-belichick-relationship",
-          "source": "Bleacher Report"
-        },
-        {
-          "title": "Aaron Rodgers: Tom Brady and NFL react to stunning Mike McCarthy claims as pundits say Rodgers is 'losing respect'",
-          "url": "https://www.skysports.com/nfl/news/13616939/aaron-rodgers-quarterback-losing-respect-as-nfl-reacts-to-stunning-mike-mccarthy-claims",
-          "source": "Sky Sports"
-        }
-      ],
-      "trademarkRisk": "high",
-      "podRelevance": 0,
-      "printable": false,
-      "reasons": [
-        "Coverage from espn.com — league/studio/label IP very likely."
-      ]
-    },
-    {
-      "title": "mackenzie valley highway",
-      "traffic": 500,
-      "trafficLabel": "500+",
-      "pubDate": "Fri, 27 Nov 2026 11:00:00 -0800",
-      "geo": "CA",
-      "newsItems": [
-        {
-          "title": "Mackenzie Valley Highway becomes first major project of national interest in Canada’s North",
-          "url": "https://www.ctvnews.ca/politics/article/carney-travels-to-yellowknife-for-announcement-on-major-initiative/",
-          "source": "CTV News"
-        },
-        {
-          "title": "Ottawa lists Mackenzie Valley Highway as project of national interest",
-          "url": "https://ca.finance.yahoo.com/news/ottawa-lists-mackenzie-valley-highway-184924706.html",
-          "source": "Yahoo! Finance Canada"
-        },
-        {
-          "title": "Carney holds news conference in Yellowknife",
-          "url": "https://www.cbc.ca/player/play/video/9.7438533",
-          "source": "CBC"
-        }
-      ],
-      "trademarkRisk": "medium",
-      "podRelevance": 0.25,
-      "printable": false,
-      "reasons": [
-        "Short proper-noun query — likely a person or brand (likeness/name rights)."
-      ]
-    },
-    {
-      "title": "fiji vs italy",
-      "traffic": 500,
-      "trafficLabel": "500+",
-      "pubDate": "Fri, 27 Nov 2026 08:50:00 -0800",
+      "title": "aston villa",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Sat, 28 Nov 2026 09:10:00 -0800",
       "geo": "AU",
       "newsItems": [
         {
-          "title": "Italy snap 7-match skid and survive late Fiji charge for Nations Championship rugby win",
-          "url": "https://sports.yahoo.com/general/articles/italy-snap-7-match-skid-190054589.html",
-          "source": "Yahoo Sports"
+          "title": "Emery hails Garnacho's 'fantastic' attitude despite Aston Villa exclusion",
+          "url": "https://www.espn.com.au/football/story/_/id/50613029/unai-emery-alejandro-garnacho-aston-villa-respect",
+          "source": "ESPN"
         },
         {
-          "title": "Tommaso Allan Kicks Italy Past Fiji 23-21 In Nations Championship Rematch",
-          "url": "https://www.florugby.com/articles/16469064-fiji-vs-italy-rugby-live-score-updates-and-result",
-          "source": "FloRugby"
+          "title": "Aston Villa open to Alejandro Garnacho's January exit if overseas clubs agree deal with Chelsea",
+          "url": "https://www.goal.com/en-au/news/aston-villa-open-alejandro-garnacho-january-exit-overseas-clubs-chelsea/blt6dd703f80e1365e6",
+          "source": "Goal.com"
         },
         {
-          "title": "Britain Nations Championship Rugby",
-          "url": "https://www.wvnews.com/sports/pro/britain-nations-championship-rugby/image_6f74c761-a2c1-5c92-afbf-6e5c5e0bfb19.html",
-          "source": "WV News"
-        }
-      ],
-      "trademarkRisk": "high",
-      "podRelevance": 0,
-      "printable": false,
-      "reasons": [
-        "Contains \"vs\" — commonly a protected mark or event name."
-      ]
-    },
-    {
-      "title": "rob baloucoune",
-      "traffic": 200,
-      "trafficLabel": "200+",
-      "pubDate": "Fri, 27 Nov 2026 11:30:00 -0800",
-      "geo": "GB",
-      "newsItems": [
-        {
-          "title": "Cian Tracey: How Ireland's late-blooming, electric back-three was four years in the making",
-          "url": "https://www.independent.ie/sport/rugby/cian-tracey-how-irelands-late-blooming-electric-back-three-was-four-years-in-the-making/a/165045729.html",
-          "source": "Irish Independent"
-        },
-        {
-          "title": "Enniskillen’s Baloucoune braced for Australia challenge",
-          "url": "https://fermanaghherald.com/2026/11/enniskillens-baloucoune-braced-for-australia-challenge/",
-          "source": "The Fermanagh Herald"
-        },
-        {
-          "title": "Ireland's bravery against the blitz rewarded as Baloucoune prospers",
-          "url": "https://www.the42.ie/ireland-analysis-springboks-3-7234079-Nov2026/",
-          "source": "The 42"
+          "title": "Chelsea Must Prepare For £40m Winger's Likely Return After Shocking Loan Development",
+          "url": "https://onefootball.com/en/news/chelsea-must-prepare-for-40m-wingers-likely-return-after-shocking-loan-development-43838417",
+          "source": "OneFootball"
         }
       ],
       "trademarkRisk": "medium",
       "podRelevance": 0.25,
       "printable": false,
       "reasons": [
-        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+        "Contains \"open\" — commonly a protected mark or event name."
       ]
     },
     {
-      "title": "górnik zabrze – wisła płock",
-      "traffic": 200,
-      "trafficLabel": "200+",
-      "pubDate": "Fri, 27 Nov 2026 11:30:00 -0800",
-      "geo": "GB",
+      "title": "rangers vs falkirk",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Sat, 28 Nov 2026 08:50:00 -0800",
+      "geo": "AU",
       "newsItems": [
         {
-          "title": "Mecz Ekstraklasy zagrożony. Klub walczy ze skutkami śnieżycy",
-          "url": "https://sportowefakty.wp.pl/pilka-nozna/1286391/mecz-ekstraklasy-zagrozony-klub-walczy-ze-skutkami-sniezycy",
-          "source": "SportoweFakty"
-        },
-        {
-          "title": "Ekstraklasa. Górnik Zabrze - Wisła Płock. Relacja live i wynik na żywo",
-          "url": "https://przegladsportowy.onet.pl/pilka-nozna/gornik-zabrze-wisla-plock-relacja-na-zywo/y4cekrh",
-          "source": "Przegląd Sportowy"
-        },
-        {
-          "title": "Arbiter z Krakowa posędziuje Górnikowi Zabrze po ponad czterech latach przerwy. Znów przyniesie szczęście?",
-          "url": "https://roosevelta81.pl/arbiter-z-krakowa-posedziuje-gornikowi-zabrze-po-ponad-czterech-latach-przerwy-znow-przyniesie-szczescie/",
-          "source": "Roosevelta 81"
-        }
-      ],
-      "trademarkRisk": "low",
-      "podRelevance": 0.25,
-      "printable": false,
-      "reasons": []
-    },
-    {
-      "title": "largs thistle",
-      "traffic": 200,
-      "trafficLabel": "200+",
-      "pubDate": "Fri, 27 Nov 2026 11:30:00 -0800",
-      "geo": "GB",
-      "newsItems": [
-        {
-          "title": "Watch: Largs Thistle v Ayr United - in Scottish Cup",
-          "url": "https://www.bbc.co.uk/sport/football/live/cqe87096465wt",
+          "title": "Rangers vs Falkirk: Scottish Premiership stats & head-to-head",
+          "url": "https://www.bbc.com/sport/football/live/c3j4r204ny8jt",
           "source": "BBC"
         },
         {
-          "title": "Scottish Gas Men's Scottish Cup Third Round 2026/2027: Preview",
-          "url": "https://www.scottishfa.co.uk/en/news/scottish-gas-mens-scottish-cup-third-round-2026-2027-preview",
-          "source": "Scottish Football Association"
+          "title": "Rangers vs Falkirk! Scottish Premiership score updates, news, prediction, line-ups",
+          "url": "https://www.skysports.com/football/live-blog/13611462/rangers-vs-falkirk-live-scottish-premiership-score-updates-news-prediction-line-ups",
+          "source": "Sky Sports"
         },
         {
-          "title": "Largs legend John Crawford warns Ayr United to underestimate 'Theesel' at their peril",
-          "url": "https://www.dailyrecord.co.uk/ayrshire/largs-legend-john-crawford-warns-37915376",
-          "source": "Daily Record"
+          "title": "Team News: Five Changes For Falkirk At Ibrox",
+          "url": "https://www.rangers.co.uk/news/team-news-five-changes-falkirk-ibrox",
+          "source": "Rangers Football Club"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Coverage from skysports.com — league/studio/label IP very likely.",
+        "Mainstream news coverage — event-driven, not a durable merch niche."
+      ]
+    },
+    {
+      "title": "efl",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Sat, 28 Nov 2026 07:40:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "Ashley Cole in talks to become Bristol Rovers manager as pressure mounts on Steve Evans after home defeat to Tranmere",
+          "url": "https://www.goal.com/en-au/news/ashley-cole-talks-bristol-rovers-manager-pressure-steve-evans-home-defeat-tranmere/blt9163ad5b3bff807f",
+          "source": "Goal.com"
+        },
+        {
+          "title": "Ashley Cole Holds Talks to Replace Evans at Bristol Rovers",
+          "url": "https://suaragarut.id/en/ashley-cole-bristol-rovers-manager-talks",
+          "source": "SuaraGarut.ID"
+        },
+        {
+          "title": "West Ham United 1-0 Stoke City: Scott Parker earns first win as Hammers boss",
+          "url": "https://www.bbc.com/sport/football/live/cj20qn30ke1nt",
+          "source": "BBC"
         }
       ],
       "trademarkRisk": "medium",
@@ -816,491 +1270,36 @@
         "Contains \"united\" — commonly a protected mark or event name.",
         "Mainstream news coverage — event-driven, not a durable merch niche."
       ]
-    },
-    {
-      "title": "levante vs racing santander",
-      "traffic": 200,
-      "trafficLabel": "200+",
-      "pubDate": "Fri, 27 Nov 2026 11:30:00 -0800",
-      "geo": "GB",
-      "newsItems": [
-        {
-          "title": "El Levante sale con Víctor García, Romero y Thiago en ataque y el Racing mantiene a Zabiri",
-          "url": "https://www.infobae.com/espana/agencias/2026/11/27/el-levante-sale-con-victor-garcia-romero-y-thiago-en-ataque-y-el-racing-mantiene-a-zabiri/",
-          "source": "Infobae"
-        },
-        {
-          "title": "Demasiada rabia como para caer en la frustración",
-          "url": "https://www.superdeporte.es/levante-ud/2026/11/27/rabia-caer-frustracion-136886094.html",
-          "source": "Superdeporte"
-        },
-        {
-          "title": "La previa: Levante UD-Real Racing Club",
-          "url": "https://www.levanteud.com/noticias/la-previa-levante-ud-real-racing-club",
-          "source": "Levante UD | Web Oficial"
-        }
-      ],
-      "trademarkRisk": "high",
-      "podRelevance": 0,
-      "printable": false,
-      "reasons": [
-        "Contains \"vs\" — commonly a protected mark or event name."
-      ]
-    },
-    {
-      "title": "jonathan frakes",
-      "traffic": 200,
-      "trafficLabel": "200+",
-      "pubDate": "Fri, 27 Nov 2026 11:30:00 -0800",
-      "geo": "GB",
-      "newsItems": [
-        {
-          "title": "Beloved ‘Star Trek’ No. 1 Jonathan Frakes reveals his battle with cancer",
-          "url": "https://www.latimes.com/entertainment-arts/story/2026-11-27/star-trek-jonathan-frakes-reveals-cancer-battle",
-          "source": "Los Angeles Times"
-        },
-        {
-          "title": "‘Star Trek’ Actor Jonathan Frakes Says an Unexpected Symptom Led to His Bladder Cancer Diagnosis",
-          "url": "https://people.com/star-trek-actor-jonathan-frakes-says-an-unexpected-symptom-led-to-his-bladder-cancer-diagnosis-12281233",
-          "source": "People.com"
-        },
-        {
-          "title": "Popular actor says bladder cancer discovery followed one strange bathroom symptom",
-          "url": "https://www.yahoo.com/entertainment/celebrity/articles/popular-actor-says-bladder-cancer-203308899.html",
-          "source": "Yahoo"
-        }
-      ],
-      "trademarkRisk": "medium",
-      "podRelevance": 0.25,
-      "printable": false,
-      "reasons": [
-        "Short proper-noun query — likely a person or brand (likeness/name rights)."
-      ]
-    },
-    {
-      "title": "scunthorpe vs wealdstone",
-      "traffic": 200,
-      "trafficLabel": "200+",
-      "pubDate": "Fri, 27 Nov 2026 11:20:00 -0800",
-      "geo": "GB",
-      "newsItems": [
-        {
-          "title": "Scunthorpe United vs Wealdstone: National League stats, head-to-head & radio commentary",
-          "url": "https://www.bbc.co.uk/sport/football/live/c6g7l1gvdez8t",
-          "source": "BBC"
-        },
-        {
-          "title": "Scunthorpe United vs Wealdstone Prediction: 17/5 For Successful Raid For Stones",
-          "url": "https://news.williamhill.com/football/national-league/scunthorpe-united-vs-wealdstone-prediction-17-5-for-successful-raid-for-stones/",
-          "source": "William Hill News"
-        },
-        {
-          "title": "Watch Scunthorpe United vs Wealdstone live today: Who is broadcasting the match on TV and via live stream?",
-          "url": "https://www.goal.com/en-ca/news/live-stream-online-tv-where-to-watch-scunthorpe-united-v-wealdstone/blt38831e6d737aee70",
-          "source": "Goal.com"
-        }
-      ],
-      "trademarkRisk": "high",
-      "podRelevance": 0,
-      "printable": false,
-      "reasons": [
-        "Contains \"vs\" — commonly a protected mark or event name.",
-        "Mainstream news coverage — event-driven, not a durable merch niche."
-      ]
-    },
-    {
-      "title": "jambo",
-      "traffic": 200,
-      "trafficLabel": "200+",
-      "pubDate": "Fri, 27 Nov 2026 11:20:00 -0800",
-      "geo": "GB",
-      "newsItems": [
-        {
-          "title": "Hairless chimp Jambo among four apes to die at zoo",
-          "url": "https://www.bbc.co.uk/news/articles/cw0k6zrrr42zo",
-          "source": "BBC"
-        },
-        {
-          "title": "Four apes die at Twycross Zoo",
-          "url": "https://www.bbc.com/news/videos/c6rrg2vd5j7jo",
-          "source": "BBC"
-        },
-        {
-          "title": "Utterly devastating news! 💔",
-          "url": "https://www.facebook.com/ManchesterEveningNews/posts/utterly-devastating-news/1672117071617318/",
-          "source": "Facebook"
-        }
-      ],
-      "trademarkRisk": "medium",
-      "podRelevance": 0.1,
-      "printable": false,
-      "reasons": [
-        "Short proper-noun query — likely a person or brand (likeness/name rights).",
-        "Mainstream news coverage — event-driven, not a durable merch niche."
-      ]
-    },
-    {
-      "title": "red wings vs blue jackets",
-      "traffic": 200,
-      "trafficLabel": "200+",
-      "pubDate": "Fri, 27 Nov 2026 11:40:00 -0800",
-      "geo": "CA",
-      "newsItems": [
-        {
-          "title": "Red Wings at Blue Jackets projected lineups",
-          "url": "https://www.nhl.com/news/detroit-red-wings-columbus-blue-jackets-game-preview-november-27-2026",
-          "source": "NHL.com"
-        },
-        {
-          "title": "Line Combinations: Red Wings at Blue Jackets",
-          "url": "https://ca.sports.yahoo.com/news/line-combinations-red-wings-blue-153817338.html",
-          "source": "Yahoo"
-        },
-        {
-          "title": "Red Wings visit Blue Jackets in clash of playoff hopefuls",
-          "url": "https://www.cbssports.com/nhl/news/red-wings-visit-blue-jackets-in-clash-of-playoff-hopefuls/",
-          "source": "CBS Sports"
-        }
-      ],
-      "trademarkRisk": "high",
-      "podRelevance": 0,
-      "printable": false,
-      "reasons": [
-        "Coverage from nhl.com — league/studio/label IP very likely."
-      ]
-    },
-    {
-      "title": "panthers vs capitals",
-      "traffic": 200,
-      "trafficLabel": "200+",
-      "pubDate": "Fri, 27 Nov 2026 11:40:00 -0800",
-      "geo": "CA",
-      "newsItems": [
-        {
-          "title": "Panthers at Capitals projected lineups",
-          "url": "https://www.nhl.com/news/florida-panthers-washington-capitals-game-preview-november-27-2026",
-          "source": "NHL.com"
-        },
-        {
-          "title": "Capitals look to sweep holiday homestand",
-          "url": "https://sports.yahoo.com/nhl/articles/capitals-look-sweep-holiday-homestand-200037153.html",
-          "source": "Yahoo Sports"
-        },
-        {
-          "title": "Panthers visit Capitals with Aleksander Barkov, Brad Marchand back",
-          "url": "https://www.cbssports.com/nhl/news/panthers-visit-capitals-with-aleksander-barkov-brad-marchand-back/",
-          "source": "CBS Sports"
-        }
-      ],
-      "trademarkRisk": "high",
-      "podRelevance": 0,
-      "printable": false,
-      "reasons": [
-        "Coverage from nhl.com — league/studio/label IP very likely."
-      ]
-    },
-    {
-      "title": "nhl games today",
-      "traffic": 200,
-      "trafficLabel": "200+",
-      "pubDate": "Fri, 27 Nov 2026 11:30:00 -0800",
-      "geo": "CA",
-      "newsItems": [
-        {
-          "title": "Palmieri expected out rest of season for Islanders with right knee injury",
-          "url": "https://www.nhl.com/news/islanders-kyle-palmieri-expected-out-for-season-with-right-knee-injury",
-          "source": "NHL.com"
-        },
-        {
-          "title": "Islanders’ Kyle Palmieri out 6-8 months with torn ACL",
-          "url": "https://www.dailyfaceoff.com/news/kyle-palmieri-new-york-islanders-torn-acl-knee-injury-out-months",
-          "source": "Daily Faceoff"
-        },
-        {
-          "title": "Snapshots: Ritchie, Hodgson, Connelly",
-          "url": "https://www.prohockeyrumors.com/2026/11/roster-notes-warren-hodgson-connelly.html",
-          "source": "Pro Hockey Rumors"
-        }
-      ],
-      "trademarkRisk": "high",
-      "podRelevance": 0,
-      "printable": false,
-      "reasons": [
-        "Coverage from nhl.com — league/studio/label IP very likely."
-      ]
-    },
-    {
-      "title": "jojo siwa",
-      "traffic": 200,
-      "trafficLabel": "200+",
-      "pubDate": "Fri, 27 Nov 2026 11:10:00 -0800",
-      "geo": "CA",
-      "newsItems": [
-        {
-          "title": "JoJo Siwa and Chris Hughes Split After a Year and a Half Together: ‘She Needed to Choose Herself’ (Exclusive Source)",
-          "url": "https://people.com/jojo-siwa-chris-hughes-split-exclusive-11835326",
-          "source": "People.com"
-        },
-        {
-          "title": "Jojo Siwa & Chris Hughes: Romance Rewind",
-          "url": "https://www.eonline.com/ca/photos/38421/jojo-siwa-chris-hughes-romance-rewind",
-          "source": "E! News"
-        },
-        {
-          "title": "Are JoJo Siwa & Chris Hughes Still Together? Inside Their Reported Breakup",
-          "url": "https://hollywoodlife.com/feature/are-jojo-siwa-chris-hughes-still-together-breakup-5421016/",
-          "source": "Hollywood Life"
-        }
-      ],
-      "trademarkRisk": "medium",
-      "podRelevance": 0.25,
-      "printable": false,
-      "reasons": [
-        "Short proper-noun query — likely a person or brand (likeness/name rights)."
-      ]
-    },
-    {
-      "title": "flood",
-      "traffic": 200,
-      "trafficLabel": "200+",
-      "pubDate": "Fri, 27 Nov 2026 11:10:00 -0800",
-      "geo": "AU",
-      "newsItems": [
-        {
-          "title": "Major Thanksgiving storms inundate US with heavy rain, wind and flooding",
-          "url": "https://www.abc.net.au/news/2026-11-27/thanksgiving-floods-storms-across-us/107433308",
-          "source": "ABC News & Headlines – Australian Broadcasting Corporation"
-        },
-        {
-          "title": "Thanksgiving storm moves to Northeast, bringing snow, winds, flooding",
-          "url": "https://weather.com/2026/11/27/holiday/thanksgiving/east-coast-thanksgiving-storm-wind-rain-flooding",
-          "source": "The Weather Channel"
-        },
-        {
-          "title": "Chaotic Thanksgiving weather strikes the US",
-          "url": "https://www.nine.com.au/australia-news/videos/chaotic-thanksgiving-weather-strikes-the-us/cmwyk339b001b0hnn1rdbinjg",
-          "source": "Nine.com.au"
-        }
-      ],
-      "trademarkRisk": "medium",
-      "podRelevance": 0.1,
-      "printable": false,
-      "reasons": [
-        "Short proper-noun query — likely a person or brand (likeness/name rights).",
-        "Reads as news/current affairs (\"storm\") rather than an aesthetic."
-      ]
-    },
-    {
-      "title": "weather sydney",
-      "traffic": 200,
-      "trafficLabel": "200+",
-      "pubDate": "Fri, 27 Nov 2026 11:00:00 -0800",
-      "geo": "AU",
-      "newsItems": [
-        {
-          "title": "Weather report for Central Sydney",
-          "url": "https://www.dailytelegraph.com.au/newslocal/central-sydney/hyperlocal/heres-what-you-can-expect-with-todays-central-sydney-weather/news-story/dfedbfc7e029f5aacb2c81b37a8ebe49",
-          "source": "The Daily Telegraph"
-        },
-        {
-          "title": "Weather report for Southern",
-          "url": "https://www.dailytelegraph.com.au/newslocal/southern-courier/hyperlocal/heres-what-you-can-expect-with-todays-southern-weather/news-story/e8e862ea197b82200a9e84e6cb332835",
-          "source": "The Daily Telegraph"
-        },
-        {
-          "title": "Weather report for Southern",
-          "url": "https://www.dailytelegraph.com.au/newslocal/southern-courier/hyperlocal/heres-what-you-can-expect-with-todays-southern-weather/news-story/b5f293c101ea225fd002c5cd7772a650",
-          "source": "The Daily Telegraph"
-        }
-      ],
-      "trademarkRisk": "medium",
-      "podRelevance": 0.1,
-      "printable": false,
-      "reasons": [
-        "Short proper-noun query — likely a person or brand (likeness/name rights).",
-        "Reads as news/current affairs (\"weather\") rather than an aesthetic."
-      ]
-    },
-    {
-      "title": "john farnham health update",
-      "traffic": 200,
-      "trafficLabel": "200+",
-      "pubDate": "Fri, 27 Nov 2026 10:30:00 -0800",
-      "geo": "AU",
-      "newsItems": [
-        {
-          "title": "Whispering Jack: John Farnham musical is a triumph of big hits and stratospheric vocals",
-          "url": "https://theconversation.com/whispering-jack-john-farnham-musical-is-a-triumph-of-big-hits-and-stratospheric-vocals-296836",
-          "source": "The Conversation"
-        },
-        {
-          "title": "John Farnham soars again in this raucous musical love-in",
-          "url": "https://www.theaustralian.com.au/culture/john-farnham-soars-again-in-this-raucous-musical-lovein/news-story/25ef68dfaf82ec782059ffc49a12ce2a",
-          "source": "The Australian"
-        },
-        {
-          "title": "The verdict on the new John Farnham musical",
-          "url": "https://www.afr.com/life-and-luxury/arts-and-culture/the-verdict-on-the-new-john-farnham-musical-20261126-p61hei",
-          "source": "AFR"
-        }
-      ],
-      "trademarkRisk": "low",
-      "podRelevance": 0.1,
-      "printable": false,
-      "reasons": [
-        "Reads as news/current affairs (\"verdict\") rather than an aesthetic."
-      ]
-    },
-    {
-      "title": "gold price",
-      "traffic": 200,
-      "trafficLabel": "200+",
-      "pubDate": "Fri, 27 Nov 2026 10:30:00 -0800",
-      "geo": "AU",
-      "newsItems": [
-        {
-          "title": "Price of gold in total freefall, $22.5t vanishes",
-          "url": "https://www.news.com.au/finance/markets/its-crazy-gold-prices-plunge-with-225-trillion-wiped-off-value-in-just-10-months/news-story/4d77ef9ce3b9dc73c681fe3ad9b32841",
-          "source": "News.com.au"
-        },
-        {
-          "title": "Precious metals: From historic exuberance to historic distress",
-          "url": "https://www.home.saxo/content/articles/commodities/precious-metals-from-historic-exuberance-to-historic-distress-26112026",
-          "source": "Saxo"
-        },
-        {
-          "title": "The silver trade that cost Felix Zulauf 50%, and why he says gold's fall is different",
-          "url": "https://www.kitco.com/news/article/2026-11-25/silver-trade-cost-felix-zulauf-50-and-why-he-says-golds-fall-different",
-          "source": "Kitco"
-        }
-      ],
-      "trademarkRisk": "medium",
-      "podRelevance": 0.25,
-      "printable": false,
-      "reasons": [
-        "Short proper-noun query — likely a person or brand (likeness/name rights)."
-      ]
-    },
-    {
-      "title": "home alone meal",
-      "traffic": 200,
-      "trafficLabel": "200+",
-      "pubDate": "Fri, 27 Nov 2026 06:30:00 -0800",
-      "geo": "AU",
-      "newsItems": [
-        {
-          "title": "McDonald’s and Home Alone is a match made in 90s heaven",
-          "url": "https://www.thedrum.com/opinion/mcdonald-s-and-home-alone-is-a-match-made-in-90s-heaven",
-          "source": "The Drum"
-        },
-        {
-          "title": "McDonald’s Christmas ad scores highest for ‘brand link’, data finds",
-          "url": "https://www.marketingweek.com/mcdonalds-christmas-brand-link/",
-          "source": "Marketing Week"
-        },
-        {
-          "title": "Here's what McDonald's 'Home Alone Meal' has inside",
-          "url": "https://www.cincinnati.com/story/entertainment/dining/2026/11/26/mcdonalds-home-alone-meal-ohio-date/92826373007/",
-          "source": "Cincinnati Enquirer"
-        }
-      ],
-      "trademarkRisk": "medium",
-      "podRelevance": 0.25,
-      "printable": false,
-      "reasons": [
-        "Contains \"match\" — commonly a protected mark or event name."
-      ]
-    },
-    {
-      "title": "christopher schwarzenegger",
-      "traffic": 100,
-      "trafficLabel": "100+",
-      "pubDate": "Fri, 27 Nov 2026 11:30:00 -0800",
-      "geo": "CA",
-      "newsItems": [
-        {
-          "title": "Arnold Schwarzenegger’s rarely seen son Christopher shows off massive weight loss on Thanksgiving",
-          "url": "https://pagesix.com/2026/11/27/celebrity-news/arnold-schwarzeneggers-son-christopher-shows-off-weight-loss-2/",
-          "source": "Page Six"
-        },
-        {
-          "title": "Arnold Schwarzenegger's son Chris flaunts weight loss on Thanksgiving",
-          "url": "https://www.dailymail.com/tvshowbiz/article-16325699/arnold-schwarzenegger-son-christopher-weight-loss-thanksgiving.html",
-          "source": "Daily Mail"
-        },
-        {
-          "title": "Arnold Schwarzenegger's rarely seen son shows off 250lb weight loss during Thanksgiving outing",
-          "url": "https://www.hellomagazine.com/celebrities/937634/arnold-schwarzenegger-son-weight-loss/",
-          "source": "HELLO!"
-        }
-      ],
-      "trademarkRisk": "medium",
-      "podRelevance": 0.25,
-      "printable": false,
-      "reasons": [
-        "Short proper-noun query — likely a person or brand (likeness/name rights)."
-      ]
-    },
-    {
-      "title": "geelong weather",
-      "traffic": 100,
-      "trafficLabel": "100+",
-      "pubDate": "Fri, 27 Nov 2026 10:00:00 -0800",
-      "geo": "AU",
-      "newsItems": [
-        {
-          "title": "Weather report for Geelong",
-          "url": "https://www.geelongadvertiser.com.au/news/geelong/hyperlocal/heres-what-you-can-expect-with-todays-geelong-weather/news-story/ab16be7bb3a4c88640d431a543a50e39",
-          "source": "Geelong Advertiser"
-        },
-        {
-          "title": "Weather report for Geelong",
-          "url": "https://www.geelongadvertiser.com.au/news/geelong/hyperlocal/heres-what-you-can-expect-with-todays-geelong-weather/news-story/8b4d3afbd5bd20ea90f58f1d4136adaf",
-          "source": "Geelong Advertiser"
-        },
-        {
-          "title": "Weather report for Geelong",
-          "url": "https://www.geelongadvertiser.com.au/news/geelong/hyperlocal/heres-what-you-can-expect-with-todays-geelong-weather/news-story/02c343d0eb40a6b3a9bbae375944588d",
-          "source": "Geelong Advertiser"
-        }
-      ],
-      "trademarkRisk": "medium",
-      "podRelevance": 0.1,
-      "printable": false,
-      "reasons": [
-        "Short proper-noun query — likely a person or brand (likeness/name rights).",
-        "Reads as news/current affairs (\"weather\") rather than an aesthetic."
-      ]
     }
   ],
   "youtube": [],
   "printfulBestsellers": [],
   "etsyNiches": [],
   "drawBrief": {
-    "generatedFor": "2026-11-27",
+    "generatedFor": "2026-11-28",
     "basis": "model-inferred",
     "disclaimer": "Model-inferred design direction, not demand data. Evergreen niches lead; trending searches only modulate them, because daily trending topics are mostly news and sport and rarely make sellable (or legally safe) merch.",
     "lead": {
-      "niche": "Cosy reading",
+      "niche": "Cottagecore botanical",
       "motifs": [
-        "cat on a book stack",
-        "tea and paperback",
-        "library window light"
+        "pressed flowers",
+        "mushroom clusters",
+        "hand-lettered herbs"
       ],
       "suggestedProducts": [
-        "mug",
+        "graphic tee",
         "tote bag",
-        "graphic tee"
+        "poster"
       ],
-      "why": "Seasonally weighted for 2026-11.",
+      "why": "Evergreen rotation.",
       "market": null
     },
     "support": {
-      "niche": "Celestial / tarot",
+      "niche": "Outdoors / van life",
       "motifs": [
-        "moon phases",
-        "hand-drawn tarot suit",
-        "constellation map"
+        "retro park badge",
+        "mountain line art",
+        "camper silhouette"
       ],
       "market": null
     },
