@@ -1,0 +1,1287 @@
+{
+  "date": "2026-12-02",
+  "generatedAt": "2026-12-02T08:30:31.694Z",
+  "sources": [
+    {
+      "id": "google_trends_rss:US",
+      "status": "ok",
+      "count": 10,
+      "license": "public_first_party_feed",
+      "confidence": "medium"
+    },
+    {
+      "id": "google_trends_rss:GB",
+      "status": "ok",
+      "count": 10,
+      "license": "public_first_party_feed",
+      "confidence": "medium"
+    },
+    {
+      "id": "google_trends_rss:CA",
+      "status": "ok",
+      "count": 10,
+      "license": "public_first_party_feed",
+      "confidence": "medium"
+    },
+    {
+      "id": "google_trends_rss:AU",
+      "status": "ok",
+      "count": 10,
+      "license": "public_first_party_feed",
+      "confidence": "medium"
+    },
+    {
+      "id": "youtube_data_api",
+      "status": "not_configured",
+      "note": "Set YOUTUBE_API_KEY to enable."
+    },
+    {
+      "id": "printful_catalog_bestsellers",
+      "status": "not_configured",
+      "note": "Set PRINTFUL_TOKEN to enable."
+    },
+    {
+      "id": "etsy_open_api_v3",
+      "status": "not_configured",
+      "note": "Set ETSY_API_KEY as 'keystring:sharedsecret'."
+    }
+  ],
+  "errors": [],
+  "counts": {
+    "trends": 40,
+    "trendsPrintable": 1,
+    "youtube": 0,
+    "printfulBestsellers": 0,
+    "etsyNiches": 0
+  },
+  "trends": [
+    {
+      "title": "aus vs eng",
+      "traffic": 20000,
+      "trafficLabel": "20000+",
+      "pubDate": "Tue, 1 Dec 2026 23:50:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "Australia v England T20 live updates: Hosts playing for pride in dead-rubber as Brook flies home",
+          "url": "https://www.nine.com.au/sport/cricket/australia-england-live-scores-fifth-t20-highlights-results-latest-updates-20261202-p61jbq.html",
+          "source": "Nine.com.au"
+        },
+        {
+          "title": "Curran hails 'special' performance after Crocombe final-over heroics",
+          "url": "https://www.cricinfo.com/story/sam-curran-hails-special-performance-after-henry-crocombe-final-over-heroics-1564686",
+          "source": "Cricinfo"
+        },
+        {
+          "title": "Marsh blazes shots on field before offering none off it",
+          "url": "https://www.canberratimes.com.au/story/9400203/marsh-blazes-shots-on-field-before-offering-none-off-it/",
+          "source": "The Canberra Times"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Contains \"vs\" — commonly a protected mark or event name."
+      ]
+    },
+    {
+      "title": "aus vs eng",
+      "traffic": 10000,
+      "trafficLabel": "10000+",
+      "pubDate": "Tue, 1 Dec 2026 23:40:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "Australia vs England, fifth T20, Manuka Oval, Canberra",
+          "url": "https://www.skysports.com/cricket/live-blog/13618863/australia-vs-england-fifth-t20-live-latest-cricket-score-and-updates-from-canberra-as-thomas-rew-makes-debut-and-tom-banton-captains",
+          "source": "Sky Sports"
+        },
+        {
+          "title": "Curran hails 'special' performance after Crocombe final-over heroics",
+          "url": "https://www.cricinfo.com/story/sam-curran-hails-special-performance-after-henry-crocombe-final-over-heroics-1564686",
+          "source": "Cricinfo"
+        },
+        {
+          "title": "Australia v England Fifth T20 Tips: Back tourists to win series 4-1",
+          "url": "https://betting.betfair.com/cricket/england-cricket/australia-v-england-fifth-t20-tips-england-the-bet-again-if-they-get-heavy-chase-bias-011226-194.html",
+          "source": "Betfair"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Coverage from skysports.com — league/studio/label IP very likely."
+      ]
+    },
+    {
+      "title": "who went out of the jungle last night",
+      "traffic": 5000,
+      "trafficLabel": "5000+",
+      "pubDate": "Tue, 1 Dec 2026 23:20:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "Who left I’m A Celeb last night? Second star eliminated from jungle",
+          "url": "https://www.independent.co.uk/bulletin/culture/im-a-celeb-ade-adepitan-eviction-elimination-b3095137.html",
+          "source": "The Independent"
+        },
+        {
+          "title": "I’m A Celeb star shares moving message after being evicted from camp",
+          "url": "https://www.independent.co.uk/arts-entertainment/tv/news/im-a-celeb-ade-adepitan-eliminated-b3095133.html",
+          "source": "The Independent"
+        },
+        {
+          "title": "I'm A Celebrity viewers \"genuinely shocked\" as second campmate leaves the jungle",
+          "url": "https://www.digitalspy.com/tv/a74580630/im-a-celebrity-elimination-ade-adepitan-basketball/",
+          "source": "Digital Spy"
+        }
+      ],
+      "trademarkRisk": "low",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": []
+    },
+    {
+      "title": "aus vs eng",
+      "traffic": 1000,
+      "trafficLabel": "1000+",
+      "pubDate": "Wed, 2 Dec 2026 00:10:00 -0800",
+      "geo": "US",
+      "newsItems": [
+        {
+          "title": "England clinches T20 series against Australia by winning 4th match despite Mitch Marsh’s 119",
+          "url": "https://mymotherlode.com/sports/top-sports-general-news/11349778/england-clinches-t20-series-against-australia-by-winning-4th-match-despite-mitch-marshs-119.html",
+          "source": "myMotherLode.com"
+        },
+        {
+          "title": "++[TV NOW] 𝐇𝐨𝐰 𝐭𝐨 𝐖𝐚𝐭𝐜𝐡 Australia vs. England Live Streams and TV Channels 𝐒𝐭𝐫𝐞𝐚𝐦𝐬 Ｏｎｌｉｎｅ",
+          "url": "https://www.tallahatchienews.ms/node/490274",
+          "source": "tallahatchienews.ms"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Contains \"vs\" — commonly a protected mark or event name."
+      ]
+    },
+    {
+      "title": "dong abay passed away",
+      "traffic": 1000,
+      "trafficLabel": "1000+",
+      "pubDate": "Tue, 1 Dec 2026 23:50:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "OPM rock icon Dong Abay dies",
+          "url": "https://entertainment.inquirer.net/692495/opm-rock-icon-dong-abay-dies",
+          "source": "Inquirer.net"
+        },
+        {
+          "title": "Dong Abay, key voice of ’90s Pinoy rock renaissance, dies at 55",
+          "url": "https://manilastandard.net/showbiz/314825651/dong-abay-key-voice-of-90s-pinoy-rock-renaissance-dies-at-55.html",
+          "source": "Manila Standard"
+        },
+        {
+          "title": "DEEP VOID | Dong Abay’s death at age 55 leaves an emptiness in Pinoy music",
+          "url": "https://businessmirror.com.ph/2026/12/02/deep-void-dong-abays-death-at-age-55-leaves-an-emptiness-in-pinoy-music/",
+          "source": "BusinessMirror"
+        }
+      ],
+      "trademarkRisk": "low",
+      "podRelevance": 0.1,
+      "printable": false,
+      "reasons": [
+        "Reads as news/current affairs (\"death\") rather than an aesthetic."
+      ]
+    },
+    {
+      "title": "devon levi",
+      "traffic": 1000,
+      "trafficLabel": "1000+",
+      "pubDate": "Tue, 1 Dec 2026 20:00:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "'All the potential': Devon Levi continues to make his case for Oilers",
+          "url": "https://www.sportsnet.ca/nhl/article/all-the-potential-devon-levi-continues-to-make-his-case-for-oilers/",
+          "source": "Sportsnet.ca"
+        },
+        {
+          "title": "Oilers' Levi felt the love beating former Buffalo teammates",
+          "url": "https://www.tsn.ca/nhl/article/oilers-levi-felt-the-love-beating-former-buffalo-teammates/",
+          "source": "TSN"
+        },
+        {
+          "title": "Bruins’ Patera named AHL Goaltender of the Month for November",
+          "url": "https://theahl.com/2026/12",
+          "source": "AHL"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "spotify wrapped 2026 release time",
+      "traffic": 500,
+      "trafficLabel": "500+",
+      "pubDate": "Tue, 1 Dec 2026 23:30:00 -0800",
+      "geo": "US",
+      "newsItems": [
+        {
+          "title": "When Is Spotify Wrapped 2026 Coming Out? Here’s The Likely Release Date",
+          "url": "https://www.forbes.com/sites/monicamercuri/2026/11/30/spotify-wrapped-2026-is-likely-dropping-this-week-heres-when/",
+          "source": "Forbes"
+        },
+        {
+          "title": "Spotify Wrapped 2026 Release: When Is It Coming Out? Spotify Says It ‘Drops Soon’",
+          "url": "https://www.imdb.com/news/ni66134851/",
+          "source": "IMDb"
+        },
+        {
+          "title": "Spotify Wrapped 2026 Odds and Predictions: Top Artists, Songs, Release Date",
+          "url": "https://time.com/partner-content/prediction-markets/spotify-wrapped-release-date-top-song-predictions/",
+          "source": "Time Magazine"
+        }
+      ],
+      "trademarkRisk": "low",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": []
+    },
+    {
+      "title": "james thornton",
+      "traffic": 500,
+      "trafficLabel": "500+",
+      "pubDate": "Tue, 1 Dec 2026 23:40:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "Joanna Page has I'm A Celebrity fans in stitches after skinny dipping in jungle",
+          "url": "https://metro.co.uk/2026/11/28/joanna-page-im-a-celebrity-fans-stitches-skinny-dipping-jungle-29825940/",
+          "source": "Metro.co.uk"
+        },
+        {
+          "title": "Joanna Page's husband says she's known for skinny-dipping",
+          "url": "https://www.dailymail.com/tvshowbiz/article-16330725/Im-Celebrity-Joanna-Page-husband-James-Thornton.html",
+          "source": "Daily Mail"
+        },
+        {
+          "title": "Joanna Page Makes Jungle Campmates Laugh With Skinny Dipping",
+          "url": "https://suaragarut.id/en/joanna-page-jungle-skinny-dipping",
+          "source": "SuaraGarut.ID"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "aus vs eng",
+      "traffic": 500,
+      "trafficLabel": "500+",
+      "pubDate": "Wed, 2 Dec 2026 00:10:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "England wins the toss and bats first against Australia in 4th cricket T20 at SCG",
+          "url": "https://ca.sports.yahoo.com/news/england-wins-toss-bats-first-080421753.html",
+          "source": "Yahoo"
+        },
+        {
+          "title": "Jamie Overton takes 5 wickets as England routs Australia for a 2-1 T20 series lead",
+          "url": "https://ca.sports.yahoo.com/news/harry-brook-wins-toss-england-081918825.html",
+          "source": "Yahoo"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Contains \"vs\" — commonly a protected mark or event name."
+      ]
+    },
+    {
+      "title": "kash patel",
+      "traffic": 500,
+      "trafficLabel": "500+",
+      "pubDate": "Tue, 1 Dec 2026 22:00:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "Capitals celebrate 2026 USHHOF inductees before game",
+          "url": "https://www.nhl.com/news/topic/short-shifts/washington-capitals-celebrate-2026-ushhof-inductees",
+          "source": "NHL.com"
+        },
+        {
+          "title": "Amanda, Phil Kessel share a Hall moment as she chases a new hockey dream",
+          "url": "https://www.espn.com/olympics/story/_/id/50574606/amanda-kessel-phil-kessel-us-hockey-hall-fame",
+          "source": "ESPN"
+        },
+        {
+          "title": "Oshie, Suter, Kessel siblings among 5 inducted into U.S. Hockey Hall of Fame",
+          "url": "https://www.tsn.ca/nhl/article/oshie-suter-kessel-siblings-among-5-inducted-into-us-hockey-hall-of-fame/",
+          "source": "TSN"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Coverage from nhl.com — league/studio/label IP very likely."
+      ]
+    },
+    {
+      "title": "zendaya",
+      "traffic": 500,
+      "trafficLabel": "500+",
+      "pubDate": "Tue, 1 Dec 2026 21:00:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "‘Dune: Part Three’ Press Tour: Zendaya and More Celeb Style [PHOTOS]",
+          "url": "https://wwd.com/pop-culture/celebrity-news/gallery/dune-part-three-press-tour-photos-1239473317/",
+          "source": "WWD"
+        },
+        {
+          "title": "Zendaya & Timothée Chalamet Are Coordinating Again",
+          "url": "https://www.wmagazine.com/fashion/timothee-chalamet-zendaya-dune-issey-miyake-knits",
+          "source": "W Magazine"
+        },
+        {
+          "title": "Zendaya and Timothée Chalamet Coordinate In Arrakis-Ready Knitwear",
+          "url": "https://www.vogue.com/article/zendaya-timothee-chalamet-coordinate-knitwear-dune-part-three-2026-12-01",
+          "source": "Vogue"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Contains \"tour\" — commonly a protected mark or event name."
+      ]
+    },
+    {
+      "title": "broc feeney",
+      "traffic": 500,
+      "trafficLabel": "500+",
+      "pubDate": "Tue, 1 Dec 2026 23:00:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "Why Penrite resisted temptation to play 'dirty pool'",
+          "url": "https://www.supercars.com/news/supercars-news-2026-penrite-racing-championship-fight-tactics-fair-battle-kai-allen-cool-down-lap-adelaide",
+          "source": "Supercars"
+        },
+        {
+          "title": "$825,000 fine comes into play after dicey Broc Feeney moment in Supercars grand final",
+          "url": "https://au.news.yahoo.com/rule-breach-that-would-have-triggered-825000-fine-amid-broc-feeneys-supercars-triumph-235705355.html",
+          "source": "Yahoo News Australia"
+        },
+        {
+          "title": "‘Playing smart’: Dodgy Supercars teams threatened with $800k fine",
+          "url": "https://www.codesports.com.au/motorsport/supercars/supercars-teams-threatened-with-800k-fine-ahead-of-adelaide-grand-final/news-story/40bf558c9e64b389c7eb0f499d8bcb2f",
+          "source": "CODE Sports"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "britney spears",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Wed, 2 Dec 2026 00:10:00 -0800",
+      "geo": "US",
+      "newsItems": [
+        {
+          "title": "Britney Spears Makes Rare Outing With Son Sean Preston Federline in NYC",
+          "url": "https://www.eonline.com/news/1438479/britney-spears-sean-preston-federline-have-rare-dinner-outing-in-nyc",
+          "source": "E! News"
+        },
+        {
+          "title": "Britney Spears Goes to Dinner with Son Sean Preston, 21, in N.Y.C., Plus Robert Pattinson and More",
+          "url": "https://people.com/star-tracks-monday-november-30-2026-new-celebrity-photos-updated-daily-12287820",
+          "source": "People.com"
+        },
+        {
+          "title": "Britney Spears reunites with estranged family for Thanksgiving following surprise apology after years of feuding",
+          "url": "https://pagesix.com/2026/11/25/celebrity-news/britney-spears-reuniting-with-estranged-family-for-thanksgiving-after-surprise-apology-following-years-of-feuding/",
+          "source": "Page Six"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "hunting wives season 3",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Tue, 1 Dec 2026 23:20:00 -0800",
+      "geo": "US",
+      "newsItems": [
+        {
+          "title": "Dove Cameron Joins ‘The Hunting Wives’ Season 3",
+          "url": "https://deadline.com/2026/12/dove-cameron-the-hunting-wives-season-3-cast-1237237270/",
+          "source": "Deadline"
+        },
+        {
+          "title": "‘The Hunting Wives’ Casts Dove Cameron for Season 3",
+          "url": "https://www.hollywoodreporter.com/tv/tv-news/the-hunting-wives-season-3-dove-cameron-1236766490/",
+          "source": "The Hollywood Reporter"
+        },
+        {
+          "title": "Dove Cameron’s New Netflix TV Show Role Comes With an Erotic Twist",
+          "url": "https://www.yahoo.com/entertainment/tv/articles/dove-cameron-netflix-tv-show-233912215.html",
+          "source": "Yahoo"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Contains \"season\" — commonly a protected mark or event name."
+      ]
+    },
+    {
+      "title": "hltv",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Tue, 1 Dec 2026 23:10:00 -0800",
+      "geo": "US",
+      "newsItems": [
+        {
+          "title": "OG terminate CS2 contracts, pause division, HLTV reports",
+          "url": "https://pley.gg/cs2/og-terminate-cs2-contracts-pause-division-hltv-reports/",
+          "source": "Pley.gg"
+        },
+        {
+          "title": "OG Pause CS2 Division, HLTV Reports Citing Sources",
+          "url": "https://rg.org/news/esports/og-pause-cs2-division-hltv-reports-contracts-terminated",
+          "source": "RG.org"
+        },
+        {
+          "title": "OG Terminates CS2 Player Contracts and Suspends Division",
+          "url": "https://cwibc.co.id/en/og-terminates-cs2-player-contracts",
+          "source": "cwibc.co.id"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "floyd mayweather",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Tue, 1 Dec 2026 23:10:00 -0800",
+      "geo": "US",
+      "newsItems": [
+        {
+          "title": "Ex-business manager alleges Mayweather ordered attack as both file lawsuits",
+          "url": "https://www.espn.com/boxing/story/_/id/50647741/mayweather-ex-business-manager-lawsuits-ordered-attack",
+          "source": "ESPN"
+        },
+        {
+          "title": "Floyd Mayweather Jr. accused of ordering brutal attack on ex-adviser in federal racketeering lawsuit",
+          "url": "https://sports.yahoo.com/boxing/article/floyd-mayweather-accused-of-ordering-brutal-attack-on-ex-adviser-in-federal-racketeering-lawsuit-002817806.html",
+          "source": "Yahoo Sports"
+        },
+        {
+          "title": "Jona Rechnitz accuses Floyd Mayweather of orchestrating violent assault",
+          "url": "https://therealdeal.com/new-york/2026/12/01/rechnitz-allegedly-beat-with-bat-by-mayweather-associate/",
+          "source": "The Real Deal"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Coverage from espn.com — league/studio/label IP very likely.",
+        "Reads as news/current affairs (\"lawsuit\") rather than an aesthetic."
+      ]
+    },
+    {
+      "title": "singapore airlines",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Tue, 1 Dec 2026 22:50:00 -0800",
+      "geo": "US",
+      "newsItems": [
+        {
+          "title": "Singapore Airlines, Tata to Invest Over $3 Billion in Struggling Air India",
+          "url": "https://www.wsj.com/business/airlines/singapore-airlines-to-invest-up-to-940-7m-in-struggling-air-india-98921a2e",
+          "source": "WSJ"
+        },
+        {
+          "title": "Singapore Airlines backs Air India with up to $936 million capital injection",
+          "url": "https://www.reuters.com/world/india/singapore-airlines-inject-up-936-million-into-air-india-maintain-stake-2026-12-01/",
+          "source": "Reuters"
+        },
+        {
+          "title": "SIA to pump another $1.2 billion into struggling Air India",
+          "url": "https://www.straitstimes.com/business/sia-to-pump-another-1-21-billion-into-air-india-as-losses-mount",
+          "source": "The Straits Times"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.1,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights).",
+        "Mainstream news coverage — event-driven, not a durable merch niche."
+      ]
+    },
+    {
+      "title": "thomas rew",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Wed, 2 Dec 2026 00:00:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "Australia vs England LIVE: Fifth T20, Manuka Oval, Canberra - cricket score, commentary & updates",
+          "url": "https://www.bbc.co.uk/sport/cricket/live/cy8dmnem23yt",
+          "source": "BBC"
+        },
+        {
+          "title": "Thomas Rew takes next step up as third youngest man to represent England",
+          "url": "https://www.theguardian.com/sport/2026/dec/01/thomas-rew-england-australia-t20-cricket",
+          "source": "The Guardian"
+        },
+        {
+          "title": "AUS vs ENG 2026/27, AUS vs ENG 5th T20I Match Preview - Rew set for debut as England look to keep Australia down",
+          "url": "https://www.cricinfo.com/series/england-in-australia-2026-27-1528677/australia-vs-england-5th-t20i-1528710/match-preview",
+          "source": "Cricinfo"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.1,
+      "printable": false,
+      "reasons": [
+        "Contains \"vs\" — commonly a protected mark or event name.",
+        "Mainstream news coverage — event-driven, not a durable merch niche."
+      ]
+    },
+    {
+      "title": "christmas jumper day",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Wed, 2 Dec 2026 00:00:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "Christmas Jumper Day 2026: Date for Save the Children UK event",
+          "url": "https://www.lbc.co.uk/article/when-christmas-jumper-day-2026-5HjdnrJ_2/",
+          "source": "LBC"
+        },
+        {
+          "title": "23 Options For Christmas Jumper Day, From Tasteful To Tacky",
+          "url": "https://www.huffingtonpost.co.uk/entry/best-christmas-jumpers-jumper-day-fairisle_uk_6b0eed08e4b06187a545960e",
+          "source": "HuffPost UK"
+        },
+        {
+          "title": "Join The Light Fund and Licensing International on Thursday to raise funds for Save the Children's Christmas Jumper Day campaign",
+          "url": "https://www.brandsuntapped.com/join-the-light-fund-and-licensing-international-on-thursday-to-raise-funds-for-save-the-childrens-christmas-jumper-day-campaign/",
+          "source": "Brands Untapped"
+        }
+      ],
+      "trademarkRisk": "low",
+      "podRelevance": 0.75,
+      "printable": true,
+      "reasons": [
+        "Matches print-on-demand vocabulary (\"christmas\")."
+      ]
+    },
+    {
+      "title": "cidadania",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Tue, 1 Dec 2026 23:20:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "CRAS Itinerante leva serviços de cidadania ao Conjunto Beira-Mar, no Janga",
+          "url": "https://tvnova.tv.br/jornalfatonovo/cras-itinerante-leva-servicos-de-cidadania-ao-conjunto-beira-mar-no-janga/",
+          "source": "TV Nova Nordeste"
+        },
+        {
+          "title": "Santos promove programação especial voltada à cidadania, igualdade e direitos humanos",
+          "url": "https://www.santos.sp.gov.br/?q=noticia/santos-promove-programacao-especial-voltada-a-cidadania-igualdade-e-direitos-humanos",
+          "source": "Prefeitura de Santos |"
+        },
+        {
+          "title": "Comissão avalia projetos finalistas na área de Saúde Pública do Programa Embaixadores da Cidadania",
+          "url": "https://goias.gov.br/saude/comissao-avalia-projetos-finalistas-na-area-de-saude-publica-do-programa-embaixadores-da-cidadania/",
+          "source": "Goias.GOV"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "fish kill",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Wed, 2 Dec 2026 00:10:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "High eutrophication in Bengaluru lakes leading to fish kill",
+          "url": "https://www.newindianexpress.com/cities/bengaluru/2026/Dec/02/high-eutrophication-in-bengaluru-lakes-leading-to-fish-kill",
+          "source": "The New Indian Express"
+        },
+        {
+          "title": "Fish gasp for air in Jakkur Lake as oxygen levels drop",
+          "url": "https://bangaloremirror.indiatimes.com/bangalore/civic/fish-gasp-for-air-in-jakkur-lake-as-oxygen-levels-drop/articleshow/136227215.cms",
+          "source": "Bangalore Mirror"
+        },
+        {
+          "title": "Fishkill at Bengaluru’s Jakkur Lake; sewage leak suspected",
+          "url": "https://timesofindia.indiatimes.com/city/bengaluru/fishkill-at-bengalurus-jakkur-lake-sewage-leak-suspected/articleshow/136229112.cms",
+          "source": "The Times of India"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "36ers vs sem phoenix",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Wed, 2 Dec 2026 00:00:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "36ers vs Phoenix Prediction & Tips: NBL27 Round 11",
+          "url": "https://www.beforeyoubet.com.au/36ers-vs-phoenix-prediction-tips-nbl27-round-11",
+          "source": "Before You Bet"
+        },
+        {
+          "title": "NBL Round 11 2026: Tips & Predictions",
+          "url": "https://www.ladbrokes.com.au/blog/2026/12/01/nbl-round-11-predictions/",
+          "source": "Ladbrokes"
+        },
+        {
+          "title": "MATCH PREVIEW: Phoenix to ignite second half of the season against Adelaide",
+          "url": "https://www.semphoenix.com.au/news/match-preview-phoenix-to-ignite-second-half-of-the-season-against-adelaide",
+          "source": "SE Melbourne Phoenix"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Contains \"vs\" — commonly a protected mark or event name."
+      ]
+    },
+    {
+      "title": "motorsport",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Tue, 1 Dec 2026 23:40:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "GRM teen to team up with Bathurst crash victim",
+          "url": "https://www.v8sleuth.com.au/grm-teen-to-team-up-with-bathurst-crash-victim/",
+          "source": "V8 Sleuth"
+        },
+        {
+          "title": "Garry Rogers Motorsport protege to make GT3 racing debut",
+          "url": "https://speedcafe.com/motorsport-news-2026-lachlan-evennett-sepang-12-hours-entry-craft-bamboo-racing-comments-details/",
+          "source": "Speedcafe.com"
+        },
+        {
+          "title": "Lachlan Evennett to make GT3 debut at Sepang 12 Hour",
+          "url": "https://autoaction.com.au/2026/12/02/lachlan-evennett-gt3-debut-sepang-12-hour",
+          "source": "Auto Action"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.1,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights).",
+        "Reads as news/current affairs (\"crash\") rather than an aesthetic."
+      ]
+    },
+    {
+      "title": "matildas geelong",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Tue, 1 Dec 2026 23:00:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "Live: Matildas after more of the same in second Colombia friendly",
+          "url": "https://www.abc.net.au/news/2026-12-02/matildas-vs-colombia-live-soccer-updates/107453158",
+          "source": "ABC News & Headlines – Australian Broadcasting Corporation"
+        },
+        {
+          "title": "Aussie confident ahead of clash with Colombia",
+          "url": "https://www.nine.com.au/sport/football/videos/aussie-confident-ahead-of-clash-with-colombia/cmx3zu8r000070hlen2oqtyzq",
+          "source": "Nine.com.au"
+        },
+        {
+          "title": "Matildas stars make ‘emotional’ comeback",
+          "url": "https://www.dailytelegraph.com.au/sport/football/matildas-vs-colombia-live/news-story/de443fd78750288a34bae623146e0d6f",
+          "source": "The Daily Telegraph"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "kevin porter jr",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Wed, 2 Dec 2026 00:10:00 -0800",
+      "geo": "US",
+      "newsItems": [
+        {
+          "title": "Magic Notes: Isaac, Porter Jr., Rebounding",
+          "url": "https://www.hoopsrumors.com/2026/12/magic-notes-isaac-porter-jr-rebounding.html",
+          "source": "Hoops Rumors"
+        },
+        {
+          "title": "OVERLOOKED: Orlando Magic’s Case to KEEP Wendell Carter Jr. | Kevin Porter Jr.s' debut",
+          "url": "https://www.khou.com/video/sports/locked-on/lo-orlando/magic-show/overlooked-orlando-magics-case-to-keep-wendell-carter-jr-kevin-porter-jrs-debut/535-bc54d501-b0ed-4ca3-94cd-7c0ce04027ad",
+          "source": "KHOU"
+        },
+        {
+          "title": "Indeterminate Timeline for Magic's Isaac Reflects Poorly on Jeff Weltman",
+          "url": "https://sports.yahoo.com/nba/articles/indeterminate-timeline-magics-isaac-reflects-002457643.html",
+          "source": "Yahoo Sports"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "radio",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Tue, 1 Dec 2026 23:30:00 -0800",
+      "geo": "US",
+      "newsItems": [
+        {
+          "title": "Meghan Markle to Host Festive Radio Show After Revealing Station Was One of the Things She Missed Most About U.K.",
+          "url": "https://people.com/meghan-markle-to-host-festive-radio-show-on-one-of-her-favorite-stations-12291365",
+          "source": "People.com"
+        },
+        {
+          "title": "MEGHAN, DUCHESS OF SUSSEX TO HOST MAGIC RADIO FESTIVE SHOW",
+          "url": "https://www.bauermedia.co.uk/news/meghan-duchess-of-sussex-to-host-magic-radio-festive-show/",
+          "source": "Bauer Media"
+        },
+        {
+          "title": "Duchess Meghan to host her first-ever radio show",
+          "url": "https://www.usatoday.com/story/entertainment/royals/2026/12/01/meghan-radio-show-magic-fm-christmas-lilibet/93030168007/",
+          "source": "USA Today"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.1,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights).",
+        "Mainstream news coverage — event-driven, not a durable merch niche."
+      ]
+    },
+    {
+      "title": "seismic wave",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Tue, 1 Dec 2026 23:20:00 -0800",
+      "geo": "US",
+      "newsItems": [
+        {
+          "title": "Scientists Discover How Tiny Tremors May Trigger Earthquakes Thousands of Miles Away",
+          "url": "https://scitechdaily.com/scientists-discover-how-tiny-tremors-may-trigger-earthquakes-thousands-of-miles-away/",
+          "source": "SciTechDaily"
+        },
+        {
+          "title": "‘Groundshaking’ new study transforms our knowledge of remotely triggered earthquakes",
+          "url": "https://www.thebrighterside.news/post/groundshaking-new-study-transforms-our-knowledge-of-remotely-triggered-earthquakes/",
+          "source": "The Brighter Side of News"
+        },
+        {
+          "title": "6.8-magnitude earthquake strikes southern Mexico",
+          "url": "https://www.cnn.com/2026/11/30/americas/mexico-earthquake-chiapas-intl",
+          "source": "CNN"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights).",
+        "Mainstream news coverage — event-driven, not a durable merch niche.",
+        "Reads as news/current affairs (\"earthquake\") rather than an aesthetic."
+      ]
+    },
+    {
+      "title": "kash patel",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Wed, 2 Dec 2026 00:10:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "NHL salutes Phil Kessel’s U.S. Hockey Hall of Fame induction",
+          "url": "https://digg.com/sports/hlt8811e",
+          "source": "Digg"
+        },
+        {
+          "title": "Major global news moments of November, in AP photos",
+          "url": "https://www.bastillepost.com/global/article/6411359-major-global-news-moments-of-november-in-ap-photos",
+          "source": "巴士的報"
+        },
+        {
+          "title": "Capitals celebrate 2026 USHHOF inductees before game",
+          "url": "https://www.nhl.com/news/topic/short-shifts/washington-capitals-celebrate-2026-ushhof-inductees",
+          "source": "NHL.com"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Coverage from nhl.com — league/studio/label IP very likely."
+      ]
+    },
+    {
+      "title": "wow forever hotfixes",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Wed, 2 Dec 2026 00:00:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "WoW: Forever Hotfixes - December 1, 2026 — World of Warcraft",
+          "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-1-2026",
+          "source": "Blizzard News"
+        },
+        {
+          "title": "WoW Forever: Lockout and ID Reset for Dungeons and Raids – how often there’s loot",
+          "url": "https://mein-mmo.de/en/wow-forever-id-reset-for-dungeons-and-raids-how-often-theres-loot,1598570/",
+          "source": "Mein-MMO"
+        },
+        {
+          "title": "WoW Forever Server Maintenance Today (December 2): Downtime Schedule, Server Status & Latest Updates",
+          "url": "https://www.mmoexp.com/News/wow-forever-server-maintenance-today-december-2-downtime-schedule-server-status-latest-updates.html",
+          "source": "MMOexp"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "timothée chalamet",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Tue, 1 Dec 2026 23:40:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "Timothée Chalamet, Jacob Elordi Spent Thanksgiving with the Kardashians (Exclusive Source)",
+          "url": "https://people.com/timothee-chalamet-jacob-elordi-spent-thanksgiving-with-kardashian-jenner-family-exclusive-source-12290193",
+          "source": "People.com"
+        },
+        {
+          "title": "Timothée Chalamet Details Thanksgiving With Girlfriend Kylie Jenner in Palm Springs",
+          "url": "https://www.eonline.com/news/1438516/timothee-chalamet-spent-thanksgiving-with-kylie-jenner-in-palm-springs",
+          "source": "E! News"
+        },
+        {
+          "title": "Timothee Chalamet Confirms He Spent Thanksgiving with Kylie Jenner, But That Wasn’t the Original Plan",
+          "url": "https://www.imdb.com/news/ni66135258/?ref_=nwc_art_perm",
+          "source": "IMDb"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "royal mint",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Tue, 1 Dec 2026 23:40:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "Queen Camilla to appear on Royal Mint coins for first time",
+          "url": "https://www.bbc.co.uk/news/articles/cqzjr0909080o",
+          "source": "BBC"
+        },
+        {
+          "title": "I designed Queen Camilla’s coin portrait. There’s a beauty and honesty in her face as it really is",
+          "url": "https://www.telegraph.co.uk/news/2026/12/01/designed-queen-camilla-80th-birthday-coin/",
+          "source": "The Telegraph"
+        },
+        {
+          "title": "Queen Camilla's portrait among first batch of new Royal Mint coins for 2027",
+          "url": "https://news.sky.com/story/queen-camillas-portrait-among-first-batch-of-new-royal-mint-coins-for-2027-13618442",
+          "source": "Sky News"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.1,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights).",
+        "Mainstream news coverage — event-driven, not a durable merch niche."
+      ]
+    },
+    {
+      "title": "stardew valley 1.7 update",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Wed, 2 Dec 2026 00:10:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "Stardew Valley Creator Officially Teases Something Big for Long-awaited Update",
+          "url": "https://www.polygon.com/stardew-valley-1-7-update-joja-run-pierre-tease/",
+          "source": "Polygon.com"
+        },
+        {
+          "title": "Stardew Valley may finally get \"true Joja route,\" fans theorize after ConcernedApe's latest post",
+          "url": "https://tech.yahoo.com/gaming/articles/stardew-valley-may-finally-true-121409659.html",
+          "source": "Yahoo Tech"
+        },
+        {
+          "title": "ConcernedApe Shares New Stardew Valley 1.7 Image And Speculation Is Running Wild",
+          "url": "https://opencritic.com/news/40616/concernedape-shares-new-stardew-valley-1-7-image-and-speculation-is-running-wild",
+          "source": "OpenCritic"
+        }
+      ],
+      "trademarkRisk": "low",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": []
+    },
+    {
+      "title": "crunchyroll",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Tue, 1 Dec 2026 23:40:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "Crunchyroll Manga International Expansion Adds New Series on December 7 with One Piece, Jujutsu Kaisen and More",
+          "url": "https://www.crunchyroll.com/news/announcements/2026/12/1/crunchyroll-manga-international-expansion-december-7-catalog",
+          "source": "Crunchyroll"
+        },
+        {
+          "title": "Crunchyroll Manga Adds Dorohedoro, Alice in Borderland, Hirayasumi & More Manga for December 2026",
+          "url": "https://www.anitrendz.com/news/2026/12/01/crunchyroll-manga-adds-dorohedoro-alice-in-borderland-hirayasumi-more-manga-for-december-2026",
+          "source": "Anime Trending"
+        },
+        {
+          "title": "Crunchyroll Manga adding 60+ titles to digital library",
+          "url": "https://www.advanced-television.com/2026/12/01/crunchyroll-manga-adding-60-titles-to-digital-library/",
+          "source": "Advanced Television"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "tommy condell",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Tue, 1 Dec 2026 20:40:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "Blue Bombers Name Anthony Calvillo Head Coach",
+          "url": "https://bluebombers.com/article/blue-bombers-name-anthony-calvillo-head-coach",
+          "source": "Winnipeg Blue Bombers"
+        },
+        {
+          "title": "Anthony Calvillo to be introduced as Winnipeg Blue Bombers head coach",
+          "url": "https://www.winnipegfreepress.com/breakingnews/2026/12/01/bombers-turn-to-ac",
+          "source": "Winnipeg Free Press"
+        },
+        {
+          "title": "Winnipeg Blue Bombers interview Anthony Calvillo for head coaching job: report",
+          "url": "https://3downnation.com/2026/11/30/winnipeg-blue-bombers-interview-anthony-calvillo-for-head-coaching-job-report/",
+          "source": "3DownNation"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "amanda bynes",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Tue, 1 Dec 2026 20:20:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "Amanda Bynes Shows Off Edgy Two-Tone Hair Transformation With Bleached Brows",
+          "url": "https://www.instyle.com/amanda-bynes-edgy-two-tone-hair-transformation-los-angeles-12292604",
+          "source": "InStyle"
+        },
+        {
+          "title": "Amanda Bynes shows off her dramatic two-tone hairstyle and fit physique amid Ozempic weight-loss journey",
+          "url": "https://www.dailymail.com/tvshowbiz/article-16334275/Amanda-Bynes-hair-Ozempic-weight-loss.html",
+          "source": "Daily Mail"
+        },
+        {
+          "title": "Amanda Bynes Debuts Two Tone Hair in Los Angeles",
+          "url": "https://cwibc.co.id/en/amanda-bynes-two-tone-hair",
+          "source": "cwibc.co.id"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "mathis preston",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Tue, 1 Dec 2026 20:20:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "B.C. boy Canucks passed over twice in the draft is dominating WHL",
+          "url": "https://dailyhive.com/vancouver/prospect-passed-over-by-canucks-dominating-whl",
+          "source": "Daily Hive"
+        },
+        {
+          "title": "Preston Named Tempo WHL Player of the Month for November",
+          "url": "https://chl.ca/whl-giants/article/preston-named-tempo-whl-player-of-the-month-for-november",
+          "source": "Canadian Hockey League"
+        },
+        {
+          "title": "Vancouver Giants forward Mathis Preston named Player of the Month",
+          "url": "https://aldergrovestar.com/2026/12/01/vancouver-giants-forward-mathis-preston-named-player-of-the-month/",
+          "source": "Aldergrove Star"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "pantone color of the year 2027",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Wed, 2 Dec 2026 00:00:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "Aqua splash Pantone colour of the year for 2027",
+          "url": "https://www.abc.net.au/news/2026-12-02/pantone-colour-of-the-year-is-aqua-splash/107450142",
+          "source": "ABC News & Headlines – Australian Broadcasting Corporation"
+        },
+        {
+          "title": "Pantone Colour of the Year 2027 announced as “motivating and sharpening” Aqua Splash",
+          "url": "https://www.dezeen.com/2026/12/01/pantone-colour-of-the-year-2027-aqua-splash/",
+          "source": "Dezeen"
+        },
+        {
+          "title": "Make a Splash! Manicures Inspired by Pantone’s Color of the Year",
+          "url": "https://www.vogue.com/article/pantones-color-of-the-year-aqua-splash-manicure",
+          "source": "Vogue"
+        }
+      ],
+      "trademarkRisk": "low",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": []
+    },
+    {
+      "title": "kash patel",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Tue, 1 Dec 2026 23:50:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "Amanda, Phil Kessel share a Hall moment as she chases a new hockey dream",
+          "url": "https://www.espn.com/olympics/story/_/id/50574606/amanda-kessel-phil-kessel-us-hockey-hall-fame",
+          "source": "ESPN"
+        },
+        {
+          "title": "U.S. Hockey legend T.J. Oshie sends clear message to Kash Patel",
+          "url": "https://sports.yahoo.com/nhl/articles/u-hockey-legend-t-j-112511122.html",
+          "source": "Yahoo Sports"
+        },
+        {
+          "title": "Oshie finds ‘home game’ as USHHOF induction has Capital flavor",
+          "url": "https://www.nhl.com/news/tj-oshie-finds-home-game-as-ushhof-induction-has-capital-flavor",
+          "source": "NHL.com"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Coverage from espn.com — league/studio/label IP very likely."
+      ]
+    },
+    {
+      "title": "electric truck",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Tue, 1 Dec 2026 23:10:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "The magical maths driving Forrest’s electric truck dream",
+          "url": "https://www.afr.com/companies/energy/the-magical-maths-driving-forrest-s-electric-truck-dream-20261202-p61j03",
+          "source": "AFR"
+        },
+        {
+          "title": "Fortescue to buy nearly 1,000 Toyota Hilux electric utes as it races to eliminate diesel",
+          "url": "https://thedriven.io/2026/12/01/fortescue-to-roll-out-nearly-1000-toyota-hilux-electric-utes-as-it-prepares-to-unveil-first-240-tonne-electric-truck/",
+          "source": "The Driven"
+        },
+        {
+          "title": "Fortescue (ASX:FMG): How Is the Iron Ore Producer Pursuing Real Zero Alongside Record Shipments?",
+          "url": "https://kalkine.com.au/news/energy/fortescue-asxfmg-how-is-the-iron-ore-producer-pursuing-real-zero-alongside-record-shipments",
+          "source": "Kalkine"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "melbourne knights fc",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Tue, 1 Dec 2026 23:00:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "Soccer clubs slammed with 144-match bans after ugly junior melee",
+          "url": "https://www.heraldsun.com.au/leader/north/sport/144-games-worth-of-bans-handed-down-after-melbourne-knights-berwick-city-under18-game/news-story/9ffd1142e55f12b366ada736f2abc3ff",
+          "source": "Herald Sun"
+        },
+        {
+          "title": "Three 30-match bans among 144 games in suspensions in Victorian youth football case",
+          "url": "https://www.highpressau.com/posts/melbourne-knights-berwick-city-football-victoria-tribunal-suspensions",
+          "source": "www.highpressau.com"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Contains \"match\" — commonly a protected mark or event name."
+      ]
+    }
+  ],
+  "youtube": [],
+  "printfulBestsellers": [],
+  "etsyNiches": [],
+  "drawBrief": {
+    "generatedFor": "2026-12-02",
+    "basis": "model-inferred",
+    "disclaimer": "Model-inferred design direction, not demand data. Evergreen niches lead; trending searches only modulate them, because daily trending topics are mostly news and sport and rarely make sellable (or legally safe) merch.",
+    "lead": {
+      "niche": "Plant parent",
+      "motifs": [
+        "single-line monstera",
+        "propagation station",
+        "terracotta row"
+      ],
+      "suggestedProducts": [
+        "mug",
+        "tote bag",
+        "poster"
+      ],
+      "why": "Evergreen rotation.",
+      "market": null
+    },
+    "support": {
+      "niche": "Cosy reading",
+      "motifs": [
+        "cat on a book stack",
+        "tea and paperback",
+        "library window light"
+      ],
+      "market": null
+    },
+    "blankSuggestion": null,
+    "timelyHooks": [
+      {
+        "topic": "christmas jumper day",
+        "geo": "GB",
+        "traffic": "200+",
+        "trademarkRisk": "low",
+        "caution": "Verify trademark/likeness clearance before printing anything tied to a trending topic."
+      }
+    ],
+    "timelyHookNote": "1 trending topic(s) passed filtering. Still verify clearance yourself."
+  }
+}
