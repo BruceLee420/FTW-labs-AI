@@ -1,0 +1,1299 @@
+{
+  "date": "2026-12-03",
+  "generatedAt": "2026-12-03T13:07:13.263Z",
+  "sources": [
+    {
+      "id": "google_trends_rss:US",
+      "status": "ok",
+      "count": 10,
+      "license": "public_first_party_feed",
+      "confidence": "medium"
+    },
+    {
+      "id": "google_trends_rss:GB",
+      "status": "ok",
+      "count": 10,
+      "license": "public_first_party_feed",
+      "confidence": "medium"
+    },
+    {
+      "id": "google_trends_rss:CA",
+      "status": "ok",
+      "count": 10,
+      "license": "public_first_party_feed",
+      "confidence": "medium"
+    },
+    {
+      "id": "google_trends_rss:AU",
+      "status": "ok",
+      "count": 10,
+      "license": "public_first_party_feed",
+      "confidence": "medium"
+    },
+    {
+      "id": "youtube_data_api",
+      "status": "not_configured",
+      "note": "Set YOUTUBE_API_KEY to enable."
+    },
+    {
+      "id": "printful_catalog_bestsellers",
+      "status": "not_configured",
+      "note": "Set PRINTFUL_TOKEN to enable."
+    },
+    {
+      "id": "etsy_open_api_v3",
+      "status": "not_configured",
+      "note": "Set ETSY_API_KEY as 'keystring:sharedsecret'."
+    }
+  ],
+  "errors": [],
+  "counts": {
+    "trends": 40,
+    "trendsPrintable": 2,
+    "youtube": 0,
+    "printfulBestsellers": 0,
+    "etsyNiches": 0
+  },
+  "trends": [
+    {
+      "title": "rory mcilroy australian open golf",
+      "traffic": 20000,
+      "trafficLabel": "20000+",
+      "pubDate": "Thu, 3 Dec 2026 02:40:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "Rory McIlroy confident of bouncing back after 'scrappy' Australian Open start",
+          "url": "https://www.espn.com.au/golf/story/_/id/50640418/australian-open-golf-round-1-results-rory-mcilroy",
+          "source": "ESPN"
+        },
+        {
+          "title": "McIlroy and Smith struggled and are still in the hunt. That spells real danger for the Open field",
+          "url": "https://www.smh.com.au/sport/golf/bit-rusty-mcilroy-backing-himself-after-first-shot-had-kingston-heath-crowd-groaning-20261203-p61jdu.html",
+          "source": "SMH.com.au"
+        },
+        {
+          "title": "'Got some teeth': Rory's favourite Aussie course bites back in 'scrappy' Aus Open start",
+          "url": "https://www.foxsports.com.au/en-AU/news/golf/australian-open-golf-2026-rory-mcilroy-first-round-scores-video-highlights/1hjn5i4josh8r18k177zdgqdgd",
+          "source": "Fox Sports"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Contains \"open\" — commonly a protected mark or event name."
+      ]
+    },
+    {
+      "title": "duncan bucknell",
+      "traffic": 2000,
+      "trafficLabel": "2000+",
+      "pubDate": "Thu, 3 Dec 2026 04:00:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "Martin St Quinton announces new significant investment",
+          "url": "https://www.gloucesterrugby.co.uk/content/martin-st-quinton-announces-new-significant-investment",
+          "source": "Gloucester Rugby"
+        },
+        {
+          "title": "Vitol commodities trader to buy stake in Prem Rugby club Gloucester",
+          "url": "https://news.sky.com/story/vitol-commodities-trader-to-buy-stake-in-prem-rugby-club-gloucester-13619538",
+          "source": "Sky News"
+        },
+        {
+          "title": "\"Huge step forward\" - Another Gallagher PREM club confirms fresh investment",
+          "url": "https://www.ruck.co.uk/prem-rugby-news/gloucester-rugby-confirm-significant-new-investment",
+          "source": "Ruck.co.uk"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "australian housing market weakening trends",
+      "traffic": 2000,
+      "trafficLabel": "2000+",
+      "pubDate": "Thu, 3 Dec 2026 02:30:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "Australian housing market suffers its worst downturn in four decades",
+          "url": "https://finance.yahoo.com/real-estate/articles/australian-housing-market-suffers-worst-131151084.html",
+          "source": "Yahoo Finance"
+        },
+        {
+          "title": "Why Australia’s House Prices Are Falling So Sharply",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-03/why-are-australian-house-prices-falling-what-s-behind-the-property-downturn",
+          "source": "Bloomberg.com"
+        },
+        {
+          "title": "Property slump's butterfly effect will be felt across the economy",
+          "url": "https://www.abc.net.au/news/2026-12-01/property-slump-will-spread-its-wings-across-the-economy/107446640",
+          "source": "ABC News & Headlines – Australian Broadcasting Corporation"
+        }
+      ],
+      "trademarkRisk": "low",
+      "podRelevance": 0.1,
+      "printable": false,
+      "reasons": [
+        "Mainstream news coverage — event-driven, not a durable merch niche."
+      ]
+    },
+    {
+      "title": "hmrc voluntary sector grant funding",
+      "traffic": 1000,
+      "trafficLabel": "1000+",
+      "pubDate": "Thu, 3 Dec 2026 04:00:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "Struggling with a tax letter? The free help Cornwall people can get",
+          "url": "https://cornishstuff.com/charities/struggling-with-a-tax-letter-the-free-help-cornwall-people-can-get/",
+          "source": "CornishStuff"
+        },
+        {
+          "title": "Thousands to benefit from extra support through HMRC funding for voluntary and community organisations",
+          "url": "https://www.gov.uk/government/news/thousands-to-benefit-from-extra-support-through-hmrc-funding-for-voluntary-and-community-organisations",
+          "source": "GOV.UK"
+        },
+        {
+          "title": "Government doubles funding to £11m for charities giving tax advice",
+          "url": "https://www.accountancydaily.co/government-doubles-funding-ps11m-charities-giving-tax-advice",
+          "source": "Business & Accountancy Daily"
+        }
+      ],
+      "trademarkRisk": "low",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": []
+    },
+    {
+      "title": "encryption",
+      "traffic": 1000,
+      "trafficLabel": "1000+",
+      "pubDate": "Thu, 3 Dec 2026 04:20:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems",
+          "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+          "source": "National Security Agency (NSA) (.gov)"
+        },
+        {
+          "title": "U.S. Agencies and Tech Giants Urge Cybersecurity Updates as A.I. Concerns Grow",
+          "url": "https://www.nytimes.com/2026/12/03/business/cybersecurity-encryption-ai-nsa.html",
+          "source": "The New York Times"
+        },
+        {
+          "title": "‘Do not ignore this.’ World’s biggest tech, AI firms urge adoption of advanced encryption",
+          "url": "https://www.cnn.com/2026/12/03/business/encryption-threat-post-quantum-computing-intl",
+          "source": "CNN"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.1,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights).",
+        "Mainstream news coverage — event-driven, not a durable merch niche."
+      ]
+    },
+    {
+      "title": "casino gta6",
+      "traffic": 1000,
+      "trafficLabel": "1000+",
+      "pubDate": "Thu, 3 Dec 2026 03:10:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "Rockstar Explains Why You Can't Enter 'GTA 6's' Casinos",
+          "url": "https://www.forbes.com/sites/brianmazique/2026/12/02/rockstar-built-2-casinos-in-gta-6-and-locked-the-doors---heres-why/",
+          "source": "Forbes"
+        },
+        {
+          "title": "GTA 6: Can You Gamble At The Casino?",
+          "url": "https://screenrant.com/gta-6-casino-gamble-rockstar-plans/",
+          "source": "ScreenRant"
+        },
+        {
+          "title": "GTA 6 Keeps Two Casinos Locked to Protect Its Economy",
+          "url": "https://journalarta.com/en/2026/12/03/gta-6-locked-casinos-rockstar-reason/",
+          "source": "JournalArta"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "check powerball ticket",
+      "traffic": 1000,
+      "trafficLabel": "1000+",
+      "pubDate": "Thu, 3 Dec 2026 02:30:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "Check your tickets! $50,000 winning Powerball ticket sold in northern Kentucky",
+          "url": "https://www.whas11.com/article/news/lottery/check-your-tickets-50000-winning-powerball-ticket-sold-northern-kentucky/417-e3b56e0f-088c-4378-8cab-2d72b7da5275",
+          "source": "WHAS11"
+        },
+        {
+          "title": "Powerball ticket worth $50,000 unclaimed after purchase in Campbell County",
+          "url": "https://www.wnky.com/powerball-ticket-worth-50000-unclaimed-after-purchase-in-campbell-county/",
+          "source": "WNKY"
+        },
+        {
+          "title": "Powerball ticket worth $50,000 sold in Northern Kentucky",
+          "url": "https://local12.com/news/local/powerball-ticket-worth-50000-sold-northern-kentucky-highland-heights-alexandria-pike",
+          "source": "WKRC"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "rockstar gta vi",
+      "traffic": 500,
+      "trafficLabel": "500+",
+      "pubDate": "Thu, 3 Dec 2026 04:40:00 -0800",
+      "geo": "US",
+      "newsItems": [
+        {
+          "title": "Rockstar Employees Rejected Union Over 'GTA VI' Bonuses, Tensions With Organizers, Bad Timing",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-02/rockstar-employees-rejected-union-over-gta-vi-bonuses-tensions-bad-timing",
+          "source": "Bloomberg.com"
+        },
+        {
+          "title": "Rockstar employees share thoughts on unsuccessful union recognition vote",
+          "url": "https://www.gamedeveloper.com/business/rockstar-employees-vote-against-union-recognition-with-arguments-on-both-sides",
+          "source": "Game Developer"
+        },
+        {
+          "title": "Rockstar devs reportedly feared their GTA 6 bonuses would be at risk if union vote succeeded",
+          "url": "https://www.yahoo.com/news/politics/articles/rockstar-devs-reportedly-feared-gta-215355859.html",
+          "source": "Yahoo"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.1,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights).",
+        "Mainstream news coverage — event-driven, not a durable merch niche."
+      ]
+    },
+    {
+      "title": "lexi thomas",
+      "traffic": 500,
+      "trafficLabel": "500+",
+      "pubDate": "Thu, 3 Dec 2026 04:30:00 -0800",
+      "geo": "US",
+      "newsItems": [
+        {
+          "title": "Maryland woman accused of faking cancer faces felony theft charges",
+          "url": "https://abcnews.com/US/maryland-woman-accused-faking-cancer-faces-felony-theft/story?id=138579508",
+          "source": "ABC News - Breaking News, Latest News and Videos"
+        },
+        {
+          "title": "‘She’s just diabolical’: Lexi Thomas’ ex-friends pack court in cancer fraud case",
+          "url": "https://wtop.com/maryland/2026/12/shes-just-diabolical-lexi-thomas-ex-friends-pack-court-in-cancer-fraud-case/",
+          "source": "WTOP News"
+        },
+        {
+          "title": "Maryland woman indicted in alleged GoFundMe cancer scam case faces April trial",
+          "url": "https://foxbaltimore.com/news/local/maryland-woman-indicted-alleged-gofundme-cancer-scam-case-april-trial-howard-montgomery-county-podcast-grand-jury-attorney",
+          "source": "WBFF"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.1,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights).",
+        "Reads as news/current affairs (\"court\") rather than an aesthetic."
+      ]
+    },
+    {
+      "title": "fintan slye",
+      "traffic": 500,
+      "trafficLabel": "500+",
+      "pubDate": "Thu, 3 Dec 2026 04:00:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "Boss of Britain’s grid operator quits abruptly",
+          "url": "https://www.telegraph.co.uk/business/2026/12/03/boss-of-britains-grid-operator-exits-abruptly/",
+          "source": "The Telegraph"
+        },
+        {
+          "title": "Fintan Slye resigns as Neso chief executive",
+          "url": "https://www.thetimes.com/business/companies-markets/article/fintan-slye-resigns-as-neso-chief-executive-hqfvx0wl9",
+          "source": "The Times"
+        },
+        {
+          "title": "Boss of UK’s grid operator resigns after mounting pressure over power supply warnings",
+          "url": "https://www.independent.co.uk/news/uk/home-news/neso-uk-ceo-fintan-slye-resignation-b3096141.html",
+          "source": "The Independent"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "madonna merkin",
+      "traffic": 500,
+      "trafficLabel": "500+",
+      "pubDate": "Thu, 3 Dec 2026 04:00:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "Madonna had a custom merkin made on the set of her V magazine shoot",
+          "url": "https://pagesix.com/2026/11/30/style/madonna-had-a-custom-merkin-made-on-the-set-of-her-v-magazine-shoot/",
+          "source": "Page Six"
+        },
+        {
+          "title": "Madonna's new look at 68 surprised people.",
+          "url": "https://en.haberler.com/madonna-s-new-look-at-68-surprised-people-2348429/",
+          "source": "Haberler.com"
+        },
+        {
+          "title": "Madonna Debuts a Shocking Hair Transformation in Sheer Gothic Naked Dress Dripping With Black Cherries",
+          "url": "https://www.instyle.com/madonna-black-hair-sheer-nude-corset-dress-black-cherries-v-magazine-12288772",
+          "source": "InStyle"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "chien",
+      "traffic": 500,
+      "trafficLabel": "500+",
+      "pubDate": "Thu, 3 Dec 2026 03:10:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "Elle reçoit une amende de 1343$ pour avoir promené son chien sans laisse",
+          "url": "https://www.noovo.info/nouvelles/societe/article/une-amende-salee-de-1343-pour-un-chien-sans-laisse/",
+          "source": "Noovo Info"
+        },
+        {
+          "title": "1343 $ d’amende pour avoir promené son chien sans laisse",
+          "url": "https://www.latribune.ca/actualites/2026/11/28/1343-damende-pour-avoir-promene-son-chien-sans-laisse-2XBGY7E755B3RMEP3SV3D5HQEI/",
+          "source": "La Tribune"
+        },
+        {
+          "title": "Elle reçoit une amende de 1343 $ pour avoir promené son chien sans laisse",
+          "url": "https://www.noovo.info/videos/2026/12/01/elle-recoit-une-amende-de-1343-pour-avoir-promene-son-chien-sans-laisse/",
+          "source": "Noovo Info"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "lachlan murdoch christmas party",
+      "traffic": 500,
+      "trafficLabel": "500+",
+      "pubDate": "Thu, 3 Dec 2026 04:00:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "Revealed: Who got the nod for Lachlan Murdoch’s elite Christmas party",
+          "url": "https://www.smh.com.au/cbd/revealed-who-gets-the-nod-for-lachlan-murdoch-s-elite-christmas-party-20261203-p61jmh.html",
+          "source": "SMH.com.au"
+        },
+        {
+          "title": "Revealed: Who got the nod for Lachlan Murdoch’s elite Christmas party",
+          "url": "https://www.theage.com.au/cbd/revealed-who-gets-the-nod-for-lachlan-murdoch-s-elite-christmas-party-20261203-p61jmh.html",
+          "source": "The Age"
+        },
+        {
+          "title": "Who’s who at Lachlan Murdoch’s Christmas party",
+          "url": "https://www.afr.com/rear-window/who-s-who-at-lachlan-murdoch-s-christmas-party-20261203-p61jh2",
+          "source": "AFR"
+        }
+      ],
+      "trademarkRisk": "low",
+      "podRelevance": 0.75,
+      "printable": true,
+      "reasons": [
+        "Matches print-on-demand vocabulary (\"christmas\")."
+      ]
+    },
+    {
+      "title": "taylor swift pregnancy rumours",
+      "traffic": 500,
+      "trafficLabel": "500+",
+      "pubDate": "Thu, 3 Dec 2026 03:40:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "Taylor Swift Is Pretty in Pink While in Los Angeles, Plus Julia Roberts, Eiza González, Bryce Dallas Howard and More",
+          "url": "https://people.com/star-tracks-thursday-december-03-2026-new-celebrity-photos-updated-daily-12300402",
+          "source": "People.com"
+        },
+        {
+          "title": "Taylor Swift Shows Off Her Wedding Rings in a Bejeweled Minidress at a Women in Entertainment Event in L.A.",
+          "url": "https://www.elle.com/culture/celebrities/a74591210/taylor-swift-wedding-rings-bejeweled-minidress-la-event/",
+          "source": "ELLE"
+        },
+        {
+          "title": "Taylor Swift Puts New Hairstyle on Display at Women in Entertainment Gala",
+          "url": "https://www.eonline.com/news/1438547/taylor-swift-steps-out-in-new-hairstyle-at-women-in-entertainment-gala-2026",
+          "source": "E! News"
+        }
+      ],
+      "trademarkRisk": "low",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": []
+    },
+    {
+      "title": "bge power outage",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Thu, 3 Dec 2026 04:50:00 -0800",
+      "geo": "US",
+      "newsItems": [
+        {
+          "title": "Nor'easter leaves Baltimore region soaked; downed trees cause scattered power outages",
+          "url": "https://www.cbsnews.com/baltimore/news/noreaster-baltimore-maryland-rain-trees-power-outages/",
+          "source": "CBS News"
+        },
+        {
+          "title": "‘It’s frustrating’: Resident on 5th day without power at Arrive Wheaton apartments",
+          "url": "https://wtop.com/maryland/2026/11/its-frustrating-resident-on-5th-day-without-power-at-arrive-wheaton-apartments/",
+          "source": "WTOP News"
+        },
+        {
+          "title": "Nor'easter damages homes and trees in Baltimore area",
+          "url": "https://www.wbaltv.com/article/baltimore-noreaster-downed-trees-home-damage/74551957",
+          "source": "WBAL-TV"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "kandi burruss",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Thu, 3 Dec 2026 04:40:00 -0800",
+      "geo": "US",
+      "newsItems": [
+        {
+          "title": "Oop! #KandiBurruss is opening up about why she and #ToddTucker separated 👀! (🎥: @rcuncensored) ✍🏾: #TSRStaffSt",
+          "url": "https://www.instagram.com/reel/DgdEon_ygui/",
+          "source": "Instagram"
+        },
+        {
+          "title": "A Courtside Scheme That Todd Set Up? Kandi Alleges All-Star Game Betrayal Led To Marital Meltdown, Todd Claps Back—‘She Wants To Control The Narrative’",
+          "url": "https://bossip.com/4659289/kandi-burruss-speaks-on-alleged-todd-tucker-infidelity/",
+          "source": "Bossip"
+        },
+        {
+          "title": "Kandi Burruss Gets Vulnerable About Her Divorce In New Six-Part Docuseries",
+          "url": "https://www.essence.com/uncategorized/kandi-burruss-vulnerable-divorce-six-part-docuseries/",
+          "source": "www.essence.com"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Contains \"game\" — commonly a protected mark or event name."
+      ]
+    },
+    {
+      "title": "christmas music",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Thu, 3 Dec 2026 04:40:00 -0800",
+      "geo": "US",
+      "newsItems": [
+        {
+          "title": "How AOC’s Christmas song choice split and confused MAGA",
+          "url": "https://www.the-independent.com/news/world/americas/us-politics/aoc-christmas-song-maga-b3095829.html",
+          "source": "The Independent"
+        },
+        {
+          "title": "Fox News' Tomi Lahren Faces Backlash Over Comment About AOC's Favorite Christmas Song",
+          "url": "https://www.tvinsider.com/1306700/fox-news-tomi-lahren-aoc-favorite-christmas-song/",
+          "source": "TV Insider"
+        },
+        {
+          "title": "Conservatives clash after critics attack AOC for picking a Spanish Nativity carol",
+          "url": "https://www.independent.co.uk/bulletin/news/ocasio-cortez-burrito-belen-christmas-conservative-b3095919.html",
+          "source": "The Independent"
+        }
+      ],
+      "trademarkRisk": "low",
+      "podRelevance": 0.75,
+      "printable": true,
+      "reasons": [
+        "Matches print-on-demand vocabulary (\"christmas\")."
+      ]
+    },
+    {
+      "title": "attack submarine",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Thu, 3 Dec 2026 04:40:00 -0800",
+      "geo": "US",
+      "newsItems": [
+        {
+          "title": "US pushes to arm its largest attack submarine fleet with nuclear missiles as Africa defends its 30-year-old nuclear-free zone",
+          "url": "https://africa.businessinsider.com/local/markets/us-pushes-to-arm-its-largest-attack-submarine-fleet-with-nuclear-missiles-as-africa/7gtte5k",
+          "source": "Business Insider Africa"
+        },
+        {
+          "title": "US Navy pushes ahead with submarine-launched nuclear cruise missile programme",
+          "url": "https://www.scmp.com/news/china/military/article/3376032/us-navy-pushes-ahead-submarine-launched-nuclear-cruise-missile-programme",
+          "source": "South China Morning Post"
+        },
+        {
+          "title": "Raytheon Taps Anduril For Nuclear Missile Work As AI-Era Startups Challenge Defense Primes",
+          "url": "https://www.benzinga.com/news/contracts/26/11/63690482/raytheon-taps-anduril-for-nuclear-missile-work-as-ai-era-startups-challenge-defense-primes",
+          "source": "Benzinga"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "crwd stock",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Thu, 3 Dec 2026 04:30:00 -0800",
+      "geo": "US",
+      "newsItems": [
+        {
+          "title": "Why Is CrowdStrike Stock Surging Today?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/why-crowdstrike-stock-surging-today-115321757.html",
+          "source": "Yahoo Finance"
+        },
+        {
+          "title": "At AWS re:Invent, CrowdStrike Connects Build to Runtime to Secure the Cloud AI Runs On",
+          "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-connects-build-to-runtime-aws-reinvent/",
+          "source": "CrowdStrike.com"
+        },
+        {
+          "title": "CrowdStrike Soars 10% in a Week, Palo Alto Up 12%, as Kurtz Calls AI Agents “the New Apex Predator”",
+          "url": "https://www.tikr.com/blog/crowdstrike-soars-10-in-a-week-palo-alto-up-12-as-kurtz-calls-ai-agents-the-new-apex-predator?ref=tikrblog",
+          "source": "TIKR.com"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.1,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights).",
+        "Reads as news/current affairs (\"stock\") rather than an aesthetic."
+      ]
+    },
+    {
+      "title": "school closures colorado",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Thu, 3 Dec 2026 04:30:00 -0800",
+      "geo": "US",
+      "newsItems": [
+        {
+          "title": "Southern Colorado Closings & Delays",
+          "url": "https://www.kktv.com/news/local-news/southern-colorado-closings-delays",
+          "source": "KKTV"
+        },
+        {
+          "title": "School Closings & Delays",
+          "url": "https://www.kktv.com/weather/school-closings-delays",
+          "source": "KKTV"
+        },
+        {
+          "title": "Denver metro school delays and closures for Dec. 3, 2026",
+          "url": "https://www.denverpost.com/2026/12/03/denver-school-delays-closures-thursday-dec-3/",
+          "source": "The Denver Post"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "bbc licence fee reduction proposals",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Thu, 3 Dec 2026 04:10:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "BBC licence fee could be cut by £30 to stem ‘poll tax’ fears",
+          "url": "https://www.thetimes.com/uk/politics/article/andy-burnham-bbc-licence-fee-poll-tax-nqjrjmrsf",
+          "source": "The Times"
+        },
+        {
+          "title": "Kremlin wants weakened BBC, says No 10 amid funding row",
+          "url": "https://www.telegraph.co.uk/news/2026/12/03/kremlin-wants-weakened-bbc-says-no-10-amid-funding-row/",
+          "source": "The Telegraph"
+        },
+        {
+          "title": "The BBC’S “Netflix tax” is nonsense",
+          "url": "https://www.newstatesman.com/politics/media/2026/12/the-bbcs-netflix-tax-is-nonsense",
+          "source": "New Statesman"
+        }
+      ],
+      "trademarkRisk": "low",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": []
+    },
+    {
+      "title": "european pensioner retirement perks comparison",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Thu, 3 Dec 2026 04:00:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "The perks of being a pensioner in Europe (as Britons receive measly £10 bonus)",
+          "url": "https://www.telegraph.co.uk/money/pensions/state-pensions/lucrative-pension-perks-europe-enjoys-but-britain/",
+          "source": "The Telegraph"
+        }
+      ],
+      "trademarkRisk": "low",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": []
+    },
+    {
+      "title": "el niño 2027 forecast duration",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Thu, 3 Dec 2026 04:20:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "The strongest El Niño on record isn't done with us yet",
+          "url": "https://www.cbc.ca/news/climate/el-nino-wmo-2027-warmest-year-9.7445482",
+          "source": "CBC"
+        },
+        {
+          "title": "UN weather agency forecasts El Niño to last through March as effects spur drought and floods",
+          "url": "https://www.thestar.com/news/world/europe/un-weather-agency-forecasts-el-ni-o-to-last-through-march-as-effects-spur-drought-and-floods/article_a53229df-ddde-5212-90ce-0adc3f7a20b8.html",
+          "source": "Toronto Star"
+        },
+        {
+          "title": "El Nino to last longer than first predicted as world turns into a ‘planetary pressure cooker’",
+          "url": "https://ca.news.yahoo.com/el-nino-last-longer-first-110034811.html",
+          "source": "Yahoo News Canada"
+        }
+      ],
+      "trademarkRisk": "low",
+      "podRelevance": 0.1,
+      "printable": false,
+      "reasons": [
+        "Reads as news/current affairs (\"weather\") rather than an aesthetic."
+      ]
+    },
+    {
+      "title": "cole caufield",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Thu, 3 Dec 2026 04:00:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "Canadiens' top guns buckling under weight of expectations as skid continues",
+          "url": "https://www.sportsnet.ca/nhl/article/canadiens-top-guns-buckling-under-weight-of-expectations-as-skid-continues/",
+          "source": "Sportsnet.ca"
+        },
+        {
+          "title": "Canadiens' offensive struggles continue as winless streak extends to six games",
+          "url": "https://www.tsn.ca/nhl/video/2026/12/03/canadiens-offensive-struggles-continue-as-winless-streak-extends-to-six-games/",
+          "source": "TSN"
+        },
+        {
+          "title": "Canadiens calamity in the making? Habs ‘playing with fire’ as slide continues",
+          "url": "https://montrealgazette.com/sports/hockey/hockey-inside-out/hockey-inside-out-show-montreal-canadiens-habs-losing-streak-playoffs-nhl/",
+          "source": "Montreal Gazette"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "bitcoin usd",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Thu, 3 Dec 2026 03:50:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "Technical look on BTC/USD, USD/JPY, Silver [Video]",
+          "url": "https://www.fxstreet.com/analysis/technical-look-on-btc-usd-usd-jpy-silver-video-202612031204",
+          "source": "FXStreet"
+        },
+        {
+          "title": "BTC/USD Signal 03/12: Bearish Pennant Nears Key Confluence",
+          "url": "https://menafn.com/1112059503/BTCUSD-Signal-0312-Bearish-Pennant-Nears-Key-Confluence",
+          "source": "menafn"
+        },
+        {
+          "title": "BTC: 72K zone failed, now 35% below mining cost for COINBASE:BTCUSD by Capital-Insights",
+          "url": "https://www.tradingview.com/chart/BTCUSD/R0sC0g5n-BTC-72K-zone-failed-now-35-below-mining-cost/",
+          "source": "TradingView"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "jason momoa",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Thu, 3 Dec 2026 03:40:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "Jason Momoa details emotional moment he watched his son acting in ‘Dune: Part 3’",
+          "url": "https://www.siriusxm.ca/blog/jason-momoa-details-emotional-moment-he-watched-his-son-acting-in-dune-part-3/?intcmp=JasonMomoadetailsemotionalmomenthewatchedhissonactinginDunePart3JasonMomoasatdownforanupcomingDunePart3casteventwithAnya_CAblogEN",
+          "source": "SiriusXM Canada"
+        },
+        {
+          "title": "Lisa Bonet Makes Rare Appearance With Kids at 'Dune 3' Premiere and Ex Jason Momoa",
+          "url": "https://www.tvinsider.com/swooon/1315799/lisa-bonet-kids-dune-3-premiere-rare-appearance-jason-momoa-photos/",
+          "source": "TV Insider"
+        },
+        {
+          "title": "Jason Momoa Says He’s Feeling ‘Emotional’ About His Son, 17, Making His Film Debut",
+          "url": "https://people.com/jason-momoa-says-he-feeling-pretty-emotional-about-his-son-nakoa-wolf-making-his-movie-debut-12292853",
+          "source": "People.com"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Contains \"premiere\" — commonly a protected mark or event name."
+      ]
+    },
+    {
+      "title": "gadi eisenkot",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Thu, 3 Dec 2026 03:20:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "Bennett’s party dumps him: What it means for Eisenkot, Israel gov’t talks",
+          "url": "https://www.aljazeera.com/news/2026/12/3/bennetts-party-dumps-him-what-it-means-for-eisenkot-israel-govt-talks",
+          "source": "Al Jazeera"
+        },
+        {
+          "title": "Bennett dumped by his own faction after trying to block Eisenkot’s bid for government",
+          "url": "https://www.timesofisrael.com/bennett-dumped-by-his-own-faction-after-upending-eisenkots-bid-for-government/",
+          "source": "The Times of Israel"
+        },
+        {
+          "title": "Eisenkot's path to ousting Netanyahu narrows as coalition ally sets new demand",
+          "url": "https://www.reuters.com/world/middle-east/eisenkots-path-ousting-netanyahu-narrows-coalition-ally-sets-new-demand-2026-12-02/",
+          "source": "Reuters"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.1,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights).",
+        "Mainstream news coverage — event-driven, not a durable merch niche."
+      ]
+    },
+    {
+      "title": "bbl",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Thu, 3 Dec 2026 03:50:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "Former England captain Ben Stokes laments 'sad' Sandpapergate pile-on",
+          "url": "https://www.abc.net.au/news/2026-12-03/ben-stokes-sandpapergate-australia-england-ashes/107455790",
+          "source": "ABC News & Headlines – Australian Broadcasting Corporation"
+        },
+        {
+          "title": "'Quite sad': Stokes weighs in on Sandpaper-gate 'pile on' ahead of 11-year BBL first",
+          "url": "https://www.foxsports.com.au/en-AU/news/cricket/cricket-2026-ben-stokes-comments-on-sandpaper-gate-cape-town-2018-adelaide-strikers-recruit-bbl/1vyuskzpx84h515eoufl4b03ed",
+          "source": "Fox Sports"
+        },
+        {
+          "title": "‘Quite sad’: Stokes weighs in as sandpaper ‘pile on’ continues",
+          "url": "https://www.nine.com.au/sport/cricket/sandpapergate-news-ball-tampering-scandal-australia-ben-stokes-comments-adelaide-strikers-interview-20261203-p61jmj.html",
+          "source": "Nine.com.au"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "lotto numbers",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Thu, 3 Dec 2026 02:30:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "Economist exposes $150m Powerball mistake",
+          "url": "https://www.news.com.au/finance/money/wealth/the-one-thing-you-should-not-do-when-you-get-a-powerball-ticket-revealed/news-story/af3ed8691b6df648e31063806236d850",
+          "source": "News.com.au"
+        },
+        {
+          "title": "Whatever you do, don’t buy this ticket",
+          "url": "https://www.news.com.au/finance/money/wealth/straight-path-to-misery-economist-reveals-why-powerhit-tickets-hurt-powerball-odds/news-story/de0da353c13007f30ec3849c1331fbc6",
+          "source": "News.com.au"
+        },
+        {
+          "title": "Powerball juggernaut soars to $150 million for the first time in two and a half years",
+          "url": "https://www.thelott.com/real-winners/powerball/powerball-juggernaut-soars-to-150-million-for-the-first-time-in-two-and-a-half-years",
+          "source": "The Lott"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "indiana football big ten availability report",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Thu, 3 Dec 2026 04:50:00 -0800",
+      "geo": "US",
+      "newsItems": [
+        {
+          "title": "UCLA football injury report: Jalen Woods doubtful for Big Ten championship game",
+          "url": "https://247sports.com/college/ucla/article/ucla-football-injury-report-jalen-woods-doubtful-for-big-ten-championship-game-293803007/",
+          "source": "247Sports"
+        },
+        {
+          "title": "Some good news, some bad for IU football in first Big Ten Championship availability report",
+          "url": "https://www.thedailyhoosier.com/some-good-news-some-bad-for-iu-football-in-first-big-ten-championship-availability-report/",
+          "source": "The Daily Hoosier"
+        },
+        {
+          "title": "Initial availability report released for IU football's Big Ten championship matchup against UCLA",
+          "url": "https://www.insidethehall.com/2026/12/02/initial-availability-report-released-for-iu-footballs-big-ten-championship-matchup-against-ucla/",
+          "source": "Inside the Hall"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Contains \"game\" — commonly a protected mark or event name."
+      ]
+    },
+    {
+      "title": "laes stock",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Thu, 3 Dec 2026 04:40:00 -0800",
+      "geo": "US",
+      "newsItems": [
+        {
+          "title": "SEALSQ to Provide QS7001 Post-Quantum Evaluation Kits to Partners as U.S. Industry Urges Faster Migration",
+          "url": "https://www.quantisnow.com/insight/sealsq-to-provide-qs7001-post-quantum-evaluation-kits-to-partners-as-6814592",
+          "source": "Quantisnow"
+        },
+        {
+          "title": "LAES Extends Weekly Gain to 119% Amid Record Options Activity | Options Income Daily",
+          "url": "https://www.moomoo.com/community/feed/laes-extends-weekly-gain-to-119-amid-record-options-activity-117719738023942",
+          "source": "Moomoo"
+        },
+        {
+          "title": "SEALSQ stock retreats while overbought RSI highlights potential for further pullback",
+          "url": "https://tradersunion.com/news/stocks/show/4508913-sealsq-drops-7-43percent-to-usd2-06/",
+          "source": "Traders Union"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.1,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights).",
+        "Reads as news/current affairs (\"stock\") rather than an aesthetic."
+      ]
+    },
+    {
+      "title": "steve witkoff",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Thu, 3 Dec 2026 04:50:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "38 US lawmakers tell Trump to remove Steve Witkoff from Ukraine peace talks",
+          "url": "https://kyivindependent.com/38-us-lawmakers-tell-trump-to-remove-steve-witkoff-from-ukraine-peace-talks/",
+          "source": "The Kyiv Independent"
+        },
+        {
+          "title": "Press Release: Jim Costa and Bill Keating Call for Removal of Steve Witkoff From Ukraine Peace Talks",
+          "url": "https://www.quiverquant.com/news/Press+Release%3A+Jim+Costa+and+Bill+Keating+Call+for+Removal+of+Steve+Witkoff+From+Ukraine+Peace+Talks",
+          "source": "Quiver Quantitative"
+        },
+        {
+          "title": "‘No Ceasefire and No Peace’: 38 US Lawmakers Urge Trump to Replace Witkoff",
+          "url": "https://www.kyivpost.com/post/91953",
+          "source": "Kyiv Post"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "bulwark",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Thu, 3 Dec 2026 04:40:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "The Bush Line. And the *Other* Bush Line.",
+          "url": "https://www.thebulwark.com/p/the-bush-line-and-the-other-bush",
+          "source": "The Bulwark"
+        },
+        {
+          "title": "Rep.-elect who wants ‘every gay American to be Republican’ demands The Bulwark fire gay podcast host",
+          "url": "https://www.advocate.com/politics/national/anthony-constantino-fire-tim-miller",
+          "source": "Advocate.com"
+        },
+        {
+          "title": "Republican Doubles Down on Insisting He Is Not Gay",
+          "url": "https://www.newsweek.com/republican-doubles-down-on-insisting-he-is-not-gay-12774650",
+          "source": "Newsweek"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "louis bielle-biarrey",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Thu, 3 Dec 2026 04:30:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "Kurt-Lee Arendse suspendu trois semaines après son plaquage dangereux sur Louis Bielle-Biarrey",
+          "url": "https://www.lequipe.fr/Rugby/Actualites/Kurt-lee-arendse-suspendu-trois-semaines-apres-son-plaquage-dangereux-sur-louis-bielle-biarrey/1748137",
+          "source": "L'Équipe"
+        },
+        {
+          "title": "On connaît la durée d'absence de Louis Bielle-Biarrey, victime d'une fracture du péroné",
+          "url": "https://www.rugbyrama.fr/2026/12/02/xv-de-france-union-bordeaux-begles-on-connait-la-duree-dabsence-de-louis-bielle-biarrey-victime-dune-fracture-du-perone-contre-lafrique-du-sud-13682065.php",
+          "source": "Rugbyrama"
+        },
+        {
+          "title": "INFO ICI Gironde - Rugby : Louis Bielle-Biarrey vers l'opération, quatre mois d'indisponibilité à prévoir",
+          "url": "https://www.ici.fr/nouvelle-aquitaine/gironde-33/bordeaux/info-ici-gironde-louis-bielle-biarrey-vers-l-operation-quatre-mois-d-indisponibilite-a-prevoir-2679875",
+          "source": "ici.fr"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "the argus",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Thu, 3 Dec 2026 04:30:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "'Multi-vehicle collision' on A24 sparks large emergency response",
+          "url": "https://www.sussexexpress.co.uk/news/emergency-incident/multi-vehicle-collision-on-a24-sparks-large-emergency-response-9434060",
+          "source": "SussexWorld"
+        },
+        {
+          "title": "Live updates as five taken to hospital after multi-vehicle collision on A24",
+          "url": "https://www.theargus.co.uk/news/26784052.live-five-taken-hospital-multi-vehicle-collision-a24/",
+          "source": "The Argus"
+        },
+        {
+          "title": "Live updates as crash partially blocks A24 and queues build",
+          "url": "https://www.theargus.co.uk/news/26784052.live-crash-partially-blocks-a24-queues-build/",
+          "source": "The Argus"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.1,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights).",
+        "Reads as news/current affairs (\"crash\") rather than an aesthetic."
+      ]
+    },
+    {
+      "title": "winnipeg news",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Thu, 3 Dec 2026 04:40:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "Human remains found in Winnipeg's North End",
+          "url": "https://www.cbc.ca/news/canada/manitoba/human-remains-winnipeg-william-whyte-9.7444867",
+          "source": "CBC"
+        },
+        {
+          "title": "Winnipeg police discover human remains in North End, investigate death as homicide",
+          "url": "https://winnipeg.citynews.ca/2026/12/02/human-remains-north-end-fire/",
+          "source": "CityNews Winnipeg"
+        },
+        {
+          "title": "Police discover human remains, investigate as homicide",
+          "url": "https://www.winnipegfreepress.com/local/2026/12/02/police-discover-human-remains-investigate-as-homicide",
+          "source": "Winnipeg Free Press"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.1,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights).",
+        "Reads as news/current affairs (\"death\") rather than an aesthetic."
+      ]
+    },
+    {
+      "title": "كندا",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Thu, 3 Dec 2026 02:50:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "كندا تتعامل بجدية مع تهديدات ترامب بفرض رسوم جمركية إضافية",
+          "url": "https://www.maspero.eg/economy/2026/12/02/1010708/%D9%83%D9%86%D8%AF%D8%A7-%D8%AA%D8%AA%D8%B9%D8%A7%D9%85%D9%84-%D8%A8%D8%AC%D8%AF%D9%8A%D8%A9-%D9%85%D8%B9-%D8%AA%D9%87%D8%AF%D9%8A%D8%AF%D8%A7%D8%AA-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D8%A8%D9%81%D8%B1%D8%B6-%D8%B1%D8%B3%D9%88%D9%85-%D8%AC%D9%85%D8%B1%D9%83%D9%8A%D8%A9-%D8%A5%D8%B6%D8%A7%D9%81%D9%8A%D8%A9",
+          "source": "الهيئة الوطنية للإعلام"
+        },
+        {
+          "title": "تراجع صناعة الأخشاب الكندية تحت ضغط الرسوم الأمريكية",
+          "url": "https://gate.ahram.org.eg/News/6015860.aspx",
+          "source": "بوابة الأهرام"
+        },
+        {
+          "title": "اتفاق تجاري مؤقت بين كندا وأمريكا قد يُعلن في قمة العشرين",
+          "url": "https://arabcanadanews.ca/article/atfak-tgary-mokt-byn-knda-oamryka-kd-yaaln-fy-km-alaashryn",
+          "source": "arabcanadanews.ca"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "chrissie swan health",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Thu, 3 Dec 2026 03:40:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "‘Nobody knows my struggle’: Chrissie Swan hits back at ‘rotten’ trolls amid health battle",
+          "url": "https://www.nine.com.au/entertainment/celebrity/chrissie-swan-hits-back-body-comments-too-skinny-amid-health-battle-20261203-p61jgg.html",
+          "source": "Nine.com.au"
+        },
+        {
+          "title": "Chrissie Swan addresses cruel body remarks",
+          "url": "https://www.news.com.au/entertainment/celebrity-life/chrissie-swan-addresses-online-body-critics-as-she-reveals-serious-health-struggles/news-story/add92624f3959e107aa916d835cdaa81",
+          "source": "News.com.au"
+        },
+        {
+          "title": "‘Rotten or ignorant’: Chrissie Swan slams critics after body-shaming backlash on Christmas post",
+          "url": "https://www.heraldsun.com.au/entertainment/confidential/too-fat-or-too-thin-chrissie-swan-shuts-down-ozempic-rumours-amid-health-battle/news-story/44f1f012a9daa50ff6154c5b941ee3a9",
+          "source": "Herald Sun"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "lucy hamilton",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Thu, 3 Dec 2026 03:00:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "Knockout final a 'dream come true' for Heat wunderkind",
+          "url": "https://www.cricket.com.au/news/4617572/aya-stafford-four-wickets-16-years-old-japan-brisbane-heat-wbbl12-womens-big-bash-highlights-knockout-final-renegades",
+          "source": "cricket.com.au"
+        },
+        {
+          "title": "Ice-cool Hamilton knocks Renegades out in Heat's Super Over win",
+          "url": "https://www.cricinfo.com/series/women-s-big-bash-league-2026-27-1543943/melbourne-renegades-women-vs-brisbane-heat-women-knockout-1543984/match-report",
+          "source": "Cricinfo"
+        },
+        {
+          "title": "Singing spinner hits right notes for Heat",
+          "url": "https://www.news.com.au/sport/cricket/brisbane-heat-teen-aya-stafford-stars-in-wbbl-knockout-final-after-backyard-cricket-callup/news-story/6642f5bd4b7437df05d5b3f0e4d1e6d4",
+          "source": "News.com.au"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "caleb poulter",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Thu, 3 Dec 2026 02:50:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "Former Pie among ex-AFL trio signed to punt in US college football",
+          "url": "https://www.afl.com.au/news/1646678/former-collingwood-magpie-caleb-poulter-among-ex-afl-trio-signed-to-punt-in-us-college-football",
+          "source": "afl.com.au"
+        },
+        {
+          "title": "Three more ex-AFL talents secure US college football punting opportunities",
+          "url": "https://www.zerohanger.com/three-more-ex-afl-talents-secure-us-college-football-punting-opportunities-carlton-richmond-collingwood-187922/",
+          "source": "Zero Hanger"
+        },
+        {
+          "title": "Former AFL trio revealed in US code switch as ex-Tiger to follow in Fletcher footsteps",
+          "url": "https://www.foxsports.com.au/en-AU/news/american-football/afl-2026-former-players-caleb-poulter-jacob-bauer-harry-lemmey-sign-us-college-punting-deals-news/1frot2ncdzsno1nbmbdt9g2xah",
+          "source": "Fox Sports"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Contains \"afl\" — commonly a protected mark or event name."
+      ]
+    }
+  ],
+  "youtube": [],
+  "printfulBestsellers": [],
+  "etsyNiches": [],
+  "drawBrief": {
+    "generatedFor": "2026-12-03",
+    "basis": "model-inferred",
+    "disclaimer": "Model-inferred design direction, not demand data. Evergreen niches lead; trending searches only modulate them, because daily trending topics are mostly news and sport and rarely make sellable (or legally safe) merch.",
+    "lead": {
+      "niche": "Goblincore / whimsy",
+      "motifs": [
+        "frog in a hat",
+        "snail and moss",
+        "toadstool ring"
+      ],
+      "suggestedProducts": [
+        "sticker",
+        "tote bag",
+        "graphic tee"
+      ],
+      "why": "Evergreen rotation.",
+      "market": null
+    },
+    "support": {
+      "niche": "Cottagecore botanical",
+      "motifs": [
+        "pressed flowers",
+        "mushroom clusters",
+        "hand-lettered herbs"
+      ],
+      "market": null
+    },
+    "blankSuggestion": null,
+    "timelyHooks": [
+      {
+        "topic": "lachlan murdoch christmas party",
+        "geo": "AU",
+        "traffic": "500+",
+        "trademarkRisk": "low",
+        "caution": "Verify trademark/likeness clearance before printing anything tied to a trending topic."
+      },
+      {
+        "topic": "christmas music",
+        "geo": "US",
+        "traffic": "200+",
+        "trademarkRisk": "low",
+        "caution": "Verify trademark/likeness clearance before printing anything tied to a trending topic."
+      }
+    ],
+    "timelyHookNote": "2 trending topic(s) passed filtering. Still verify clearance yourself."
+  }
+}
