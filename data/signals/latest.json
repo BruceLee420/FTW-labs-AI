@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-10",
-  "generatedAt": "2026-12-10T01:18:13.956Z",
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-11T04:10:56.425Z",
   "sources": [
     {
       "id": "google_trends_rss:US",
@@ -56,752 +56,116 @@
   },
   "trends": [
     {
-      "title": "jessica alba",
-      "traffic": 10000,
-      "trafficLabel": "10000+",
-      "pubDate": "Wed, 9 Dec 2026 16:30:00 -0800",
-      "geo": "US",
-      "newsItems": [
-        {
-          "title": "Taylor Swift Wears Figure-Hugging Black Dress for Surprise Appearance at Academy Luncheon in L.A.",
-          "url": "https://people.com/taylor-swift-academy-luncheon-black-dress-photos-12352477",
-          "source": "People.com"
-        },
-        {
-          "title": "Taylor Swift Switches Up Her Hairstyle, Revives Signature Look From 6 Years Ago",
-          "url": "https://www.eonline.com/news/1438708/taylor-swift-wears-braids-chanel-dress-at-academy-luncheon",
-          "source": "E! News"
-        },
-        {
-          "title": "Taylor Swift Made Her Hollywood Awards-Season Debut at the Academy Women’s Luncheon With Chanel",
-          "url": "https://www.vogue.com/slideshow/taylor-swift-academy-womens-luncheon-chanel",
-          "source": "Vogue"
-        }
-      ],
-      "trademarkRisk": "medium",
-      "podRelevance": 0.25,
-      "printable": false,
-      "reasons": [
-        "Contains \"season\" — commonly a protected mark or event name."
-      ]
-    },
-    {
-      "title": "wayne gretzky",
+      "title": "doomsday cast",
       "traffic": 5000,
       "trafficLabel": "5000+",
-      "pubDate": "Wed, 9 Dec 2026 16:50:00 -0800",
+      "pubDate": "Thu, 10 Dec 2026 19:40:00 -0800",
       "geo": "US",
       "newsItems": [
         {
-          "title": "West's best on display in Minnesota as McDavid, Oilers cruise past Wild",
-          "url": "https://www.espn.com/nhl/story/_/id/50729364/oilers-flex-depth-cruise-wild-battle-west-best",
-          "source": "ESPN"
+          "title": "‘Avengers: Doomsday’ Adds Iman Vellani as Ms. Marvel, Assembling Young Avengers Team",
+          "url": "https://www.imdb.com/news/ni66148851/?ref_=hm_tpnw_tp_1",
+          "source": "IMDb"
         },
         {
-          "title": "Hynes | Postgame vs. EDM | Minnesota Wild",
-          "url": "https://www.nhl.com/wild/video/hynes-postgame-vs-edm-6409457010112",
-          "source": "NHL.com"
+          "title": "Avengers: Doomsday’s Big Casting Spoiler Was Ruined by Andy Serkis Nearly a Year Ago",
+          "url": "https://www.yahoo.com/entertainment/movies/articles/avengers-doomsday-big-casting-spoiler-181637895.html",
+          "source": "Yahoo"
         },
         {
-          "title": "Oilers’ most complete game of the season thumps Wild in top-of-conference drubbing - The Athletic",
-          "url": "https://www.nytimes.com/athletic/7849296/2026/12/09/oilers-win-wild-complete-game-nhl/",
-          "source": "The New York Times"
+          "title": "Even Marvel’s Doomsday podcast with Iman Vellani has a post-credits scene reveal",
+          "url": "https://ew.com/iman-vellani-joins-avengers-doomsday-as-kamala-khan-12363440",
+          "source": "Entertainment Weekly"
         }
       ],
-      "trademarkRisk": "high",
-      "podRelevance": 0,
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
       "printable": false,
       "reasons": [
-        "Coverage from espn.com — league/studio/label IP very likely.",
-        "Mainstream news coverage — event-driven, not a durable merch niche."
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
       ]
     },
     {
-      "title": "kylie jenner",
+      "title": "raptors",
       "traffic": 2000,
       "trafficLabel": "2000+",
-      "pubDate": "Wed, 9 Dec 2026 16:50:00 -0800",
-      "geo": "US",
-      "newsItems": [
-        {
-          "title": "Timothée Chalamet Admits Kylie Jenner Isn’t Sold on His Drastic Makeover",
-          "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/timoth-e-chalamet-admits-kylie-210254618.html",
-          "source": "Yahoo"
-        },
-        {
-          "title": "Timothée Chalamet Reveals If Girlfriend Kylie Jenner Prefers His Hair Short or Long",
-          "url": "https://people.com/timothee-chalamet-reveals-kylie-jenner-prefers-hair-short-long-12356819",
-          "source": "People.com"
-        },
-        {
-          "title": "Timothee Chalamet reveals Kylie Jenner’s opinion on his ‘Dune: Part 3’ buzz cut",
-          "url": "https://pagesix.com/2026/12/09/style/timothee-chalamet-reveals-kylie-jenners-opinion-on-his-dune-part-3-buzz-cut/",
-          "source": "Page Six"
-        }
-      ],
-      "trademarkRisk": "medium",
-      "podRelevance": 0.25,
-      "printable": false,
-      "reasons": [
-        "Short proper-noun query — likely a person or brand (likeness/name rights)."
-      ]
-    },
-    {
-      "title": "iowa state vs iowa",
-      "traffic": 1000,
-      "trafficLabel": "1000+",
-      "pubDate": "Wed, 9 Dec 2026 17:00:00 -0800",
-      "geo": "US",
-      "newsItems": [
-        {
-          "title": "How to Watch Iowa State vs. Iowa Women's Basketball: TV Channel, Live Stream, Time",
-          "url": "https://www.foxsports.com/stories/womens-college-basketball/how-watch-iowa-state-vs-iowa-womens-basketball-tv-channel-live-stream-time-dec-9-2026",
-          "source": "FOX Sports"
-        },
-        {
-          "title": "Williams & Blum: Can Iowa State’s Defense Take Over the Cy-Hawk Game?",
-          "url": "https://cyclonefanatic.com/podcasts/williams-blum-can-iowa-states-defense-take-over-the-cy-hawk-game/",
-          "source": "Cyclone Fanatic"
-        },
-        {
-          "title": "Iowa Basketball: Ben McCollum, Cooper Koch, Trevin Jirak Preview Cy-Hawk",
-          "url": "https://247sports.com/college/iowa/article/iowa-basketball-ben-mccollum-cooper-koch-trevin-jirak-cy-hawk-availability-294154263/",
-          "source": "247Sports"
-        }
-      ],
-      "trademarkRisk": "high",
-      "podRelevance": 0,
-      "printable": false,
-      "reasons": [
-        "Contains \"vs\" — commonly a protected mark or event name."
-      ]
-    },
-    {
-      "title": "kardashians",
-      "traffic": 1000,
-      "trafficLabel": "1000+",
-      "pubDate": "Wed, 9 Dec 2026 16:50:00 -0800",
-      "geo": "US",
-      "newsItems": [
-        {
-          "title": "Kourtney Kardashian Shares Festive Photos from Pre-Christmas Getaway at Luxury Calif. Ranch",
-          "url": "https://people.com/kourtney-kardashian-shares-festive-photos-from-pre-christmas-getaway-luxury-california-ranch-12356004",
-          "source": "People.com"
-        },
-        {
-          "title": "Kourtney Kardashian Returns to Her Birthday Retreat for a Christmas Getaway",
-          "url": "https://www.yahoo.com/entertainment/celebrity/articles/kourtney-kardashian-returns-her-birthday-203053334.html",
-          "source": "Yahoo"
-        },
-        {
-          "title": "Kourtney Kardashian Shares Christmas Escape Amid Family Tensions",
-          "url": "https://www.limapagi.id/en/kourtney-christmas-retreat-family-tensions",
-          "source": "Limapagi"
-        }
-      ],
-      "trademarkRisk": "medium",
-      "podRelevance": 0.25,
-      "printable": false,
-      "reasons": [
-        "Short proper-noun query — likely a person or brand (likeness/name rights)."
-      ]
-    },
-    {
-      "title": "d4vd",
-      "traffic": 1000,
-      "trafficLabel": "1000+",
-      "pubDate": "Wed, 9 Dec 2026 15:00:00 -0800",
-      "geo": "GB",
-      "newsItems": [
-        {
-          "title": "Family of 14-year-old girl found dead in D4vd's car drop lawsuit against singer",
-          "url": "https://www.bbc.com/news/articles/cq0l32d8d664o",
-          "source": "BBC"
-        },
-        {
-          "title": "Celeste Rivas' family files to dismiss wrongful death lawsuit against singer D4vd",
-          "url": "https://www.cbsnews.com/losangeles/news/d4vd-celeste-rivas-hernandez-family-dismiss-wrongful-death-lawsuit/",
-          "source": "CBS News"
-        },
-        {
-          "title": "Family of murdered teen drops civil suit against singer D4vd",
-          "url": "https://www.theguardian.com/us-news/2026/dec/09/family-of-murdered-teen-drops-d4vd-civil-suit",
-          "source": "The Guardian"
-        }
-      ],
-      "trademarkRisk": "medium",
-      "podRelevance": 0,
-      "printable": false,
-      "reasons": [
-        "Short proper-noun query — likely a person or brand (likeness/name rights).",
-        "Mainstream news coverage — event-driven, not a durable merch niche.",
-        "Reads as news/current affairs (\"lawsuit\") rather than an aesthetic."
-      ]
-    },
-    {
-      "title": "armed forces",
-      "traffic": 1000,
-      "trafficLabel": "1000+",
-      "pubDate": "Wed, 9 Dec 2026 16:20:00 -0800",
+      "pubDate": "Thu, 10 Dec 2026 19:40:00 -0800",
       "geo": "CA",
       "newsItems": [
         {
-          "title": "Canadian Armed Forces member pleads guilty in classified info case",
-          "url": "https://globalnews.ca/news/12185730/canadian-armed-forces-member-guilty-plea-classified-info-case/",
-          "source": "Global News"
-        },
-        {
-          "title": "Military counter-intelligence operative pleads guilty to lesser charges in classified information case",
-          "url": "https://www.cbc.ca/news/politics/robar-guilty-plea-court-martial-9.7454279",
-          "source": "CBC"
-        },
-        {
-          "title": "Armed Forces member pleads guilty in classified information case",
-          "url": "https://www.ctvnews.ca/ottawa/article/armed-forces-member-pleads-guilty-in-classified-information-case/",
-          "source": "CTV News"
-        }
-      ],
-      "trademarkRisk": "medium",
-      "podRelevance": 0.25,
-      "printable": false,
-      "reasons": [
-        "Short proper-noun query — likely a person or brand (likeness/name rights)."
-      ]
-    },
-    {
-      "title": "royal family",
-      "traffic": 1000,
-      "trafficLabel": "1000+",
-      "pubDate": "Wed, 9 Dec 2026 15:40:00 -0800",
-      "geo": "AU",
-      "newsItems": [
-        {
-          "title": "The one nasty habit standing in way of Prince Harry’s royal reconciliation",
-          "url": "https://www.news24.com.au/lifestyle/celebrity-life/made-a-habit-harrys-royal-reconciliation-hopes-dashed-again-after-breaking-royal-familys-golden-rule/news-story/582dee9cd7956a3ff142185befd11eea",
-          "source": "News24"
-        },
-        {
-          "title": "Prince Harry’s candid confession about royal family feud",
-          "url": "https://www.perthnow.com.au/entertainment/royals/prince-harry-duke-of-sussex-reveals-desire-to-make-peace-with-estranged-family-c-23269647",
-          "source": "PerthNow"
-        },
-        {
-          "title": "Prince Harry wants to reconcile with family but hopes it will not take 10 years",
-          "url": "https://www.bbc.com/news/articles/cmkgkpzrkxv5o",
-          "source": "BBC"
-        }
-      ],
-      "trademarkRisk": "medium",
-      "podRelevance": 0.1,
-      "printable": false,
-      "reasons": [
-        "Short proper-noun query — likely a person or brand (likeness/name rights).",
-        "Mainstream news coverage — event-driven, not a durable merch niche."
-      ]
-    },
-    {
-      "title": "png chiefs sign xavier willison",
-      "traffic": 1000,
-      "trafficLabel": "1000+",
-      "pubDate": "Wed, 9 Dec 2026 15:30:00 -0800",
-      "geo": "AU",
-      "newsItems": [
-        {
-          "title": "Why this PNG Chiefs recruit wants to live outside the compound",
-          "url": "https://www.smh.com.au/sport/nrl/why-this-png-chiefs-recruit-wants-to-live-outside-the-compound-20261206-p61jyf.html",
-          "source": "SMH.com.au"
-        },
-        {
-          "title": "Latest Chiefs signing won’t have exemption",
-          "url": "https://www.theaustralian.com.au/news/latest-news/brisbane-broncos-forward-xavier-willison-signs-threeyear-deal-with-png-chiefs/news-story/52f7b73b7978a69528017daa656a669f",
-          "source": "The Australian"
-        },
-        {
-          "title": "PNG land major signing with Kiwi international joining on multi-year deal",
-          "url": "https://www.zerotackle.com/png-land-major-signing-with-kiwi-international-joining-on-multi-year-deal-262436/",
-          "source": "Zero Tackle"
-        }
-      ],
-      "trademarkRisk": "low",
-      "podRelevance": 0.25,
-      "printable": false,
-      "reasons": []
-    },
-    {
-      "title": "nico hischier",
-      "traffic": 500,
-      "trafficLabel": "500+",
-      "pubDate": "Wed, 9 Dec 2026 16:30:00 -0800",
-      "geo": "US",
-      "newsItems": [
-        {
-          "title": "DET@NJD: Hischier scores PPG against Daniil Tarasov",
-          "url": "https://www.nhl.com/video/topic/highlights/det-njd-hischier-scores-ppg-against-daniil-tarasov-6409490095112",
-          "source": "NHL.com"
-        },
-        {
-          "title": "DET@NJD: Hischier scores goal against Daniil Tarasov",
-          "url": "https://www.nhl.com/devils/video/det-njd-hischier-scores-goal-against-daniil-tarasov-6409490492112",
-          "source": "NHL.com"
-        },
-        {
-          "title": "Nico Hischier posts five points in Monday's win over Rangers",
-          "url": "https://www.fantasypros.com/nhl/news/625452/nico-hischier-posts-five-points-mondays-win-over-rangers.php",
-          "source": "FantasyPros"
-        }
-      ],
-      "trademarkRisk": "high",
-      "podRelevance": 0,
-      "printable": false,
-      "reasons": [
-        "Coverage from nhl.com — league/studio/label IP very likely."
-      ]
-    },
-    {
-      "title": "pont quebec",
-      "traffic": 500,
-      "trafficLabel": "500+",
-      "pubDate": "Wed, 9 Dec 2026 16:50:00 -0800",
-      "geo": "CA",
-      "newsItems": [
-        {
-          "title": "«Déformation»: le pont de Québec en partie fermé jusqu’en 2027",
-          "url": "https://www.lesoleil.com/actualites/actualites-locales/2026/12/09/deformation-le-pont-de-quebec-en-partie-ferme-jusquen-2027-234IP4L4TRGYPIJAA4VSUGVTC4/",
-          "source": "Le Soleil"
-        },
-        {
-          "title": "Une déformation sur la chaussée force l’interdiction des autobus sur le pont de Québec",
-          "url": "https://ici.radio-canada.ca/article/info/2306242/pont-quebec-chaussee-autobus",
-          "source": "Radio-Canada"
-        },
-        {
-          "title": "Pont de Québec - Dommages à la chaussée : interdiction aux autobus et une voie de fermée en tout temps",
-          "url": "https://zone911.com/autres-actualites/divers/pont-de-quebec-dommages-a-la-chaussee-interdiction-aux-autobus-et-une-voie-de-fermee-en-tout-temps",
-          "source": "Zone911"
-        }
-      ],
-      "trademarkRisk": "medium",
-      "podRelevance": 0.25,
-      "printable": false,
-      "reasons": [
-        "Short proper-noun query — likely a person or brand (likeness/name rights)."
-      ]
-    },
-    {
-      "title": "m resources",
-      "traffic": 500,
-      "trafficLabel": "500+",
-      "pubDate": "Wed, 9 Dec 2026 17:00:00 -0800",
-      "geo": "AU",
-      "newsItems": [
-        {
-          "title": "Breaking: Albanese confirms M Resources as Whyalla preferred bidder",
-          "url": "https://www.abc.net.au/news/2026-12-10/prime-minister-confirms-m-resources-as-whyalla-preferred-bidder/107482214",
-          "source": "ABC News & Headlines – Australian Broadcasting Corporation"
-        },
-        {
-          "title": "Coal billionaire Matt Latimore to run Whyalla steelworks",
-          "url": "https://www.afr.com/politics/federal/coal-billionaire-matt-latimore-set-to-run-whyalla-steelworks-20261209-p61j2t",
-          "source": "AFR"
-        },
-        {
-          "title": "New Whyalla Steelworks owner named",
-          "url": "https://www.indailysa.com.au/news/business/2026/12/09/new-whyalla-steelworks-owner-named-in-reports",
-          "source": "InDaily South Australia"
-        }
-      ],
-      "trademarkRisk": "medium",
-      "podRelevance": 0.25,
-      "printable": false,
-      "reasons": [
-        "Short proper-noun query — likely a person or brand (likeness/name rights)."
-      ]
-    },
-    {
-      "title": "royal commission big build",
-      "traffic": 500,
-      "trafficLabel": "500+",
-      "pubDate": "Wed, 9 Dec 2026 15:40:00 -0800",
-      "geo": "AU",
-      "newsItems": [
-        {
-          "title": "Former union chief paid more than $250k for 'less than a year's work', royal commission hears",
-          "url": "https://www.abc.net.au/news/2026-12-09/vic-royal-commission-joe-myles-makes-first-appearance/107480716",
-          "source": "ABC News & Headlines – Australian Broadcasting Corporation"
-        },
-        {
-          "title": "Inquiry grills ex-CFMEU boss over $5000-a-week deal",
-          "url": "https://www.news24.com.au/national/crime/inquiry-grills-excfmeu-boss-over-5000aweek-deal/news-story/a584c34efdc561215b379b12ee8eae68",
-          "source": "News24"
-        },
-        {
-          "title": "Ex-CFMEU shot caller grilled over $5K a week pay cheque",
-          "url": "https://www.canberratimes.com.au/story/9405932/ex-cfmeu-shot-caller-grilled-over-5k-a-week-pay-cheque/",
-          "source": "The Canberra Times"
-        }
-      ],
-      "trademarkRisk": "low",
-      "podRelevance": 0.25,
-      "printable": false,
-      "reasons": []
-    },
-    {
-      "title": "dune part 3",
-      "traffic": 500,
-      "trafficLabel": "500+",
-      "pubDate": "Wed, 9 Dec 2026 14:50:00 -0800",
-      "geo": "AU",
-      "newsItems": [
-        {
-          "title": "Dune: Part Three review – Denis Villeneuve’s stunningly spectacular sci-fi fable reaches its monumental conclusion",
-          "url": "https://www.theguardian.com/film/2026/dec/09/dune-part-three-review-timothee-chalamet-zendaya-robert-pattinsond-denis-villeneuve",
-          "source": "The Guardian"
-        },
-        {
-          "title": "Dune: Part Three review: The last film in the sci-fi trilogy is a 'shockingly bleak' but 'superficial' blockbuster ★★★☆☆",
-          "url": "https://www.bbc.com/culture/article/20261209-dune-part-three-review",
-          "source": "BBC"
-        },
-        {
-          "title": "This final instalment of a sci-fi trilogy is must-see cinema",
-          "url": "https://www.afr.com/life-and-luxury/arts-and-culture/dune-part-three-is-must-see-cinema-not-perfect-but-near-enough-20261210-p61l5h",
-          "source": "AFR"
-        }
-      ],
-      "trademarkRisk": "medium",
-      "podRelevance": 0.1,
-      "printable": false,
-      "reasons": [
-        "Short proper-noun query — likely a person or brand (likeness/name rights).",
-        "Mainstream news coverage — event-driven, not a durable merch niche."
-      ]
-    },
-    {
-      "title": "lawmaker stock purchase ban bill",
-      "traffic": 200,
-      "trafficLabel": "200+",
-      "pubDate": "Wed, 9 Dec 2026 17:00:00 -0800",
-      "geo": "US",
-      "newsItems": [
-        {
-          "title": "House lawmakers pass bill to restrict Trump, themselves from stock trading",
-          "url": "https://www.cnn.com/2026/12/09/politics/house-passes-stock-trading-bill",
-          "source": "CNN"
-        },
-        {
-          "title": "US House passes ban on government officials buying stocks",
-          "url": "https://www.reuters.com/legal/government/us-house-passes-ban-government-officials-buying-stocks-2026-12-10/",
-          "source": "Reuters"
-        },
-        {
-          "title": "House bans lawmakers and top federal officials from buying stocks while in office",
-          "url": "https://www.washingtonpost.com/politics/2026/12/09/house-passes-bill-banning-stock-trading-all-branches-government/",
-          "source": "The Washington Post"
-        }
-      ],
-      "trademarkRisk": "low",
-      "podRelevance": 0,
-      "printable": false,
-      "reasons": [
-        "Mainstream news coverage — event-driven, not a durable merch niche.",
-        "Reads as news/current affairs (\"stock\") rather than an aesthetic."
-      ]
-    },
-    {
-      "title": "kris jenner",
-      "traffic": 200,
-      "trafficLabel": "200+",
-      "pubDate": "Wed, 9 Dec 2026 16:50:00 -0800",
-      "geo": "US",
-      "newsItems": [
-        {
-          "title": "Kris Jenner's mother Mary Jo 'MJ' Shannon dies at 91",
-          "url": "https://abc7ny.com/story/kris-jenners-mother-mary-jo-mj-shannon-dies-91/19521382/?userab=abcn_article_nfy_v2-691*v2_model_enabled-3729,otv_web_content_rec-539*variant_c_trending-2268,otv_web_topic-580*variant_b_topic_redesign-2509,follow_abcnews_otv_on_google-654*variant_a_control-3493,otv_search_page_design_unification-546*variant_b_search_redesign-2300,follow_otv_on_google-683*variant_c_share_plus_google_button-3662,otv_web_live-581*variant_b_live_redesign-2511,otv_web_content_rec_v2-703*variant_b_content_recs-3789,abcn_verts_postmvp_ux-672*variant_a_control-3589,otvlink_abcnnav-576*variant_c_localnews-3316,abcn_verts_article_entry-747*variant_a_control-3997,abcn_verts_carousel_pos-746*variant_c_highest-4045,abcn_verts_duration_badge-748*variant_b_no_badge-4002",
-          "source": "ABC7 New York"
-        },
-        {
-          "title": "Kim Kardashian Asks Sister Kendall Jenner If She Ever Dated Lewis Hamilton",
-          "url": "https://people.com/kim-kardashian-asks-sister-kendall-jenner-previously-dated-lewis-hamilton-north-west-question-12295442",
-          "source": "People.com"
-        },
-        {
-          "title": "Did Kendall Jenner Date Lewis Hamilton Before Kim Kardashian? The Truth",
-          "url": "https://www.eonline.com/news/1438587/kim-kardashians-sister-kendall-jenner-slams-lewis-hamilton-dating-rumors",
-          "source": "E! News"
-        }
-      ],
-      "trademarkRisk": "medium",
-      "podRelevance": 0.25,
-      "printable": false,
-      "reasons": [
-        "Short proper-noun query — likely a person or brand (likeness/name rights)."
-      ]
-    },
-    {
-      "title": "new hampshire vs marquette",
-      "traffic": 200,
-      "trafficLabel": "200+",
-      "pubDate": "Wed, 9 Dec 2026 16:50:00 -0800",
-      "geo": "US",
-      "newsItems": [
-        {
-          "title": "What channel is Marquette basketball on tonight? Time, TV, streaming",
-          "url": "https://www.jsonline.com/story/sports/college/marquette/2026/12/09/watch-marquette-vs-new-hampshire-basketball-tonight-time-streaming/93153627007/",
-          "source": "Milwaukee Journal Sentinel"
-        },
-        {
-          "title": "Get To Know A Marquette Basketball Opponent: New Hampshire",
-          "url": "https://www.anonymouseagle.com/marquette-mens-basketball/41491/golden-eagles-game-preview-new-hampshire-wildcats",
-          "source": "Anonymous Eagle"
-        },
-        {
-          "title": "Marquette vs New Hampshire | Live updates, highlights, analysis",
-          "url": "https://sports.yahoo.com/mens-college-basketball/articles/marquette-vs-hampshire-live-updates-230100170.html",
-          "source": "Yahoo Sports"
-        }
-      ],
-      "trademarkRisk": "high",
-      "podRelevance": 0,
-      "printable": false,
-      "reasons": [
-        "Contains \"vs\" — commonly a protected mark or event name."
-      ]
-    },
-    {
-      "title": "bta",
-      "traffic": 200,
-      "trafficLabel": "200+",
-      "pubDate": "Wed, 9 Dec 2026 16:40:00 -0800",
-      "geo": "US",
-      "newsItems": [
-        {
-          "title": "BTA Journalists and Trade Unions Urge Parliament to Choose Director General Who Will Prioritise Professional Standards",
-          "url": "https://www.bta.bg/en/news/bulgaria/1264019-bta-journalists-and-trade-unions-urge-parliament-to-choose-director-general-who-",
-          "source": "БТА"
-        },
-        {
-          "title": "BTA :: BTA Unions Call for Restoration of EUR 1 Mln in Funding Cuts to Boost Staff Salaries",
-          "url": "https://www.bta.bg/en/bta/news/1258754-bta-unions-call-for-restoration-of-eur-1-mln-in-funding-cuts-to-boost-staff-sala",
-          "source": "БТА"
-        },
-        {
-          "title": "Rubio Says Trade Deals with Canada, India Likely Need More Time",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-09/rubio-says-trade-deals-with-canada-india-likely-need-more-time",
-          "source": "Bloomberg"
-        }
-      ],
-      "trademarkRisk": "medium",
-      "podRelevance": 0.1,
-      "printable": false,
-      "reasons": [
-        "Short proper-noun query — likely a person or brand (likeness/name rights).",
-        "Mainstream news coverage — event-driven, not a durable merch niche."
-      ]
-    },
-    {
-      "title": "brooklyn",
-      "traffic": 200,
-      "trafficLabel": "200+",
-      "pubDate": "Wed, 9 Dec 2026 15:50:00 -0800",
-      "geo": "GB",
-      "newsItems": [
-        {
-          "title": "Why two teens charged with murder in NY subway beating may face very different fates",
-          "url": "https://www.bbc.com/news/articles/ck1l02m5m7gyo",
-          "source": "BBC"
-        },
-        {
-          "title": "Neighbor says 13-year-old charged in NYC subway attack \"wasn't being loved enough\"",
-          "url": "https://www.cbsnews.com/news/neighbor-13-year-old-charged-nyc-subway-attack-wasnt-loved-enough/",
-          "source": "CBS News"
-        },
-        {
-          "title": "Boy, 17, indicted over killing of Chinese chef after thousands-strong protest and Donald Trump's offer to NYC",
-          "url": "https://news.sky.com/story/boy-17-indicted-over-killing-of-chinese-chef-after-thousands-strong-protest-and-donald-trumps-offer-to-nyc-13621360",
-          "source": "Sky News"
-        }
-      ],
-      "trademarkRisk": "medium",
-      "podRelevance": 0,
-      "printable": false,
-      "reasons": [
-        "Short proper-noun query — likely a person or brand (likeness/name rights).",
-        "Mainstream news coverage — event-driven, not a durable merch niche.",
-        "Reads as news/current affairs (\"indicted\") rather than an aesthetic."
-      ]
-    },
-    {
-      "title": "anya taylor-joy",
-      "traffic": 200,
-      "trafficLabel": "200+",
-      "pubDate": "Wed, 9 Dec 2026 15:50:00 -0800",
-      "geo": "GB",
-      "newsItems": [
-        {
-          "title": "Anya Taylor-Joy’s best looks styled by Law Roach",
-          "url": "https://vogueadria.com/anya-taylor-joy-law-roach-collaboration/",
-          "source": "Vogue Adria"
-        },
-        {
-          "title": "Anya Taylor-Joy Frees the Nipple in a Daring Sheer Nude Gown",
-          "url": "https://www.instyle.com/anya-taylor-joy-frees-nipple-nude-sheer-gown-paris-dune-12357722",
-          "source": "InStyle"
-        },
-        {
-          "title": "These Are the Understated Shoes Anya Taylor-Joy Wore Under That Blood-Splattered Robert Wun Dress",
-          "url": "https://wwd.com/footwear-news/shoe-trends/anya-taylor-joy-jimmy-choo-moza-heels-dune-part-three-paris-1239486187/",
-          "source": "WWD"
-        }
-      ],
-      "trademarkRisk": "medium",
-      "podRelevance": 0.25,
-      "printable": false,
-      "reasons": [
-        "Short proper-noun query — likely a person or brand (likeness/name rights)."
-      ]
-    },
-    {
-      "title": "parkinson",
-      "traffic": 200,
-      "trafficLabel": "200+",
-      "pubDate": "Wed, 9 Dec 2026 15:30:00 -0800",
-      "geo": "GB",
-      "newsItems": [
-        {
-          "title": "Lightheadedness May Affect Real-World Walking Activity in People With Parkinson's",
-          "url": "https://consultqd.clevelandclinic.org/lightheadedness-may-affect-real-world-walking-activity-in-patients-with-parkinsons",
-          "source": "Cleveland Clinic"
-        },
-        {
-          "title": "Parkinson's Study Links Lightheadedness to Lower Daily Walking",
-          "url": "https://cwibc.co.id/en/parkinsons-lightheadedness-walking-activity",
-          "source": "cwibc.co.id"
-        },
-        {
-          "title": "Lightheadedness Linked to Lower Daily Walking in Parkinson's Patients",
-          "url": "https://beritajejaring.co.id/en/parkinsons-lightheadedness-walking-activity",
-          "source": "BeritaJejaring.co.id"
-        }
-      ],
-      "trademarkRisk": "medium",
-      "podRelevance": 0.25,
-      "printable": false,
-      "reasons": [
-        "Short proper-noun query — likely a person or brand (likeness/name rights)."
-      ]
-    },
-    {
-      "title": "law roach",
-      "traffic": 200,
-      "trafficLabel": "200+",
-      "pubDate": "Wed, 9 Dec 2026 15:00:00 -0800",
-      "geo": "GB",
-      "newsItems": [
-        {
-          "title": "Zendaya Brings McQueen’s Legendary Armadillo Boots Out Of The Archive",
-          "url": "https://www.vogue.co.uk/article/zendaya-mcqueen-platos-atlantis-dress",
-          "source": "British Vogue"
-        },
-        {
-          "title": "Zendaya Will Take Your Breath Away in This Historic Alexander McQueen Look",
-          "url": "https://www.harpersbazaar.com/celebrity/latest/a74655107/zendaya-alexander-mcqueen-jellyfish-outfit-dune-part-three-london-premiere-red-carpet-photos/",
-          "source": "Harper's BAZAAR"
-        },
-        {
-          "title": "Zendaya’s Best Shoe Moments on the ‘Dune: Part Three’ Press Tour",
-          "url": "https://wwd.com/footwear-news/shoe-trends/gallery/zendaya-dune-part-three-shoes-photos-1239486355/",
-          "source": "WWD"
-        }
-      ],
-      "trademarkRisk": "medium",
-      "podRelevance": 0.25,
-      "printable": false,
-      "reasons": [
-        "Contains \"tour\" — commonly a protected mark or event name."
-      ]
-    },
-    {
-      "title": "gwyneth paltrow",
-      "traffic": 200,
-      "trafficLabel": "200+",
-      "pubDate": "Wed, 9 Dec 2026 14:50:00 -0800",
-      "geo": "GB",
-      "newsItems": [
-        {
-          "title": "Robert Downey Jr. and Gwyneth Paltrow Reveal They Made Out the Night They First Met, Years Before Starring in Iron Man Together",
-          "url": "https://people.com/robert-downey-jr-gwyneth-paltrow-reveal-they-once-made-out-in-1990s-12360436",
-          "source": "People.com"
-        },
-        {
-          "title": "Is Gwyneth Paltrow Returning to Marvel for Avengers: Doomsday ? She Says…",
-          "url": "https://www.eonline.com/news/1438685/gwyneth-paltrow-addresses-avengers-doomsday-return-rumors",
-          "source": "E! News"
-        },
-        {
-          "title": "Gwyneth Paltrow’s Hilarious Robert Downey Jr. Interview Shows She Still Has No Idea What Marvel Movies She’s In",
-          "url": "https://www.thewrap.com/creative-content/movies/gwyneth-paltrow-robert-downey-jr-marvel-movies-quiz-fail/",
-          "source": "TheWrap"
-        }
-      ],
-      "trademarkRisk": "medium",
-      "podRelevance": 0.25,
-      "printable": false,
-      "reasons": [
-        "Short proper-noun query — likely a person or brand (likeness/name rights)."
-      ]
-    },
-    {
-      "title": "ryan garcia",
-      "traffic": 200,
-      "trafficLabel": "200+",
-      "pubDate": "Wed, 9 Dec 2026 14:50:00 -0800",
-      "geo": "GB",
-      "newsItems": [
-        {
-          "title": "De La Hoya says Ryan Garcia-Teofimo Lopez bout set for Feb. 6",
-          "url": "https://www.espn.co.uk/boxing/story/_/id/50735674/de-la-hoya-ryan-garcia-teofimo-lopez-bout-set-feb-6",
+          "title": "Raptors 130-119 Bucks (Dec 10, 2026) Game Recap",
+          "url": "https://www.espn.com/nba/recap?gameId=401937112",
           "source": "ESPN"
         },
         {
-          "title": "This week in WBA idiocy: Jack Catterall and Murat Gassiev go under the bus",
-          "url": "https://www.badlefthook.com/boxing-news/120699/this-week-in-wba-idiocy-jack-catterall-and-murat-gassiev-go-under-the-bus",
-          "source": "Bad Left Hook"
+          "title": "How many points will Barnes score Thursday night?",
+          "url": "https://www.tsn.ca/betting/article/how-many-points-will-barnes-score-thursday-night/",
+          "source": "TSN"
         },
         {
-          "title": "Ryan Garcia and Teófimo López agree to terms for blockbuster February fight",
-          "url": "https://www.theguardian.com/sport/2026/dec/02/ryan-garcia-teofimo-lopez-fight-date-february",
-          "source": "The Guardian"
+          "title": "Gameday: Raptors @ Bucks, December 10th",
+          "url": "https://raptorsrepublic.com/2026/12/10/gameday-raptors-bucks-december-10th/",
+          "source": "Raptors Republic"
         }
       ],
-      "trademarkRisk": "medium",
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Coverage from espn.com — league/studio/label IP very likely."
+      ]
+    },
+    {
+      "title": "joe myles big build inquiry",
+      "traffic": 2000,
+      "trafficLabel": "2000+",
+      "pubDate": "Thu, 10 Dec 2026 19:30:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "CFMEU witness denies feeling intimidated by Mick Gatto’s presence at Big Build inquiry",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/11/cfmeu-witness-denies-feeling-intimidated-mick-gatto-big-build-royal-commission-ntwnfb",
+          "source": "The Guardian"
+        },
+        {
+          "title": "Union boss’ gold bracelet for ‘working well’ with ‘Big Fella’ Gatto",
+          "url": "https://www.afr.com/work-and-careers/workplace/union-boss-gold-bracelet-for-working-well-with-big-fella-gatto-20261211-p61lnm",
+          "source": "AFR"
+        },
+        {
+          "title": "CFMEU official Joe Myles wiped phone after frantic wife warned of police raid",
+          "url": "https://www.theaustralian.com.au/nation/mick-gatto-wears-provocative-slogan-tshirt-to-big-build-royal-commission-hearing/news-story/b008003a91f3bf637dc5ac3f932986da",
+          "source": "The Australian"
+        }
+      ],
+      "trademarkRisk": "low",
       "podRelevance": 0.1,
       "printable": false,
       "reasons": [
-        "Short proper-noun query — likely a person or brand (likeness/name rights).",
         "Mainstream news coverage — event-driven, not a durable merch niche."
       ]
     },
     {
-      "title": "connor brown",
-      "traffic": 200,
-      "trafficLabel": "200+",
-      "pubDate": "Wed, 9 Dec 2026 17:10:00 -0800",
-      "geo": "CA",
+      "title": "netherrealm studios",
+      "traffic": 1000,
+      "trafficLabel": "1000+",
+      "pubDate": "Thu, 10 Dec 2026 19:40:00 -0800",
+      "geo": "US",
       "newsItems": [
         {
-          "title": "Devils' Connor Brown has become ex-GM's lasting gift: 'He's earned everything'",
-          "url": "https://www.nj.com/devils/2026/12/tom-fitzgeralds-lasting-devils-gift-has-become-indispensable-hes-earned-everything.html",
-          "source": "NJ.com"
+          "title": "EXCLUSIVE: Injustice 3 Story Synopsis Reveals First Game Details",
+          "url": "https://insider-gaming.com/exclusive-injustice-3-story-synopsis-reveals-first-game-details/",
+          "source": "Insider Gaming"
         },
         {
-          "title": "Devils’ $12 Million Investment Is Looking Better by the Game",
-          "url": "https://sports.yahoo.com/nhl/articles/devils-12-million-investment-looking-233817492.html",
-          "source": "Yahoo Sports"
+          "title": "Injustice 3 Leak Points to Big Fighting Game Reveal at The Game Awards",
+          "url": "https://www.polygon.com/injustice-3-leaks-netherrealm-studios-dc-the-game-awards-2026/",
+          "source": "Polygon.com"
         },
         {
-          "title": "Connor Brown News: Nets power-play goal",
-          "url": "https://www.rotowire.com/hockey/headlines/connor-brown-news-nets-power-play-goal-602781",
-          "source": "RotoWire"
+          "title": "Multiple Star Wars sets are coming to Magic: The Gathering, PC Gamer reports",
+          "url": "https://digg.com/gaming/rhbikn2t",
+          "source": "Digg"
         }
       ],
       "trademarkRisk": "medium",
@@ -812,85 +176,700 @@
       ]
     },
     {
-      "title": "detroit red wings",
-      "traffic": 200,
-      "trafficLabel": "200+",
-      "pubDate": "Wed, 9 Dec 2026 16:50:00 -0800",
-      "geo": "CA",
+      "title": "eli raridon",
+      "traffic": 1000,
+      "trafficLabel": "1000+",
+      "pubDate": "Thu, 10 Dec 2026 19:40:00 -0800",
+      "geo": "US",
       "newsItems": [
         {
-          "title": "Red Wings' Edvinsson to make season debut vs. Devils",
-          "url": "https://www.sportsnet.ca/nhl/article/red-wings-edvinsson-to-make-season-debut-vs-devils/",
-          "source": "Sportsnet.ca"
+          "title": "Irish in the NFL Week 13: Eli Raridon and the Patriots Sweep the Bills on Sunday",
+          "url": "https://247sports.com/college/notre-dame/longformarticle/irish-in-the-nfl-week-13-eli-raridon-and-the-patriots-sweep-the-bills-on-sunday-294087803/",
+          "source": "247Sports"
         },
         {
-          "title": "Red Wings’ Simon Edvinsson to make season debut against Devils",
-          "url": "https://www.dailyfaceoff.com/news/nhl-news-detroit-red-wings-simon-edvinsson-first-game-new-jersey-devils",
-          "source": "Daily Faceoff"
+          "title": "'Matchup problem': Rob Gronkowski and Julian Edelman weigh in on Patriots rookie Eli Raridon",
+          "url": "https://www.boston.com/sports/new-england-patriots/2026/12/07/matchup-problem-rob-gronkowski-and-julian-edelman-weigh-in-on-patriots-rookie-eli-raridon/",
+          "source": "Boston.com"
         },
         {
-          "title": "Red Wings looking for normalcy following Larkin, Edvinsson drama",
-          "url": "https://www.nhl.com/news/detroit-red-wings-seek-normalcy-following-larkin-edvinsson-drama",
-          "source": "NHL.com"
+          "title": "Tommy DeVito lobs a pass to Eli Raridon for an early Patriots TD",
+          "url": "https://www.espn.com/video/clip/_/id/50707271",
+          "source": "ESPN"
         }
       ],
       "trademarkRisk": "high",
       "podRelevance": 0,
       "printable": false,
       "reasons": [
-        "Coverage from nhl.com — league/studio/label IP very likely."
+        "Coverage from espn.com — league/studio/label IP very likely."
       ]
     },
     {
-      "title": "nico hischier",
-      "traffic": 200,
-      "trafficLabel": "200+",
-      "pubDate": "Wed, 9 Dec 2026 16:40:00 -0800",
-      "geo": "CA",
+      "title": "mn timberwolves",
+      "traffic": 1000,
+      "trafficLabel": "1000+",
+      "pubDate": "Thu, 10 Dec 2026 19:40:00 -0800",
+      "geo": "US",
       "newsItems": [
         {
-          "title": "DET@NJD: Hischier scores PPG against Daniil Tarasov",
-          "url": "https://nhl.com/video/det-njd-hischier-scores-ppg-against-daniil-tarasov-6409490095112",
-          "source": "NHL.com"
+          "title": "Timberwolves stun Clippers again, this time without Jaden McDaniels, LaMelo Ball or Anthony Edwards",
+          "url": "https://sports.yahoo.com/nba/breaking-news/article/timberwolves-stun-clippers-again-this-time-without-jaden-mcdaniels-lamelo-ball-or-anthony-edwards-040458400.html",
+          "source": "Yahoo Sports"
         },
         {
-          "title": "Devils' Nico Hischier: Two helpers in win over Pens",
-          "url": "https://www.cbssports.com/fantasy/hockey/news/devils-nico-hischier-two-helpers-in-win-over-pens/",
-          "source": "CBS Sports"
-        },
-        {
-          "title": "Nico Hischier Joins Exclusive Swiss Company After Career-Best Night Against The New York Rangers",
-          "url": "https://sports.ndtv.com/us/nhl/nico-hischier-joins-exclusive-swiss-company-after-career-best-night-against-the-new-york-rangers-12433205",
-          "source": "NDTV Sports"
-        }
-      ],
-      "trademarkRisk": "high",
-      "podRelevance": 0,
-      "printable": false,
-      "reasons": [
-        "Coverage from nhl.com — league/studio/label IP very likely."
-      ]
-    },
-    {
-      "title": "nhl",
-      "traffic": 200,
-      "trafficLabel": "200+",
-      "pubDate": "Wed, 9 Dec 2026 16:40:00 -0800",
-      "geo": "AU",
-      "newsItems": [
-        {
-          "title": "NHL Tonight: Keys to Wings-Devils, Leafs-Stars, Sharks-Kings",
-          "url": "https://www.espn.com/nhl/story/_/id/50723407/nhl-2026-27-tonight-games-schedule-matchups-stats-top-players-betting",
+          "title": "Timberwolves 105-104 Clippers (Dec 6, 2026) Game Recap",
+          "url": "https://www.espn.com/nba/recap/_/gameId/401937100",
           "source": "ESPN"
         },
         {
-          "title": "NHL Now: About Tuesday Night's Slate",
-          "url": "https://www.nhl.com/video/nhl-now-about-tuesday-night-s-slate-6409489755112",
+          "title": "We Free Kings: Bones Hyland hits the high notes",
+          "url": "https://www.minnpost.com/sports/timberwolves/2026/12/we-free-kings-bones-hyland-hits-the-high-notes-minnesota-timberwolves-wolves/",
+          "source": "MinnPost"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Coverage from espn.com — league/studio/label IP very likely."
+      ]
+    },
+    {
+      "title": "injustice 3",
+      "traffic": 1000,
+      "trafficLabel": "1000+",
+      "pubDate": "Thu, 10 Dec 2026 19:50:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "EXCLUSIVE: Injustice 3 Story Synopsis Reveals First Game Details",
+          "url": "https://insider-gaming.com/exclusive-injustice-3-story-synopsis-reveals-first-game-details/",
+          "source": "Insider Gaming"
+        },
+        {
+          "title": "Multiple Star Wars sets are coming to Magic: The Gathering, PC Gamer reports",
+          "url": "https://digg.com/gaming/rhbikn2t",
+          "source": "Digg"
+        },
+        {
+          "title": "10 DC Characters Who Deserve to Make Their Injustice Debut in Injustice 3",
+          "url": "https://comicbook.com/gaming/list/injustice-3-dc-characters-new-debut-need/",
+          "source": "ComicBook.com"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Contains \"game\" — commonly a protected mark or event name."
+      ]
+    },
+    {
+      "title": "nba standings",
+      "traffic": 1000,
+      "trafficLabel": "1000+",
+      "pubDate": "Thu, 10 Dec 2026 19:40:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "Gordon Hayward participates in Reddit AMA",
+          "url": "https://www.nba.com/news/gordon-hayward-participates-in-reddit-ama",
+          "source": "NBA.com"
+        },
+        {
+          "title": "NBA Standings: 76ers and Spurs Lead 2026-27 Season as Playoff Race Tightens",
+          "url": "https://www.newsbreak.com/ball-exclusives-359366719/5057841008972-nba-standings-76ers-and-spurs-lead-2026-27-season-as-playoff-race-tightens",
+          "source": "NewsBreak: Local News & Alerts"
+        },
+        {
+          "title": "LIVE | Nuggets 11, Warriors 17",
+          "url": "https://www.nba.com/game/den-vs-gsw-0022601223",
+          "source": "NBA.com"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Coverage from nba.com — league/studio/label IP very likely."
+      ]
+    },
+    {
+      "title": "kotor",
+      "traffic": 1000,
+      "trafficLabel": "1000+",
+      "pubDate": "Thu, 10 Dec 2026 19:50:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "The Rebooted Star Wars: Knights Of The Old Republic Remake Trailer Just Leaked And It Looks Fantastic",
+          "url": "https://press-start.com.au/news/playstation/2026/12/10/the-rebooted-star-wars-knights-of-the-old-republic-remake-trailer-just-leaked-and-it-looks-fantastic/",
+          "source": "Press Start Australia"
+        },
+        {
+          "title": "Alleged Star Wars: KOTOR Trailer Appears Ahead of Planned TGA Reveal",
+          "url": "https://www.techpowerup.com/355698/alleged-star-wars-kotor-trailer-appears-ahead-of-planned-tga-reveal",
+          "source": "TechPowerUp"
+        },
+        {
+          "title": "Star Wars: KOTOR Remake Gets Re-Revealed, And It's Coming To Xbox Game Pass",
+          "url": "https://www.purexbox.com/news/2026/12/star-wars-kotor-remake-gets-re-revealed-and-its-coming-to-xbox-game-pass",
+          "source": "Pure Xbox"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Contains \"game\" — commonly a protected mark or event name."
+      ]
+    },
+    {
+      "title": "david fifita south sydney deal",
+      "traffic": 1000,
+      "trafficLabel": "1000+",
+      "pubDate": "Thu, 10 Dec 2026 19:20:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "Rabbitohs re-sign Fifita for Seasons 2028 and 2029 with player option for 2030",
+          "url": "https://www.rabbitohs.com.au/news/rabbitohs-re-sign-david-fifita-for-seasons-2028-and-2029-with-player-option-for-2030",
+          "source": "South Sydney Rabbitohs"
+        },
+        {
+          "title": "Rabbitohs land another huge coup after Munster signing",
+          "url": "https://www.nine.com.au/sport/nrl/news-david-fifita-signs-south-sydney-rabbitohs-extension-two-years-option-20261211-p61lpi.html",
+          "source": "Nine.com.au"
+        },
+        {
+          "title": "David Fifita confirms future, surprise detail revealed in new contract",
+          "url": "https://www.zerotackle.com/david-fifita-confirms-future-surprise-detail-revealed-in-new-contract-262459/",
+          "source": "Zero Tackle"
+        }
+      ],
+      "trademarkRisk": "low",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": []
+    },
+    {
+      "title": "cody white",
+      "traffic": 500,
+      "trafficLabel": "500+",
+      "pubDate": "Thu, 10 Dec 2026 19:50:00 -0800",
+      "geo": "US",
+      "newsItems": [
+        {
+          "title": "Cody White Already Looks Like an Under-the-Radar Win for Vikings After Week 13 Victory",
+          "url": "https://www.si.com/nfl/vikings/onsi/cody-white-already-looks-like-an-under-the-radar-win-for-vikings-after-week-13-victory-01m98h4qd2ea",
+          "source": "Sports Illustrated"
+        },
+        {
+          "title": "Biggest Vikings Winners & Losers From Vikings' Snap Count vs. Panthers: Caleb Banks Remains in Doghouse",
+          "url": "https://sports.yahoo.com/nfl/articles/biggest-vikings-winners-losers-vikings-180003758.html",
+          "source": "Yahoo Sports"
+        },
+        {
+          "title": "Vikings Snap Counts Show Waiver Pickup Cody White Outsnapped Jordan Addison in His Return",
+          "url": "https://athlonsports.com/nfl/vikings-snap-counts-week-13-panthers-jordan-addison",
+          "source": "Athlon Sports"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Contains \"vs\" — commonly a protected mark or event name."
+      ]
+    },
+    {
+      "title": "will reichard",
+      "traffic": 500,
+      "trafficLabel": "500+",
+      "pubDate": "Thu, 10 Dec 2026 19:40:00 -0800",
+      "geo": "US",
+      "newsItems": [
+        {
+          "title": "Will Reichard’s recent struggles shouldn’t send Vikings fans into a panic",
+          "url": "https://thevikingage.com/will-reichard-struggles-shouldnt-send-minnesota-vikings-fans-panic",
+          "source": "The Viking Age"
+        },
+        {
+          "title": "Will Reichard Week 13 Outlook for Fantasy Football (2026)",
+          "url": "https://www.rotoballer.com/player-news/another-good-matchup-on-deck-for-will-reichard-in-week-13/2012679",
+          "source": "RotoBaller"
+        },
+        {
+          "title": "Will Reichard Has Been Nearly Automatic For The Minnesota Vikings",
+          "url": "https://espnsiouxfalls.com/ixp/150/p/vikings-will-reichard-records/",
+          "source": "ESPN Sioux Falls"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "ark dragontopia",
+      "traffic": 500,
+      "trafficLabel": "500+",
+      "pubDate": "Thu, 10 Dec 2026 19:40:00 -0800",
+      "geo": "US",
+      "newsItems": [
+        {
+          "title": "ARK: Dragontopia launches December 10 with 12 dragons and customizable airships",
+          "url": "https://www.invenglobal.com/articles/29830/ark-dragontopia-launches-december-10-with-12-dragons-and-customizable-airships",
+          "source": "Inven Global"
+        },
+        {
+          "title": "Studio Wildcard Unveils Full Content Breakdown for ARK: Dragontopia Ahead of December 10 Launch",
+          "url": "http://www.biogamergirl.com/2026/12/studio-wildcard-unveils-full-content.html",
+          "source": "BioGamer Girl"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "carson cooper",
+      "traffic": 500,
+      "trafficLabel": "500+",
+      "pubDate": "Thu, 10 Dec 2026 19:40:00 -0800",
+      "geo": "US",
+      "newsItems": [
+        {
+          "title": "In search of breakthrough, Michigan State's Cam Ward leaning on advice from Carson Cooper",
+          "url": "https://www.on3.com/teams/michigan-state-spartans/news/michigan-state-forward-cam-ward-leaning-on-advice-from-carson-cooper/",
+          "source": "On3"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "keanu reeves",
+      "traffic": 500,
+      "trafficLabel": "500+",
+      "pubDate": "Thu, 10 Dec 2026 19:10:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "Cyberpunk 2077 Returns in 2027 with Netflix's Night City Stories Series",
+          "url": "https://www.pushsquare.com/news/2026/12/cyberpunk-2077-returns-in-2027-with-netflixs-night-city-stories-series",
+          "source": "Push Square"
+        },
+        {
+          "title": "Netflix Officially Brings Keanu Reeves Back to the World of Cyperpunk for New Spin-Off Series",
+          "url": "https://collider.com/cyberpunk-2077-spin-off-night-city-stories-netflix-series/",
+          "source": "Collider"
+        },
+        {
+          "title": "'I f**kin' love Johnny Silverhand': Keanu Reeves announces new Cyberpunk anthology on Netflix",
+          "url": "https://www.pcgamer.com/movies-tv/i-f-kin-love-johnny-silverhand-keanu-reeves-announces-new-cyberpunk-anthology-on-netflix/",
+          "source": "PC Gamer"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Contains \"city\" — commonly a protected mark or event name."
+      ]
+    },
+    {
+      "title": "crystal dynamics",
+      "traffic": 500,
+      "trafficLabel": "500+",
+      "pubDate": "Thu, 10 Dec 2026 18:00:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "‘The Lord of the Rings: Legolas’ Video Game in the Works From Crystal Dynamics",
+          "url": "https://variety.com/2026/gaming/news/the-lord-of-the-rings-legolas-video-game-1236972096/",
+          "source": "Variety"
+        },
+        {
+          "title": "Legolas gets top billing at Tomb Raider’s studio, Game Informer reports",
+          "url": "https://digg.com/gaming/n1dlud06",
+          "source": "Digg"
+        },
+        {
+          "title": "The Lord of the Rings: Legolas - Official Reveal Trailer | The Game Awards 2026",
+          "url": "https://www.ign.com/videos/the-lord-of-the-rings-legolas-official-reveal-trailer-the-game-awards-2026",
+          "source": "IGN"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Contains \"game\" — commonly a protected mark or event name."
+      ]
+    },
+    {
+      "title": "cole hutson",
+      "traffic": 500,
+      "trafficLabel": "500+",
+      "pubDate": "Thu, 10 Dec 2026 20:00:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "16 NHL stats: Cole Hutson has arrived as a star for the Washington Capitals - The Athletic",
+          "url": "https://www.nytimes.com/athletic/7850409/2026/12/10/nhl-stats-cole-hutson-capitals/",
+          "source": "The New York Times"
+        },
+        {
+          "title": "NHL EDGE stats: Cole Hutson’s case for Calder Trophy",
+          "url": "https://www.nhl.com/news/topic/nhl-edge/nhl-edge-stats-cole-hutson-washington-capitals-2026-27",
           "source": "NHL.com"
         },
         {
-          "title": "Betr Promo Code YAHOOBONUS: Up to $200 Back + Free $10 Pick for Wednesday's NHL Player Picks",
-          "url": "https://sports.yahoo.com/betting/promos/article/betr-promo-code-yahoobonus-up-to-200-back--free-10-pick-for-wednesdays-nhl-player-picks-000000062.html",
+          "title": "Cole Hutson brings seven-game point streak as Capitals visit Kraken",
+          "url": "https://www.cbssports.com/nhl/news/cole-hutson-brings-seven-game-point-streak-as-capitals-visit-kraken/",
+          "source": "CBS Sports"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Coverage from nhl.com — league/studio/label IP very likely.",
+        "Mainstream news coverage — event-driven, not a durable merch niche."
+      ]
+    },
+    {
+      "title": "armored core prisoners vigil",
+      "traffic": 500,
+      "trafficLabel": "500+",
+      "pubDate": "Thu, 10 Dec 2026 19:30:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "FromSoftware's Armored Core Prisoner's Vigil Gets 2027 Release Window With Cross Platform Multiplayer",
+          "url": "https://www.ign.com/articles/fromsoftwares-armored-core-prisoners-vigil-gets-2027-release-window",
+          "source": "IGN"
+        },
+        {
+          "title": "FromSoftware Reveals New Armored Core With Co-Op In A Trailer That Goes So Hard",
+          "url": "https://kotaku.com/fromsoftware-reveals-new-armored-core-with-co-op-in-a-trailer-that-goes-so-hard-2001007180",
+          "source": "Kotaku"
+        },
+        {
+          "title": "Armored Core: Prisoner's Vigil Is the Next FromSoftware Game on PS5",
+          "url": "https://www.pushsquare.com/news/2026/12/armored-core-prisoners-vigil-is-the-next-fromsoftware-game-on-ps5",
+          "source": "Push Square"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Contains \"game\" — commonly a protected mark or event name."
+      ]
+    },
+    {
+      "title": "borregales",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Thu, 10 Dec 2026 19:50:00 -0800",
+      "geo": "US",
+      "newsItems": [
+        {
+          "title": "Los Patriots ponen en evidencia a los Bills, Purdy va directo al MVP y otras realidades de la Semana 13",
+          "url": "https://www.nfl.com/mundo/noticias/los-patriots-ponen-en-evidencia-a-los-bills-purdy-va-directo-al-mvp-y-otras-realidades-de-la-semana-13",
+          "source": "NFL.com"
+        },
+        {
+          "title": "Las dificultades de Josh Allen siguen y los Patriots frenan la racha ganadora de Bills",
+          "url": "https://www.stamfordadvocate.com/sports/article/las-dificultades-de-josh-allen-siguen-y-los-22568159.php",
+          "source": "Stamford Advocate"
+        },
+        {
+          "title": "En semana corta, Patriots buscan reenfocarse tras victoria contundente ante Bills",
+          "url": "https://www.chicagotribune.com/2026/12/07/en-semana-corta-patriots-buscan-reenfocarse-tras-victoria-contundente-ante-bills/",
+          "source": "Chicago Tribune"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Coverage from nfl.com — league/studio/label IP very likely."
+      ]
+    },
+    {
+      "title": "gilgeous alexander",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Thu, 10 Dec 2026 19:50:00 -0800",
+      "geo": "US",
+      "newsItems": [
+        {
+          "title": "Shai Gilgeous-Alexander's heroics are being wasted (and Zach Lowe just proved it)",
+          "url": "https://thunderousintentions.com/okc-thunder-shai-gilgeous-alexander-heroics-being-wasted-zach-lowe-proved-it",
+          "source": "Thunderous Intentions"
+        },
+        {
+          "title": "Back SGA's Alternate Assists For Big Value",
+          "url": "https://sports.yahoo.com/general/videos/back-sgas-alternate-assists-big-162443589.html",
+          "source": "Yahoo Sports"
+        },
+        {
+          "title": "NBA Picks and Predictions for Today: 5 Best Bets for Thursday, Dec. 10",
+          "url": "https://www.fanduel.com/research/nba-picks-predictions-today-thursday-dec-10",
+          "source": "FanDuel"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Contains \"nba\" — commonly a protected mark or event name."
+      ]
+    },
+    {
+      "title": "warriors vs nuggets",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Thu, 10 Dec 2026 19:20:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "Preview: Curry is back, but the Warriors still have work to do",
+          "url": "https://dubnationhq.com/p/preview-curry-is-back-but-the-warriors",
+          "source": "Dub Nation HQ"
+        },
+        {
+          "title": "NBA Moneyline Picks: +230 Parlay for Thursday, December 10",
+          "url": "https://www.actionnetwork.com/nba/nba-moneyline-picks-230-parlay-for-thursday-december-10",
+          "source": "Action Network"
+        },
+        {
+          "title": "Denver Nuggets @ Golden State Warriors | DNVR Nuggets Watch Along",
+          "url": "https://bvmsports.com/2026/12/10/denver-nuggets-golden-state-warriors-dnvr-nuggets-watch-along/",
+          "source": "BVM Sports"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Contains \"vs\" — commonly a protected mark or event name."
+      ]
+    },
+    {
+      "title": "lakers vs jazz",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Thu, 10 Dec 2026 19:20:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "Jazz vs. Lakers (Dec 10, 2026) Box Score",
+          "url": "https://www.espn.co.uk/nba/boxscore/_/gameId/401937115",
+          "source": "ESPN"
+        },
+        {
+          "title": "UT Martin 83-67 North Alabama (Dec 9, 2026) Game Recap",
+          "url": "https://www.espn.com/mens-college-basketball/recap?gameId=401926736",
+          "source": "ESPN"
+        },
+        {
+          "title": "Nets 118-91 Bulls (Dec 7, 2026) Box Score",
+          "url": "https://www.espn.co.uk/nba/boxscore/_/gameId/401937105",
+          "source": "ESPN"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Coverage from espn.com — league/studio/label IP very likely."
+      ]
+    },
+    {
+      "title": "rob nelson",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Thu, 10 Dec 2026 19:10:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "The hardest choices that shaped ‘GTA VI,’ explained by its creators",
+          "url": "https://www.washingtonpost.com/entertainment/video-games/2026/12/03/gta-vis-quiet-moments-were-hardest-make-developers-said/",
+          "source": "The Washington Post"
+        },
+        {
+          "title": "\"I always felt there was a lot of gameplay left on the table with Grand Theft Auto\" – The big GTA 6 interview: how Rockstar Games made a modern classic",
+          "url": "https://www.eurogamer.net/big-gta-6-interview-rockstar-games-rob-nelson",
+          "source": "Eurogamer.net"
+        },
+        {
+          "title": "GTA 6 Developers: Quiet Missions Were Hardest to Make",
+          "url": "https://insider-gaming.com/gta-6-quiet-missions-hardest-to-make/",
+          "source": "Insider Gaming"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.1,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights).",
+        "Mainstream news coverage — event-driven, not a durable merch niche."
+      ]
+    },
+    {
+      "title": "cygames",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Thu, 10 Dec 2026 18:40:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "Cygamesが2016年に発表した『ロストオーダー』、約9年ぶりの続報！システムや見た目を一新し、基本無料で2027年配信",
+          "url": "https://news.yahoo.co.jp/articles/cf67b8ac14169fdd9ea8a527f698ec4123fffa7d",
+          "source": "Yahoo!ニュース"
+        },
+        {
+          "title": "サイゲームス新作『ロストオーダー』が電撃発表。岡田佑次氏、松野泰己氏、吉田明彦氏に最新のクオリティーで再設計された“新たなJRPG”の見どころを訊く",
+          "url": "https://www.famitsu.com/article/202612/96953",
+          "source": "ファミ通"
+        },
+        {
+          "title": "『ロストオーダー』開発陣インタビュー:約10年ぶりの再始動、その裏側を松野泰己氏、吉田明彦氏、岡田佑次氏に訊く",
+          "url": "https://news.denfaminicogamer.jp/interview/261211s",
+          "source": "電ファミニコゲーマー"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "how long does the game awards last",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Thu, 10 Dec 2026 18:20:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "The Game Awards 2026: Time, Date & How To Watch",
+          "url": "https://www.nintendolife.com/guides/the-game-awards-2026-time-date-and-how-to-watch",
+          "source": "Nintendo Life"
+        },
+        {
+          "title": "IGN Awards 2026: Come Vote for Your Game of the Year and Check Out All the Winners",
+          "url": "https://www.ign.com/articles/ign-awards-2026-winners",
+          "source": "IGN"
+        },
+        {
+          "title": "Players’ Voice 2026 voting: rounds and deadline",
+          "url": "https://www.neoteo.com/en/players-voice-2026-voting-rounds-and-deadline",
+          "source": "NeoTeo"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Contains \"game\" — commonly a protected mark or event name."
+      ]
+    },
+    {
+      "title": "giancarlo esposito",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Thu, 10 Dec 2026 18:20:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "47, your next target is Giancarlo Esposito. The mission begins this February",
+          "url": "https://gamingtrend.com/news/47-your-next-target-is-giancarlo-esposito-the-mission-begins-this-february/",
+          "source": "GamingTrend"
+        },
+        {
+          "title": "HITMAN World of Assassination reveals Giancarlo Esposito as the next Elusive Target",
+          "url": "https://gonintendo.com/contents/68128-hitman-world-of-assassination-reveals-giancarlo-esposito-as-the-next-elusive-target",
+          "source": "GoNintendo"
+        },
+        {
+          "title": "Giancarlo Esposito is the next Elusive Target in Hitman: World of Assassination",
+          "url": "https://www.shacknews.com/article/151625/giancarlo-esposito-hitman-world-of-assassination",
+          "source": "Shacknews"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Coverage from gonintendo.com — league/studio/label IP very likely."
+      ]
+    },
+    {
+      "title": "dylan rourke",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Thu, 10 Dec 2026 18:10:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "‘GTA 6’: Jason and Lucia Actors Manni Perez, Dylan Rourke Sign With UTA (EXCLUSIVE)",
+          "url": "https://variety.com/2026/gaming/news/gta-6-jason-lucia-actors-uta-manni-perez-dylan-rourke-1236967857/",
+          "source": "Variety"
+        },
+        {
+          "title": "Why Fans Think the Actors Who Play Lucia and Jason in ‘GTA 6’ Are Dating in Real Life",
+          "url": "https://www.cosmopolitan.com/entertainment/celebs/a74664087/are-lucia-and-jason-from-gta-6-dating/",
+          "source": "Cosmopolitan"
+        },
+        {
+          "title": "4 Musicians You Probably Didn’t Realize Were Voice Characters in ‘GTA 6’",
+          "url": "https://www.vice.com/en/article/4-musicians-you-probably-didnt-realize-were-voice-characters-in-gta-6/",
+          "source": "VICE"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "warriors",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Thu, 10 Dec 2026 20:00:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "Warriors' Jimmy Butler, Moses Moody reaching later stages of rehab",
+          "url": "https://www.espn.com/nba/story/_/id/50747544/warriors-jimmy-butler-moses-moody-later-stages-rehab",
+          "source": "ESPN"
+        },
+        {
+          "title": "Warriors' Butler, Moody making strides in recovery from knee surgeries",
+          "url": "https://www.sportsnet.ca/nba/article/warriors-butler-moody-making-strides-in-recovery-from-knee-surgeries/",
+          "source": "Sportsnet.ca"
+        },
+        {
+          "title": "Moses Moody ahead of Jimmy Butler in recovery, both to be reevaluated in January",
+          "url": "https://ca.sports.yahoo.com/news/moses-moody-ahead-jimmy-butler-020659086.html",
           "source": "Yahoo Sports"
         }
       ],
@@ -902,116 +881,146 @@
       ]
     },
     {
-      "title": "polacy",
-      "traffic": 100,
-      "trafficLabel": "100+",
-      "pubDate": "Wed, 9 Dec 2026 16:00:00 -0800",
-      "geo": "GB",
-      "newsItems": [
-        {
-          "title": "Polacy chcą większej niezależności UE. Są gotowi nawet na wzrost wydatków",
-          "url": "https://wiadomosci.gazeta.pl/polska/7,198072,33171496,polacy-chca-wiekszej-niezaleznosci-ue-sa-gotowi-nawet-na-wzrost.html",
-          "source": "Gazeta"
-        },
-        {
-          "title": "Europejczycy coraz bardziej obawiają się przyszłości",
-          "url": "https://oko.press/na-zywo/na-zywo-relacja/europejczycy-coraz-bardziej-obawiaja-sie-przyszlosci",
-          "source": "OKO.press"
-        },
-        {
-          "title": "W tej kwestii Polacy są najbardziej sceptyczni w całej UE. Nowy sondaż",
-          "url": "https://zero.pl/news/nowy-sondaz-w-tej-kwestii-polacy-sa-najbardziej-sceptyczni-w-calej-unii-europejskiej",
-          "source": "Zero.pl"
-        }
-      ],
-      "trademarkRisk": "medium",
-      "podRelevance": 0.25,
-      "printable": false,
-      "reasons": [
-        "Short proper-noun query — likely a person or brand (likeness/name rights)."
-      ]
-    },
-    {
-      "title": "x men",
-      "traffic": 100,
-      "trafficLabel": "100+",
-      "pubDate": "Wed, 9 Dec 2026 15:50:00 -0800",
-      "geo": "GB",
-      "newsItems": [
-        {
-          "title": "Marvel’s ‘X-Men’ Reboot Star Reveals How He’s Preparing To Play Angel",
-          "url": "https://collider.com/new-x-men-asa-germann-angel-comics-chris-claremont-grant-morrison/",
-          "source": "Collider"
-        },
-        {
-          "title": "X-Men’s Asa Germann Reveals Which Angel Comics He’s Reading to Prepare for MCU Role",
-          "url": "https://www.yahoo.com/entertainment/movies/articles/x-men-asa-germann-reveals-182851612.html",
-          "source": "Yahoo"
-        },
-        {
-          "title": "Asa Germann Studies X-Men Comics for Angel Role",
-          "url": "https://cwibc.co.id/en/asa-germann-xmen-angel-role",
-          "source": "cwibc.co.id"
-        }
-      ],
-      "trademarkRisk": "medium",
-      "podRelevance": 0.25,
-      "printable": false,
-      "reasons": [
-        "Short proper-noun query — likely a person or brand (likeness/name rights)."
-      ]
-    },
-    {
-      "title": "matt brittin",
-      "traffic": 100,
-      "trafficLabel": "100+",
-      "pubDate": "Wed, 9 Dec 2026 14:40:00 -0800",
-      "geo": "GB",
-      "newsItems": [
-        {
-          "title": "BBC Boss Matt Brittin To Address Staff Amid Anxiety Over Funding “Horror Show”",
-          "url": "https://deadline.com/2026/12/bbc-matt-brittin-address-staff-anxiety-over-funding-1237244024/",
-          "source": "Deadline"
-        },
-        {
-          "title": "BBC Director-General calls for radical reform of licence fee model",
-          "url": "https://www.telecompaper.com/news/bbc-director-general-calls-for-radical-reform-of-licence-fee-model--1591262",
-          "source": "Telecompaper"
-        },
-        {
-          "title": "Public Accounts Committee on the BBC on BBC Parliament: full details and when it's on",
-          "url": "https://www.tvguide.co.uk/schedule/1467bb89-98af-5c84-84ec-bc2bac86a90c/public-accounts-committee-on-the-bbc",
-          "source": "TVGuide.co.uk"
-        }
-      ],
-      "trademarkRisk": "medium",
-      "podRelevance": 0.25,
-      "printable": false,
-      "reasons": [
-        "Short proper-noun query — likely a person or brand (likeness/name rights)."
-      ]
-    },
-    {
-      "title": "great white shark",
-      "traffic": 100,
-      "trafficLabel": "100+",
-      "pubDate": "Wed, 9 Dec 2026 17:10:00 -0800",
+      "title": "collin murray-boyles",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Thu, 10 Dec 2026 19:50:00 -0800",
       "geo": "CA",
       "newsItems": [
         {
-          "title": "Record-breaking 2,215-pound shark named Magnus tracked off North Carolina coast",
-          "url": "https://www.cbsnews.com/news/record-breaking-shark-magnus-north-carolina-ocearch/",
-          "source": "CBS News"
+          "title": "Raptors rookie Allen Graves is prepared for his moment, and opponents are noticing",
+          "url": "https://www.thestar.com/sports/raptors/raptors-rookie-allen-graves-is-prepared-for-his-moment-and-opponents-are-noticing/article_7d53ed95-dfa3-4c51-ab6b-fc496a5dd9b6.html",
+          "source": "Toronto Star"
         },
         {
-          "title": "Record-breaking great white shark tracked off NC coast could grow to 17 feet",
-          "url": "https://www.wral.com/news/local/ocearch-record-breaking-shark-surf-city-coast-nc-december-2026/",
-          "source": "WRAL"
+          "title": "3-pointer by Allen Graves",
+          "url": "https://www.nba.com/watch/video/3-pointer-by-allen-graves",
+          "source": "NBA.com"
         },
         {
-          "title": "OCEARCH tags record-setting male white shark Magnus off Surf City",
-          "url": "https://wcti12.com/news/local/ocearch-tags-record-setting-male-white-shark-magnus-off-surf-city",
-          "source": "WCTI"
+          "title": "How the Toronto Raptors versatile big man crew of Jak, CMB, Graves & TJD is becoming a real strength",
+          "url": "https://www.firstcoastnews.com/video/sports/locked-on/lo-toronto/raptors-show/how-the-toronto-raptors-versatile-big-man-crew-of-jak-cmb-graves-tjd-is-becoming-a-real-strength/535-bdeb23dd-8c4b-4373-b944-fe7b58645288",
+          "source": "firstcoastnews.com"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Coverage from nba.com — league/studio/label IP very likely."
+      ]
+    },
+    {
+      "title": "dawnfire",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Thu, 10 Dec 2026 19:40:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "ProbablyMonsters Reveals Dawnfire, A Colorful Fantasy Looter RPG You Can Play Solo Or With Two Friends",
+          "url": "https://gameinformer.com/the-game-awards-2026/2026/12/10/probablymonsters-reveals-dawnfire-a-colorful-fantasy-looter-rpg-you",
+          "source": "Game Informer"
+        },
+        {
+          "title": "Dawnfire announced for Switch 2",
+          "url": "https://gonintendo.com/contents/68140-dawnfire-announced-for-switch-2",
+          "source": "GoNintendo"
+        },
+        {
+          "title": "Dawnfire - Official Announcement Trailer | The Game Awards 2026",
+          "url": "https://www.ign.com/videos/dawnfire-official-announcement-trailer-the-game-awards-2026",
+          "source": "IGN"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Coverage from gonintendo.com — league/studio/label IP very likely."
+      ]
+    },
+    {
+      "title": "night city stories",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Thu, 10 Dec 2026 19:50:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "Cyberpunk 2077's Johnny Silverhand returns in Night City Stories coming 2027",
+          "url": "https://www.gamingbible.com/news/cyberpunk-2077-johnny-silverhand-returns-night-city-stories-2027-278853-20261211",
+          "source": "GAMINGbible"
+        },
+        {
+          "title": "Netflix Officially Brings Keanu Reeves Back to the World of Cyperpunk for New Spin-Off Series",
+          "url": "https://collider.com/cyberpunk-2077-spin-off-night-city-stories-netflix-series/",
+          "source": "Collider"
+        },
+        {
+          "title": "Cyberpunk 2077 Officially Gets New Animated Series",
+          "url": "https://www.polygon.com/cyberpunk-2077-new-animated-anthology-series/",
+          "source": "Polygon.com"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Contains \"city\" — commonly a protected mark or event name."
+      ]
+    },
+    {
+      "title": "injustice 3",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Thu, 10 Dec 2026 19:40:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "EXCLUSIVE: Injustice 3 Story Synopsis Reveals First Game Details",
+          "url": "https://insider-gaming.com/exclusive-injustice-3-story-synopsis-reveals-first-game-details/",
+          "source": "Insider Gaming"
+        },
+        {
+          "title": "10 DC Characters Who Deserve to Make Their Injustice Debut in Injustice 3",
+          "url": "https://comicbook.com/gaming/list/injustice-3-dc-characters-new-debut-need/",
+          "source": "ComicBook.com"
+        },
+        {
+          "title": "Injustice 3 Leaks: Batwoman Joins The Roster As Batman And Superman Get New Looks",
+          "url": "https://www.imdb.com/news/ni66147153/?ref_=tt_nwr_2",
+          "source": "IMDb"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Contains \"game\" — commonly a protected mark or event name."
+      ]
+    },
+    {
+      "title": "keanu reeves",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Thu, 10 Dec 2026 19:10:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "Keanu Reeves and Alexandra Grant Met in 2009. 17 Years Later, They Spent a Weekend in Valencia at an Art Museum and MotoGP",
+          "url": "https://graziamagazine.com/us/articles/keanu-reeves-and-alexandra-grant-met-in-2009-17-years-later-they-spent-a-weekend-in-valencia-at-an-art-museum-and-motogp-25497/",
+          "source": "Grazia"
+        },
+        {
+          "title": "Cyberpunk 2077's Johnny Silverhand returns in Night City Stories coming 2027",
+          "url": "https://www.gamingbible.com/news/cyberpunk-2077-johnny-silverhand-returns-night-city-stories-2027-278853-20261211",
+          "source": "GAMINGbible"
+        },
+        {
+          "title": "Netflix Officially Brings Keanu Reeves Back to the World of Cyperpunk for New Spin-Off Series",
+          "url": "https://collider.com/cyberpunk-2077-spin-off-night-city-stories-netflix-series/",
+          "source": "Collider"
         }
       ],
       "trademarkRisk": "medium",
@@ -1022,86 +1031,160 @@
       ]
     },
     {
-      "title": "jack hughes",
+      "title": "patriots",
       "traffic": 100,
       "trafficLabel": "100+",
-      "pubDate": "Wed, 9 Dec 2026 17:00:00 -0800",
-      "geo": "CA",
+      "pubDate": "Thu, 10 Dec 2026 18:30:00 -0800",
+      "geo": "GB",
       "newsItems": [
         {
-          "title": "GEICO: 3 Stars of the Week",
-          "url": "https://www.nhl.com/video/geico-3-stars-of-the-week-6409399797112",
-          "source": "NHL.com"
+          "title": "Vikings vs. Patriots: Three must-know storylines for Thursday's Week 14 prime-time game",
+          "url": "https://www.nfl.com/news/vikings-vs-patriots-three-must-know-storylines-for-thursday-s-week-14-prime-time-game",
+          "source": "NFL.com"
         },
         {
-          "title": "Brandon Montour, Jack Hughes, Cole Hutson named NHL's three stars of week",
-          "url": "https://www.sportsnet.ca/nhl/article/brandon-montour-jack-hughes-cole-hutson-named-nhls-three-stars-of-week/",
-          "source": "Sportsnet.ca"
+          "title": "Expert Predictions: Week 14 Picks for Vikings at Patriots",
+          "url": "https://www.patriots.com/news/expert-predictions-week-14-picks-for-vikings-at-patriots",
+          "source": "New England Patriots"
         },
         {
-          "title": "Devils’ Jack Hughes Is Making NHL Recognition a Regular Occurrence",
-          "url": "https://sports.yahoo.com/nhl/articles/devils-jack-hughes-making-nhl-222203876.html",
-          "source": "Yahoo Sports"
+          "title": "Kevin O’Connell, Brian Flores reflect on New England roots ahead of Patriots matchup",
+          "url": "https://www.patspulpit.com/new-england-patriots-news/146823/kevin-oconnell-brian-flores-patriots-roots-thursday-night-football",
+          "source": "Pats Pulpit"
         }
       ],
       "trademarkRisk": "high",
       "podRelevance": 0,
       "printable": false,
       "reasons": [
-        "Coverage from nhl.com — league/studio/label IP very likely."
+        "Coverage from nfl.com — league/studio/label IP very likely."
       ]
     },
     {
-      "title": "high potential",
+      "title": "rhamondre stevenson",
       "traffic": 100,
       "trafficLabel": "100+",
-      "pubDate": "Wed, 9 Dec 2026 17:00:00 -0800",
+      "pubDate": "Thu, 10 Dec 2026 20:00:00 -0800",
       "geo": "CA",
       "newsItems": [
         {
-          "title": "‘High Potential’ Fans Are Begging for One Character’s Return After the New Season 3 Sneak Peek",
-          "url": "https://ca.news.yahoo.com/high-potential-fans-begging-one-130200591.html",
-          "source": "Yahoo News Canada"
+          "title": "Why you should fade Patriots QB DeVito, bet RB Stevenson vs. Vikings defence",
+          "url": "https://www.sportsnet.ca/video/why-you-should-fade-patriots-qb-devito-bet-rb-stevenson-vs-vikings-defence/",
+          "source": "Sportsnet.ca"
         },
         {
-          "title": "ABC Confirms Bad News for High Potential Season 3 After Historic Renewal Decision",
-          "url": "https://www.cbr.com/high-potential-season-3-2026-2027-abc-schedule/",
-          "source": "Comic Book Resources"
+          "title": "Fantasy Football Week 14 Start 'Em, Sit 'Em: Rhamondre Stevenson vs. Josh Jacobs",
+          "url": "https://ca.sports.yahoo.com/news/fantasy-football-week-14-start-172109209.html",
+          "source": "Yahoo Sports"
         },
         {
-          "title": "New Season. New Cases. New Chaos. Morgan Gillory Is Back On The Case In The Teaser Trailer For High Potential Season 3",
-          "url": "https://thefutureoftheforce.com/2026/12/04/new-season-new-cases-new-chaos-morgan-gillory-is-back-on-the-case-in-the-teaser-trailer-for-high-potential-season-3/",
-          "source": "Future of the Force"
+          "title": "Patriots Anytime Touchdown Scorer Props: Top TD Grades vs. Vikings",
+          "url": "https://www.covers.com/nfl/patriots-anytime-touchdown-scorer-picks-week-14-2026",
+          "source": "Covers.com"
         }
       ],
       "trademarkRisk": "medium",
       "podRelevance": 0.25,
       "printable": false,
       "reasons": [
-        "Contains \"season\" — commonly a protected mark or event name."
+        "Contains \"vs\" — commonly a protected mark or event name."
       ]
     },
     {
-      "title": "porter aircraft emergency duluth airport",
+      "title": "mavrik bourque",
       "traffic": 100,
       "trafficLabel": "100+",
-      "pubDate": "Wed, 9 Dec 2026 17:00:00 -0800",
+      "pubDate": "Thu, 10 Dec 2026 19:40:00 -0800",
       "geo": "CA",
       "newsItems": [
         {
-          "title": "VIDEO: Porter Airlines flight makes safe landing in Duluth after technical issues",
-          "url": "https://www.tbnewswatch.com/tbt-news-stories/video-porter-airlines-flight-makes-safe-landing-in-duluth-after-technical-issues-13114706",
-          "source": "Thunder Bay News - TBNewsWatch.com"
+          "title": "Mavrik Bourque Scratched With Upper-Body Injury Against Calgary",
+          "url": "https://sports.yahoo.com/nhl/articles/mavrik-bourque-scratched-upper-body-011426194.html",
+          "source": "Yahoo Sports"
         },
         {
-          "title": "TBT Newshour: December 9, 2026",
-          "url": "https://www.tbnewswatch.com/video/tbt-newshour/tbt-newshour-december-9-2026-13114689",
-          "source": "Thunder Bay News - TBNewsWatch.com"
+          "title": "Predators' Mavrik Bourque: Good to play",
+          "url": "https://www.cbssports.com/fantasy/hockey/news/predators-mavrik-bourque-good-to-play/",
+          "source": "CBS Sports"
         },
         {
-          "title": "Porter flight to Thunder Bay on Tuesday unexpectedly touches down in Duluth after technical issue",
-          "url": "https://www.cbc.ca/news/canada/thunder-bay/porter-flight-diverted-duluth-9.7454850",
-          "source": "CBC"
+          "title": "Predators’ Mavrik Bourque day to day after missing Calgary game",
+          "url": "https://www.hockey.com/news/predators-mavrik-bourque-day-to-day-after-missing-calgary-game-v9k0nm",
+          "source": "Hockey.com"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Contains \"game\" — commonly a protected mark or event name."
+      ]
+    },
+    {
+      "title": "queen camilla",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Thu, 10 Dec 2026 19:30:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "Queen Camilla pays tribute to Queen Elizabeth II with a subtle choice of brooch at her beloved annual Christmas party",
+          "url": "https://www.tatler.com/article/queen-camilla-pays-tribute-to-queen-elizabeth-ii-at-her-beloved-annual-christmas-party",
+          "source": "Tatler"
+        },
+        {
+          "title": "Queen Camilla Shares Rare Glimpse Inside $72 Million London Home During Meaningful Christmas Event",
+          "url": "https://www.instyle.com/queen-camilla-hosts-christmas-tea-clarence-house-12364017",
+          "source": "InStyle"
+        },
+        {
+          "title": "Queen Camilla Brings Out a 181-Year-Old Royal Heirloom for Christmas",
+          "url": "https://www.yahoo.com/entertainment/celebrity/royals/articles/queen-camilla-brings-181-old-204148980.html",
+          "source": "Yahoo"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "dylan rourke",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Thu, 10 Dec 2026 19:30:00 -0800",
+      "geo": "AU",
+      "newsItems": [],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "perth australia post cyber breach",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Thu, 10 Dec 2026 19:20:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "People caught in AusPost cyber attack report suspicious credit card activity",
+          "url": "https://www.abc.net.au/news/2026-12-09/government-investigating-australia-post-reporting-cyber-attack/107478526",
+          "source": "ABC News & Headlines – Australian Broadcasting Corporation"
+        },
+        {
+          "title": "One 'distressing' Australia Post data breach detail is causing particular concern",
+          "url": "https://www.sbs.com.au/news/article/australia-post-data-breach-delivery-instructions-risks/ktu76gkif",
+          "source": "SBS"
+        },
+        {
+          "title": "Woolworths and Australia Post hack fallout: How to protect your data now",
+          "url": "https://www.canstar.com.au/news/woolworths-auspost-hack-fallout-protect-your-data-now/",
+          "source": "Canstar"
         }
       ],
       "trademarkRisk": "low",
@@ -1110,86 +1193,26 @@
       "reasons": []
     },
     {
-      "title": "emily in paris",
+      "title": "tim sweeney",
       "traffic": 100,
       "trafficLabel": "100+",
-      "pubDate": "Wed, 9 Dec 2026 16:40:00 -0800",
-      "geo": "CA",
-      "newsItems": [
-        {
-          "title": "Lily Collins and Ashley Park Say a Big, Ballgowned Au Revoir to “Emily in Paris”",
-          "url": "https://www.vogue.com/article/lily-collins-and-ashley-park-emily-in-paris-premiere-ballgowns-2026-12-09",
-          "source": "Vogue"
-        },
-        {
-          "title": "‘Emily in Paris’ Season Six Premiere: Lily Collins, Ashley Park and More Celebrity Style, Photos",
-          "url": "https://wwd.com/pop-culture/celebrity-news/gallery/emily-in-paris-season-six-premiere-photos-1239486932/",
-          "source": "WWD"
-        },
-        {
-          "title": "Lily Collins Reveals She Gave an Emotional Goodbye Speech on Her Last Day of Filming Emily in Paris : ‘It Was Overwhelming’ (Exclusive)",
-          "url": "https://people.com/lily-collins-emotional-speech-last-day-emily-in-paris-final-season-exclusive-12360961",
-          "source": "People.com"
-        }
-      ],
-      "trademarkRisk": "medium",
-      "podRelevance": 0.25,
-      "printable": false,
-      "reasons": [
-        "Contains \"season\" — commonly a protected mark or event name."
-      ]
-    },
-    {
-      "title": "brisbane broncos",
-      "traffic": 100,
-      "trafficLabel": "100+",
-      "pubDate": "Wed, 9 Dec 2026 17:00:00 -0800",
+      "pubDate": "Thu, 10 Dec 2026 19:20:00 -0800",
       "geo": "AU",
       "newsItems": [
         {
-          "title": "Let's Go Broncos | 2027 Home Jersey",
-          "url": "https://www.broncos.com.au/news/2026/12/10/lets-go-broncos--2027-home-jersey/",
-          "source": "Brisbane Broncos"
+          "title": "Epic Games is going all in on AI, whether ‘Fortnite’ players like it or not",
+          "url": "https://www.nbcnews.com/pop-culture/pop-culture-news/fortnite-epic-games-ai-backlash-ceo-tim-sweeney-rcna611377",
+          "source": "NBC News"
         },
         {
-          "title": "Broncos’ 2027 jersey honours club legend, spiritual home",
-          "url": "https://www.theaustralian.com.au/sport/nrl/brisbane-broncos-2027-jersey-honours-club-icon-shane-webcke-and-suncorp-stadium/news-story/0c60f0d5c7fa48c62576737ef96f0908",
-          "source": "The Australian"
+          "title": "Is AI art ruining Fortnite’s \"soul,\" or are players seeing AI everywhere? Epic's top bosses just weighed in",
+          "url": "https://www.windowscentral.com/gaming/fortnite-is-facing-major-backlash-over-suspected-ai-art-and-epic-games-isnt-backing-down-do-you-think-artists-dream-at-night-about-creating-signs-like-these",
+          "source": "Windows Central"
         },
         {
-          "title": "Gallery: Adidas Jersey Reveal Event",
-          "url": "https://www.parraeels.com.au/news/2026/12/09/gallery-adidas-jersey-reveal-event/",
-          "source": "Parramatta Eels"
-        }
-      ],
-      "trademarkRisk": "medium",
-      "podRelevance": 0.25,
-      "printable": false,
-      "reasons": [
-        "Short proper-noun query — likely a person or brand (likeness/name rights)."
-      ]
-    },
-    {
-      "title": "travel",
-      "traffic": 100,
-      "trafficLabel": "100+",
-      "pubDate": "Wed, 9 Dec 2026 15:40:00 -0800",
-      "geo": "AU",
-      "newsItems": [
-        {
-          "title": "Nearly 121.5 Million Americans Expected to Travel for Year-End Holidays",
-          "url": "https://newsroom.aaa.com/2026/12/aaa-year-end-holiday-travel-forecast-2/",
-          "source": "AAA Newsroom"
-        },
-        {
-          "title": "Video Holiday travel forecast: Christmas and New Year's Eve",
-          "url": "https://abcnews.com/video/138781636/",
-          "source": "ABC News - Breaking News, Latest News and Videos"
-        },
-        {
-          "title": "2026 Holiday Travel Outlook: Expect Big Crowds, Big Prices",
-          "url": "https://www.today.com/video/2026-holiday-travel-outlook-expect-big-crowds-big-prices-274933317950",
-          "source": "TODAY.com"
+          "title": "Tim Sweeney Might Be The Most Unpopular Person In Gaming Right Now",
+          "url": "https://opencritic.com/news/41128/tim-sweeney-might-be-the-most-unpopular-person-in-gaming-right-now",
+          "source": "OpenCritic"
         }
       ],
       "trademarkRisk": "medium",
@@ -1197,67 +1220,7 @@
       "printable": false,
       "reasons": [
         "Short proper-noun query — likely a person or brand (likeness/name rights).",
-        "Reads as news/current affairs (\"forecast\") rather than an aesthetic."
-      ]
-    },
-    {
-      "title": "nextdc",
-      "traffic": 100,
-      "trafficLabel": "100+",
-      "pubDate": "Wed, 9 Dec 2026 15:30:00 -0800",
-      "geo": "AU",
-      "newsItems": [
-        {
-          "title": "You want control? Make an offer: NextDC slams hostile raid",
-          "url": "https://www.theaustralian.com.au/business/nextdc-hits-out-as-billionaire-greg-goodman-builds-199-per-cent-stake/news-story/63080230f738801c50f5e9295a3c77d9",
-          "source": "The Australian"
-        },
-        {
-          "title": "NextDC hunts for rival suitors after Goodman secures 19.9pc",
-          "url": "https://www.afr.com/companies/infrastructure/nextdc-hunts-for-rival-suitors-after-goodman-secures-19-9pc-20261210-p61lbb",
-          "source": "AFR"
-        },
-        {
-          "title": "NextDC is courting takeover talks as Goodman Group share raid confirmed",
-          "url": "https://www.fool.com.au/2026/12/10/nextdc-is-courting-takeover-talks-as-goodman-group-share-raid-confirmed/",
-          "source": "The Motley Fool Australia"
-        }
-      ],
-      "trademarkRisk": "medium",
-      "podRelevance": 0.25,
-      "printable": false,
-      "reasons": [
-        "Short proper-noun query — likely a person or brand (likeness/name rights)."
-      ]
-    },
-    {
-      "title": "gather round tickets",
-      "traffic": 100,
-      "trafficLabel": "100+",
-      "pubDate": "Wed, 9 Dec 2026 15:20:00 -0800",
-      "geo": "AU",
-      "newsItems": [
-        {
-          "title": "Ice cream tub toilets, frozen queues in Gather Round pandemonium",
-          "url": "https://www.adelaidenow.com.au/news/south-australia/devoted-footy-fans-camp-outside-adelaide-entertainment-centre-for-afl-gather-round-tickets/news-story/167a918f7f248ece1b7093125cacfb57",
-          "source": "Adelaide Now"
-        },
-        {
-          "title": "Gather Round",
-          "url": "https://www.collingwoodfc.com.au/news/2173667/game-day-guide-gather-round",
-          "source": "collingwoodfc.com.au"
-        },
-        {
-          "title": "Details | Gather Round ticket sale",
-          "url": "https://www.melbournefc.com.au/news/2173777/details-gather-round-ticket-sale",
-          "source": "melbournefc.com.au"
-        }
-      ],
-      "trademarkRisk": "medium",
-      "podRelevance": 0.25,
-      "printable": false,
-      "reasons": [
-        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+        "Mainstream news coverage — event-driven, not a durable merch niche."
       ]
     }
   ],
@@ -1265,30 +1228,30 @@
   "printfulBestsellers": [],
   "etsyNiches": [],
   "drawBrief": {
-    "generatedFor": "2026-12-10",
+    "generatedFor": "2026-12-11",
     "basis": "model-inferred",
     "disclaimer": "Model-inferred design direction, not demand data. Evergreen niches lead; trending searches only modulate them, because daily trending topics are mostly news and sport and rarely make sellable (or legally safe) merch.",
     "lead": {
-      "niche": "Plant parent",
+      "niche": "Goblincore / whimsy",
       "motifs": [
-        "single-line monstera",
-        "propagation station",
-        "terracotta row"
+        "frog in a hat",
+        "snail and moss",
+        "toadstool ring"
       ],
       "suggestedProducts": [
-        "mug",
+        "sticker",
         "tote bag",
-        "poster"
+        "graphic tee"
       ],
       "why": "Evergreen rotation.",
       "market": null
     },
     "support": {
-      "niche": "Cosy reading",
+      "niche": "Cottagecore botanical",
       "motifs": [
-        "cat on a book stack",
-        "tea and paperback",
-        "library window light"
+        "pressed flowers",
+        "mushroom clusters",
+        "hand-lettered herbs"
       ],
       "market": null
     },
