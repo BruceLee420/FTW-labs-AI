@@ -1,0 +1,1273 @@
+{
+  "date": "2026-12-12",
+  "generatedAt": "2026-12-12T03:57:48.249Z",
+  "sources": [
+    {
+      "id": "google_trends_rss:US",
+      "status": "ok",
+      "count": 10,
+      "license": "public_first_party_feed",
+      "confidence": "medium"
+    },
+    {
+      "id": "google_trends_rss:GB",
+      "status": "ok",
+      "count": 10,
+      "license": "public_first_party_feed",
+      "confidence": "medium"
+    },
+    {
+      "id": "google_trends_rss:CA",
+      "status": "ok",
+      "count": 10,
+      "license": "public_first_party_feed",
+      "confidence": "medium"
+    },
+    {
+      "id": "google_trends_rss:AU",
+      "status": "ok",
+      "count": 10,
+      "license": "public_first_party_feed",
+      "confidence": "medium"
+    },
+    {
+      "id": "youtube_data_api",
+      "status": "not_configured",
+      "note": "Set YOUTUBE_API_KEY to enable."
+    },
+    {
+      "id": "printful_catalog_bestsellers",
+      "status": "not_configured",
+      "note": "Set PRINTFUL_TOKEN to enable."
+    },
+    {
+      "id": "etsy_open_api_v3",
+      "status": "not_configured",
+      "note": "Set ETSY_API_KEY as 'keystring:sharedsecret'."
+    }
+  ],
+  "errors": [],
+  "counts": {
+    "trends": 40,
+    "trendsPrintable": 0,
+    "youtube": 0,
+    "printfulBestsellers": 0,
+    "etsyNiches": 0
+  },
+  "trends": [
+    {
+      "title": "adam silver",
+      "traffic": 20000,
+      "trafficLabel": "20000+",
+      "pubDate": "Fri, 11 Dec 2026 19:40:00 -0800",
+      "geo": "US",
+      "newsItems": [
+        {
+          "title": "Adam Silver anticipates vote on NBA expansion to come in 'relatively near term'",
+          "url": "https://www.espn.com/nba/story/_/id/50756601/adam-silver-anticipates-vote-nba-expansion-come-relatively-term",
+          "source": "ESPN"
+        },
+        {
+          "title": "Commissioner Silver touches on expansion, NBA Europe, future of Emirates NBA Cup ahead of championship",
+          "url": "https://www.nba.com/news/commissioner-silver-expansion-cup-nba-europe",
+          "source": "NBA.com"
+        },
+        {
+          "title": "NBA commissioner provides update on possible Sonics return",
+          "url": "https://www.seattletimes.com/sports/sonics/adam-silver-still-hopeful-nba-expands-to-seattle-and-las-vegas/",
+          "source": "The Seattle Times"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Coverage from espn.com — league/studio/label IP very likely."
+      ]
+    },
+    {
+      "title": "sky news",
+      "traffic": 20000,
+      "trafficLabel": "20000+",
+      "pubDate": "Fri, 11 Dec 2026 19:20:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "Eamonn Holmes: Former This Morning and GMTV presenter dies aged 67",
+          "url": "https://www.bbc.co.uk/news/articles/cy74l0vgjz4o",
+          "source": "BBC"
+        },
+        {
+          "title": "TV presenter Eamonn Holmes dies aged 67",
+          "url": "https://www.bbc.com/news/videos/cmr4g7eq1qzdo",
+          "source": "BBC"
+        },
+        {
+          "title": "Anthea Turner addresses Eamonn Holmes feud after death of TV presenter",
+          "url": "https://www.independent.co.uk/arts-entertainment/tv/news/eamonn-holmes-anthea-turner-gmtv-death-b3100965.html",
+          "source": "The Independent"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights).",
+        "Mainstream news coverage — event-driven, not a durable merch niche.",
+        "Reads as news/current affairs (\"death\") rather than an aesthetic."
+      ]
+    },
+    {
+      "title": "nba cup mvp",
+      "traffic": 2000,
+      "trafficLabel": "2000+",
+      "pubDate": "Fri, 11 Dec 2026 19:30:00 -0800",
+      "geo": "US",
+      "newsItems": [
+        {
+          "title": "Emirates NBA Cup MVP Ladder: Victor Wembanyama, Jayson Tatum on top before Championship",
+          "url": "https://www.nba.com/news/emirates-nba-cup-mvp-ladder-dec-10-2026",
+          "source": "NBA.com"
+        },
+        {
+          "title": "NBA Cup winners: Every champion and MVP in tournament history — full list",
+          "url": "https://www.olympics.com/en/news/nba-cup-winners-champions-mvps-finals-history",
+          "source": "Olympics"
+        },
+        {
+          "title": "The Bounce: Is the NBA Cup Victor Wembanyama’s to lose?",
+          "url": "https://www.nytimes.com/athletic/7844768/2026/12/07/victor-wembanyama-spurs-nba-cup-the-bounce/",
+          "source": "The New York Times"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Coverage from nba.com — league/studio/label IP very likely.",
+        "Mainstream news coverage — event-driven, not a durable merch niche."
+      ]
+    },
+    {
+      "title": "game awards 2026 games",
+      "traffic": 2000,
+      "trafficLabel": "2000+",
+      "pubDate": "Fri, 11 Dec 2026 18:40:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "BioShock, The Simpsons and … Lady Gaga? The biggest trailers and announcements from the Game Awards 2026",
+          "url": "https://www.theguardian.com/games/2026/dec/11/bioshock-the-simpsons-and-lady-gaga-the-biggest-trailers-and-announcements-from-the-game-awards-2026",
+          "source": "The Guardian"
+        },
+        {
+          "title": "Game Awards 2026: GTA 6 wins big and Lady Gaga's Witcher 4 role revealed",
+          "url": "https://www.bbc.com/news/articles/cwz0k2rrz3g3o",
+          "source": "BBC"
+        },
+        {
+          "title": "Watch 9News Latest Stories - Season 2026 - Every major announcement and winner from the 2026 Game Awards",
+          "url": "https://www.9now.com.au/9news-latest-news/season-2026/clip-cmxiyalp7000f0gliv2t6julo",
+          "source": "9Now"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Contains \"game\" — commonly a protected mark or event name.",
+        "Mainstream news coverage — event-driven, not a durable merch niche."
+      ]
+    },
+    {
+      "title": "mike conley",
+      "traffic": 1000,
+      "trafficLabel": "1000+",
+      "pubDate": "Fri, 11 Dec 2026 19:30:00 -0800",
+      "geo": "US",
+      "newsItems": [
+        {
+          "title": "Lawrence North's Mike Conley Jr. embracing role as Celtics' veteran voice",
+          "url": "https://www.indystar.com/story/sports/nba/2026/12/11/it-was-special-and-still-is-celtics-mike-conley-jr-back-at-hinkle/93187237007/",
+          "source": "IndyStar"
+        },
+        {
+          "title": "Mike Conley Jr.: Son of an Olympic Gold Medalist and Lifelong Friends with Greg Oden",
+          "url": "https://bvmsports.com/2026/12/09/mike-conley-jr-son-of-an-olympic-gold-medalist-and-lifelong-friends-with-greg-oden/",
+          "source": "BVM Sports"
+        },
+        {
+          "title": "Former Lawrence North Star Mike Conley Jr. discusses returning to Hinkle",
+          "url": "https://www.newsbreak.com/indystar-the-indianapolis-star-1590690/5061155945202-former-lawrence-north-star-mike-conley-jr-discusses-returning-to-hinkle",
+          "source": "NewsBreak: Local News & Alerts"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "is anthony joshua married",
+      "traffic": 1000,
+      "trafficLabel": "1000+",
+      "pubDate": "Fri, 11 Dec 2026 18:20:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "Tyson Fury and Anthony Joshua's weigh-in watches have KO'd me",
+          "url": "https://www.gq-magazine.co.uk/article/tyson-fury-anthony-joshua-watches-11-12-2026",
+          "source": "British GQ"
+        },
+        {
+          "title": "Is Anthony Joshua Married or Single? Find Out More About The Heavyweight Fighter’s Love Life",
+          "url": "https://www.imdb.com/news/ni66151359/?ref_=nwc_art_perm",
+          "source": "IMDb"
+        },
+        {
+          "title": "Anthony Joshua and Tyson Fury do battle with Patek Philippe and Audemars Piguet",
+          "url": "https://somethingaboutrocks.com/anthony-joshua-and-tyson-fury-do-battle-with-patek-philippe-and-audemars-piguet/",
+          "source": "Something About Rocks"
+        }
+      ],
+      "trademarkRisk": "low",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": []
+    },
+    {
+      "title": "sky sports",
+      "traffic": 1000,
+      "trafficLabel": "1000+",
+      "pubDate": "Fri, 11 Dec 2026 18:20:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "Barcelona drawn into comparison as Mourinho faces backlash over refereeing",
+          "url": "https://www.goal.com/en/news/barcelona-drawn-into-comparison-as-mourinho-faces-backlash-over-refereeing/blt6114a31e06f64a89",
+          "source": "Goal.com"
+        },
+        {
+          "title": "Mourinho, 200 matches with Real Madrid",
+          "url": "https://www.realmadrid.com/en-US/news/football/first-team/latest-news/mourinho-200-partidos-con-el-real-madrid-09-12-2026",
+          "source": "Real Madrid CF | Web Oficial"
+        },
+        {
+          "title": "Jose Mourinho aims Chelsea dig at Arsene Wenger after Arsenal lose to Real Madrid",
+          "url": "https://metro.co.uk/2026/12/10/jose-mourinho-aims-chelsea-dig-arsene-wenger-arsenal-lose-real-madrid-29843663/",
+          "source": "Metro.co.uk"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "lutnick",
+      "traffic": 1000,
+      "trafficLabel": "1000+",
+      "pubDate": "Fri, 11 Dec 2026 19:50:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "Lutnick berated Carney during trade meeting with Trump in China, sources say",
+          "url": "https://www.theglobeandmail.com/politics/article-howard-lutnick-mark-carney-donald-trump-trade-meeting-china/",
+          "source": "The Globe and Mail"
+        },
+        {
+          "title": "Lutnick wants Bessent under chips spotlight",
+          "url": "https://punchbowl.news/article/washington/lutnick-bessent-chips-spotlight/",
+          "source": "Punchbowl News"
+        },
+        {
+          "title": "GOP senators don’t expect WH to assert executive privilege over Lutnick’s testimony",
+          "url": "https://www.politico.com/live-updates/2026/12/11/congress/lutnick-testimony-executive-privilege-01207996",
+          "source": "Politico"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.1,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights).",
+        "Mainstream news coverage — event-driven, not a durable merch niche."
+      ]
+    },
+    {
+      "title": "auckland fc vs sydney fc",
+      "traffic": 1000,
+      "trafficLabel": "1000+",
+      "pubDate": "Fri, 11 Dec 2026 19:10:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "Ins and Outs MW 8: Key midfielder returns ahead of Grand Final rematch",
+          "url": "https://aleagues.com.au/news/news-aleague-men-ins-outs-matchweek-8/",
+          "source": "A-Leagues"
+        },
+        {
+          "title": "Sydney star eyes revenge in grand final rematch",
+          "url": "https://www.theaustralian.com.au/breaking-news/wataru-kamijo-targets-auckland-fc-redemption-as-sydney-fc-prepares-for-grandfinal-rematch/news-story/4bad264b66df2a438cd4456b523abfe8",
+          "source": "The Australian"
+        },
+        {
+          "title": "Football Live Scores: Auckland FC vs Sydney FC, A-League, 2026/27 | Nine Wide World of Sports",
+          "url": "https://www.nine.com.au/sport/football/live-scores/auckland-fc-v-sydney-fc/a_league/194499",
+          "source": "Nine.com.au"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Contains \"vs\" — commonly a protected mark or event name."
+      ]
+    },
+    {
+      "title": "dune 2",
+      "traffic": 500,
+      "trafficLabel": "500+",
+      "pubDate": "Fri, 11 Dec 2026 19:40:00 -0800",
+      "geo": "US",
+      "newsItems": [
+        {
+          "title": "How to watch 'Dune' Part One and Two online — stream the Denis Villeneuve sci-fi films from anywhere",
+          "url": "https://www.space.com/entertainment/space-movies-shows/how-to-watch-dune-part-one-and-two-online-stream-the-denis-villeneuve-sci-fi-films-from-anywhere",
+          "source": "Space"
+        },
+        {
+          "title": "HBO Max Streams Both Dune Films Before Part Three",
+          "url": "https://demokratis.co.id/en/hbo-max-dune-films-part-three",
+          "source": "Demokratis.co.id"
+        },
+        {
+          "title": "Rebecca Ferguson's $1.1B Sci-Fi Saga Is a Global Streaming Hit 10 Days Before Sequel",
+          "url": "https://www.cbr.com/dune-sci-fi-success-hbo-max-december-2026/",
+          "source": "Comic Book Resources"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "rj mitte",
+      "traffic": 500,
+      "trafficLabel": "500+",
+      "pubDate": "Fri, 11 Dec 2026 19:40:00 -0800",
+      "geo": "US",
+      "newsItems": [],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "uc irvine basketball",
+      "traffic": 500,
+      "trafficLabel": "500+",
+      "pubDate": "Fri, 11 Dec 2026 19:30:00 -0800",
+      "geo": "US",
+      "newsItems": [
+        {
+          "title": "UC Irvine takes on Northern Iowa, seeks 4th straight victory",
+          "url": "https://www.foxsports.com/articles/cbk/uc-irvine-takes-on-northern-iowa-seeks-4th-straight-victory",
+          "source": "FOX Sports"
+        },
+        {
+          "title": "Panther men’s hoops visits UC Irvine in non-conference finale",
+          "url": "https://unipanthers.com/news/2026/12/9/mens-basketball-panther-mens-hoops-visits-uc-irvine-in-non-conference-finale",
+          "source": "UNI Athletics"
+        },
+        {
+          "title": "WATCH: UNI's Kyle Green on how Panthers will battle UC-Irvine 7-foot-9 center Oliver Rioux",
+          "url": "https://wcfcourier.com/sports/college/uni/mens_basketball/video_eafd604f-0bbd-5b8b-9cef-e57fdc1bee58.html",
+          "source": "Waterloo-Cedar Falls Courier"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "lutnick bessent",
+      "traffic": 500,
+      "trafficLabel": "500+",
+      "pubDate": "Fri, 11 Dec 2026 19:30:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "Lutnick wants Bessent under chips spotlight",
+          "url": "https://punchbowl.news/article/washington/lutnick-bessent-chips-spotlight/",
+          "source": "Punchbowl News"
+        },
+        {
+          "title": "GOP senators don’t expect WH to assert executive privilege over Lutnick’s testimony",
+          "url": "https://www.politico.com/live-updates/2026/12/11/congress/lutnick-testimony-executive-privilege-01207996",
+          "source": "Politico"
+        },
+        {
+          "title": "Lutnick tries to deflect blame for chips going to China, pointing finger at Bessent",
+          "url": "https://www.cnn.com/2026/12/11/politics/lutnick-bessent-blame-china-chips",
+          "source": "CNN"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.1,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights).",
+        "Mainstream news coverage — event-driven, not a durable merch niche."
+      ]
+    },
+    {
+      "title": "tyler toffoli",
+      "traffic": 500,
+      "trafficLabel": "500+",
+      "pubDate": "Fri, 11 Dec 2026 19:10:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "Sharks’ comeback over Kraken may be a season saver",
+          "url": "https://www.dailyfaceoff.com/news/san-jose-sharks-comeback-win-seattle-kraken-pacific-division-celebrini-toffoli-smith-stenberg",
+          "source": "Daily Faceoff"
+        },
+        {
+          "title": "Smith rips in OT winner",
+          "url": "https://www.nhl.com/video/topic/nhl-overtime/sea-sjs-smith-scores-goal-against-niklas-kokko-6409459093112",
+          "source": "NHL.com"
+        },
+        {
+          "title": "Jacob Melanson speaks to media after Kraken blew late lead vs. Sharks",
+          "url": "https://www.sportsnet.ca/nhl/video/jacob-melanson-speaks-to-media-after-kraken-blew-late-lead-vs-sharks/",
+          "source": "Sportsnet.ca"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Coverage from nhl.com — league/studio/label IP very likely."
+      ]
+    },
+    {
+      "title": "nathan smith",
+      "traffic": 500,
+      "trafficLabel": "500+",
+      "pubDate": "Fri, 11 Dec 2026 18:40:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "New Zealand's fighting spirit gives Australia preview of tough summer ahead",
+          "url": "https://www.abc.net.au/news/2026-12-10/australia-new-zealand-first-test-day-two-analysis/107486682",
+          "source": "ABC News & Headlines – Australian Broadcasting Corporation"
+        },
+        {
+          "title": "'Familiar' circumstances give NZ confidence: Smith",
+          "url": "https://www.cricket.com.au/videos/4621633/familiar-circumstances-give-nz-confidence-smith",
+          "source": "cricket.com.au"
+        },
+        {
+          "title": "A short Test summer could feel long if Australia don’t adapt",
+          "url": "https://thewest.com.au/sport/cricket/josh-kempton-australias-batsmen-must-quickly-adapt-to-flatter-surfaces-against-new-zealand-this-summer-c-23281836",
+          "source": "The West Australian"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "sdsu basketball",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Fri, 11 Dec 2026 19:40:00 -0800",
+      "geo": "US",
+      "newsItems": [
+        {
+          "title": "A glimpse at former SDSU Aztecs players and how they are doing with their new team",
+          "url": "https://eastvillagetimes.com/a-glimpse-at-former-sdsu-aztecs-players-and-how-they-are-doing-with-their-new-team/",
+          "source": "East Village Times"
+        },
+        {
+          "title": "Scouting Report: Aztecs return to Viejas Arena to take on Montana State",
+          "url": "https://www.sandiegouniontribune.com/2026/12/11/scouting-report-aztecs-return-to-viejas-arena-to-take-on-montana-state/",
+          "source": "San Diego Union-Tribune"
+        },
+        {
+          "title": "Bobcats Set for Final Road Test of 2026 at San Diego State on Friday",
+          "url": "https://msubobcats.com/news/2026/12/10/mens-basketball-bobcats-set-for-final-road-test-of-2026-at-san-diego-state-on-friday",
+          "source": "Montana State University Athletics"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "free steam games",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Fri, 11 Dec 2026 19:40:00 -0800",
+      "geo": "US",
+      "newsItems": [
+        {
+          "title": "Steam Officially Drops 8 Free Games You Can Keep Forever (December 11)",
+          "url": "https://screenrant.com/steam-8-free-games-keep-forever-december-11-2026/",
+          "source": "ScreenRant"
+        },
+        {
+          "title": "Steam makes eight new games free to play, gamers get to keep forever: Here’s how to claim them and another",
+          "url": "https://m.economictimes.com/world/us/steam-makes-eight-new-games-free-to-play-gamers-get-to-keep-forever-heres-how-to-claim-them-and-another-five-before-they-get-paid/articleshow/136655471.cms",
+          "source": "The Economic Times"
+        },
+        {
+          "title": "Steam has 7 games on a free weekend right now, plus 3 more free to keep forever if you claim in time",
+          "url": "https://www.pcguide.com/news/steam-has-7-games-on-a-free-weekend-right-now-plus-3-more-free-to-keep-forever-if-you-claim-in-time/",
+          "source": "PC Guide"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "sharks game",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Fri, 11 Dec 2026 19:30:00 -0800",
+      "geo": "US",
+      "newsItems": [
+        {
+          "title": "Sharks’ Kiefer Sherwood clears up why he didn’t fight Kings defenseman",
+          "url": "https://www.mercurynews.com/2026/12/11/san-jose-sharks-los-angeles-kings-kiefer-sherwood-gloves/",
+          "source": "The Mercury News"
+        },
+        {
+          "title": "Sherwood on \"Fun Rivalry\" With Kings: Why Didn't He Fight Dumoulin? What Can Young Sharks Learn From \"High Stakes\" Games?",
+          "url": "https://sanjosehockeynow.com/san-jose-sharks-kiefer-sherwood-rematch-los-angeles-kings-brian-dumoulin/",
+          "source": "San Jose Hockey Now"
+        },
+        {
+          "title": "Sharks’ Kiefer Sherwood scores slick backhand goal vs. Kings | NBC Sports California",
+          "url": "https://bvmsports.com/2026/12/10/sharks-kiefer-sherwood-scores-slick-backhand-goal-vs-kings-nbc-sports-california/",
+          "source": "BVM Sports"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Contains \"vs\" — commonly a protected mark or event name."
+      ]
+    },
+    {
+      "title": "macklin celebrini",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Fri, 11 Dec 2026 19:30:00 -0800",
+      "geo": "US",
+      "newsItems": [
+        {
+          "title": "Sharks’ Macklin Celebrini angry about ‘really dirty’ L.A. Kings hit on teammate",
+          "url": "https://www.nytimes.com/athletic/7852052/2026/12/10/sharks-kings-hit-smith-celebrini/",
+          "source": "The New York Times"
+        },
+        {
+          "title": "Sharks Locker Room: Celebrini Goes Off on Anderson for Elbowing Smith, Sherwood Doesn’t Like Kings",
+          "url": "https://sanjosehockeynow.com/san-jose-sharks-celebrini-sherwood-trouba-sharks-locker-room/",
+          "source": "San Jose Hockey Now"
+        },
+        {
+          "title": "Benches empty, over a dozen players get involved in Sharks/Kings brawl",
+          "url": "https://sports.yahoo.com/nhl/articles/benches-empty-over-dozen-players-154321521.html",
+          "source": "Yahoo Sports"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.1,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights).",
+        "Mainstream news coverage — event-driven, not a durable merch niche."
+      ]
+    },
+    {
+      "title": "murat gassiev",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Fri, 11 Dec 2026 19:20:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "Tyson Fury vs Anthony Joshua winner ordered to fight big-punching Russian next",
+          "url": "https://www.independent.co.uk/bulletin/sport/tyson-fury-vs-anthony-joshua-winner-murat-gassiev-next-fight-b3100454.html",
+          "source": "The Independent"
+        },
+        {
+          "title": "“Then the winner can face me”: Gassiev ready for Fury–Joshua winner",
+          "url": "https://www.iba.sport/news/then-the-winner-can-face-me-gassiev-ready-for-fury-joshua-winner",
+          "source": "IBA Boxing"
+        },
+        {
+          "title": "Next fight for Anthony Joshua after Tyson Fury victory set as ruling made",
+          "url": "https://talksport.com/boxing/4759980/next-fight-tyson-fury-anthony-joshua-murat-gassiev/",
+          "source": "talkSPORT"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Contains \"vs\" — commonly a protected mark or event name."
+      ]
+    },
+    {
+      "title": "laila zaidi",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Fri, 11 Dec 2026 18:20:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "Benidorm Stars Laila Zaidi and Adam Gillen Expect First Child",
+          "url": "https://demokratis.co.id/en/laila-zaidi-adam-gillen-first-child",
+          "source": "Demokratis.co.id"
+        },
+        {
+          "title": "Benidorm co-stars announce they're pregnant with first baby - 11 months after getting married",
+          "url": "https://www.thesun.co.uk/tv/41349701/benidorm-costars-laila-zaidi-adam-gillen-expecting-baby/",
+          "source": "The Sun"
+        },
+        {
+          "title": "Benidorm stars Laila Zaidi and Adam Gillen expecting first child together after meeting on show",
+          "url": "https://www.aol.co.uk/articles/benidorm-stars-laila-zaidi-adam-174658000.html",
+          "source": "AOL.co.uk"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "tyson fury walk out song",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Fri, 11 Dec 2026 18:20:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "List of Tyson Fury’s Ring Walk Songs",
+          "url": "https://www.yardbarker.com/boxing/articles/list_of_tyson_furys_ring_walk_songs/s1_17898_44686242",
+          "source": "Yardbarker"
+        },
+        {
+          "title": "Fury vs Joshua RECAP: Result, scorecards, stats & reaction as Anthony Joshua defeats Tyson Fury",
+          "url": "https://www.bbc.co.uk/sport/boxing/live/c61wr913dl8xt",
+          "source": "BBC"
+        },
+        {
+          "title": "Anthony Joshua win Tyson Fury: Joshua win di WBA 'super' heavyweight world title afta Round 12",
+          "url": "https://www.bbc.com/pidgin/articles/cmewvrk8w8geo",
+          "source": "BBC"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.1,
+      "printable": false,
+      "reasons": [
+        "Contains \"vs\" — commonly a protected mark or event name.",
+        "Mainstream news coverage — event-driven, not a durable merch niche."
+      ]
+    },
+    {
+      "title": "payton pritchard",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Fri, 11 Dec 2026 19:50:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "Celtics' Mitchell Robinson Has Already Proven He Can Give Victor Wembanyama Problems",
+          "url": "https://ca.sports.yahoo.com/news/celtics-mitchell-robinson-already-proven-162546658.html",
+          "source": "Yahoo Sports"
+        },
+        {
+          "title": "Celtics' Overlooked Contributor Could Play Pivotal Role In NBA Cup Championship",
+          "url": "https://nesn.com/boston-celtics/news/celtics-overlooked-contributor-could-play-pivotal-role-nba-cup-championship/7fa5e2c1dd0b68fb43727bc5",
+          "source": "NESN"
+        },
+        {
+          "title": "Mitchell Robinson finally showed why the Celtics bet big on him",
+          "url": "https://hardwoodhoudini.com/mitchell-robinson-finally-showed-why-celtics-bet-big-him",
+          "source": "Hardwood Houdini"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Contains \"nba\" — commonly a protected mark or event name."
+      ]
+    },
+    {
+      "title": "bruce willis",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Fri, 11 Dec 2026 19:40:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "Exclusive | Bruce Willis’ 'barely able to communicate' as family rally around him for Christmas",
+          "url": "https://pagesix.com/2026/12/05/celebrity-news/bruce-willis-barely-able-to-communicate-as-family-rally-around-him-for-christmas/",
+          "source": "Page Six"
+        },
+        {
+          "title": "Media report on how 71-year-old Bruce Willis, who has dementia, is doing now",
+          "url": "https://ukranews.com/en/news/1192390-the-media-reported-on-how-71-year-old-bruce-willis-who-has-dementia-is-doing-now",
+          "source": "ukranews"
+        },
+        {
+          "title": "'Not there anymore': Bruce Willis's last Christmas with his girls",
+          "url": "https://www.nowtolove.com.au/celebrity/celebrity-news/bruce-willis-last-christmas-with-his-girls-hes-not-really-there-anymore/",
+          "source": "Now To Love"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "bruce willis",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Fri, 11 Dec 2026 19:40:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "Bruce Willis’s Timeless Quote: \"My Wife Heard Me Say 'I Love You' a Thousand Times, She Never Heard Me Say 'I’m Sorry'\"",
+          "url": "https://graziamagazine.com/articles/bruce-williss-timeless-quote-my-wife-heard-me-say-i-love-you-a-thousand-times-she-never-heard-me-say-im-sorry/",
+          "source": "Grazia"
+        },
+        {
+          "title": "38 Years Later, Die Hard's Best Christmas Line Is Still The Greatest Action Movie Quote",
+          "url": "https://www.imdb.com/news/ni66145660/?ref_=nm_nwr_1",
+          "source": "IMDb"
+        },
+        {
+          "title": "Yippee-ki-yay! Did the Supreme Court declare 'Die Hard' a Christmas movie?",
+          "url": "https://www.usatoday.com/story/news/politics/2026/12/11/supreme-court-die-hard-christmas-movie/93179600007/",
+          "source": "USA Today"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Contains \"movie\" — commonly a protected mark or event name.",
+        "Mainstream news coverage — event-driven, not a durable merch niche.",
+        "Reads as news/current affairs (\"court\") rather than an aesthetic."
+      ]
+    },
+    {
+      "title": "sam lisone",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Fri, 11 Dec 2026 19:20:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "Former Warriors, Titans forward lands new club for 2027",
+          "url": "https://www.zerotackle.com/former-warriors-titans-forward-lands-new-club-for-2027-262465/",
+          "source": "Zero Tackle"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "paul george",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Fri, 11 Dec 2026 19:20:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "Celtics' Brad Stevens happy to return to Butler for NBA Cup Final",
+          "url": "https://www.espn.com.au/nba/story/_/id/50744588/celtics-brad-stevens-happy-return-butler-nba-cup",
+          "source": "ESPN"
+        },
+        {
+          "title": "Live updates: Celtics taking on Spurs with NBA Cup at stake",
+          "url": "https://www.nbcsportsboston.com/nba/boston-celtics/live-updates-spurs-nba-cup-championship/819053/",
+          "source": "NBC Sports Boston"
+        },
+        {
+          "title": "Brad Stevens and Paul George return to Indiana and feel like they're back home at Hinkle Fieldhouse",
+          "url": "https://www.heraldbulletin.com/sports/national_sports/brad-stevens-and-paul-george-return-to-indiana-and-feel-like-theyre-back-home-at/article_c6f3bbbe-1617-5405-bd2e-bb84caff7b43.html",
+          "source": "Herald Bulletin"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Contains \"nba\" — commonly a protected mark or event name."
+      ]
+    },
+    {
+      "title": "rocchiccioli",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Fri, 11 Dec 2026 18:50:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "How Australia's worst terror attack changed the future of surf lifesaving",
+          "url": "https://www.abc.net.au/news/2026-12-12/surf-lifesavers-who-helped-bondi-terror-attack-victims-reflect/107486582",
+          "source": "ABC News & Headlines – Australian Broadcasting Corporation"
+        },
+        {
+          "title": "Heatwave hits millions",
+          "url": "https://www.watoday.com.au/national/heatwave-hits-millions-20261212-p61lxw.html",
+          "source": "WAtoday"
+        },
+        {
+          "title": "Antisemitism: Left faction dominance corrupted Labor’s response to the hatred",
+          "url": "https://www.theaustralian.com.au/inquirer/government-fiddled-while-jewhatred-burned/news-story/a881697b1d3c2fe65996979708325a5c",
+          "source": "The Australian"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "sovereign wealth fund",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Fri, 11 Dec 2026 18:40:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "Meet the ex-jihadist from Brisbane behind a $76b wealth fund",
+          "url": "https://www.afr.com/world/middle-east/meet-the-ex-jihadist-from-brisbane-behind-a-76b-wealth-fund-20261212-p61jg8",
+          "source": "AFR"
+        },
+        {
+          "title": "Syria and Indonesia Expand Sovereign Wealth Fund Power",
+          "url": "https://www.suaralandak.co.id/en/syria-indonesia-sovereign-funds",
+          "source": "www.suaralandak.co.id"
+        },
+        {
+          "title": "'1,000 friends are too few': In Bali, Prabowo pitches a new Indonesia to the world",
+          "url": "https://www.euronews.com/2026/12/10/1000-friends-are-too-few-in-bali-prabowo-pitches-a-new-indonesia-to-the-world",
+          "source": "Euronews.com"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "celtics vs san antonio spurs match player stats",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Fri, 11 Dec 2026 19:00:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "Cleveland Cavaliers vs Miami Heat Dec 10, 2026 Box Scores",
+          "url": "https://www.nba.com/game/cle-vs-mia-0022601220/box-score",
+          "source": "NBA.com"
+        },
+        {
+          "title": "Oklahoma City Thunder vs Phoenix Suns Dec 10, 2026 Box Scores",
+          "url": "https://www.nba.com/game/okc-vs-phx-0022601222/box-score",
+          "source": "NBA.com"
+        },
+        {
+          "title": "Portland Trail Blazers vs Dallas Mavericks Dec 10, 2026 Play-by-Play",
+          "url": "https://www.nba.com/game/por-vs-dal-0022601228/play-by-play",
+          "source": "NBA.com"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Coverage from nba.com — league/studio/label IP very likely."
+      ]
+    },
+    {
+      "title": "ryan garcia",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Fri, 11 Dec 2026 19:00:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "This week in WBA idiocy: Jack Catterall and Murat Gassiev go under the bus",
+          "url": "https://www.badlefthook.com/boxing-news/120699/this-week-in-wba-idiocy-jack-catterall-and-murat-gassiev-go-under-the-bus",
+          "source": "Bad Left Hook"
+        },
+        {
+          "title": "When is the fight between Ryan García and Teófimo López? What we know",
+          "url": "https://en.as.com/soccer/when-is-the-fight-between-ryan-garcia-and-teofimo-lopez-what-we-know-f202612-n/",
+          "source": "Diario AS"
+        },
+        {
+          "title": "Eddie Hearn confirms talks to resolve Jack Catterall's Teofimo Lopez dispute",
+          "url": "https://www.boxingscene.com/articles/eddie-hearn-confirms-talks-to-resolve-jack-catteralls-teofimo-lopez-dispute",
+          "source": "BoxingScene"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "sky sports news",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Fri, 11 Dec 2026 18:50:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "Arsenal being hurt by lack of dribblers, Bournemouth's Alex Scott shows qualities their midfield still lacks - The Radar",
+          "url": "https://www.skysports.com/football/news/13622414/arsenal-being-hurt-by-lack-of-dribblers-bournemouths-alex-scott-shows-qualities-their-midfield-still-lacks-the-radar",
+          "source": "Sky Sports"
+        },
+        {
+          "title": "Arsenal's dribbling deficit exposed in Real Madrid loss as Nusa interest grows",
+          "url": "https://m.dongqiudi.com/en/news/398977",
+          "source": "懂球帝"
+        },
+        {
+          "title": "Burnham releases list of 54 events showing dealings with Manchester City",
+          "url": "https://www.bbc.co.uk/news/articles/ckreglqz01e2o",
+          "source": "BBC"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Coverage from skysports.com — league/studio/label IP very likely.",
+        "Mainstream news coverage — event-driven, not a durable merch niche."
+      ]
+    },
+    {
+      "title": "crawford",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Fri, 11 Dec 2026 18:50:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "Cindy Crawford and Rande Gerber Announce Closure of Malibu Restaurant Nearly 3 Months After Son Presley’s Death",
+          "url": "https://people.com/cindy-crawford-rande-gerber-announce-closure-of-malibu-restaurant-nearly-3-months-after-son-presley-death-12365544",
+          "source": "People.com"
+        },
+        {
+          "title": "Cindy Crawford and Rande Gerber announce surprise closure of Malibu restaurant 3 months after death of son Presley",
+          "url": "https://pagesix.com/2026/12/10/celebrity-news/cindy-crawford-and-rande-gerber-announce-surprise-closure-of-malibu-restaurant-3-months-after-death-of-son-presley/",
+          "source": "Page Six"
+        },
+        {
+          "title": "Cafe Habana in Malibu closing after 15 years",
+          "url": "https://www.foxla.com/video/fmc-ox3icerb2qjqe2c9",
+          "source": "FOX 11 Los Angeles"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.1,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights).",
+        "Reads as news/current affairs (\"death\") rather than an aesthetic."
+      ]
+    },
+    {
+      "title": "celebrini",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Fri, 11 Dec 2026 19:50:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "‘Really dirty play’: Celebrini calls out Kings’ Anderson for hit on Smith",
+          "url": "https://www.sportsnet.ca/nhl/video/really-dirty-play-celebrini-calls-out-kings-anderson-for-hit-on-smith/",
+          "source": "Sportsnet.ca"
+        },
+        {
+          "title": "Sharks’ Macklin Celebrini angry about ‘really dirty’ L.A. Kings hit on teammate",
+          "url": "https://www.nytimes.com/athletic/7852052/2026/12/10/sharks-kings-hit-smith-celebrini/",
+          "source": "The New York Times"
+        },
+        {
+          "title": "Benches empty, over a dozen players get involved in Sharks/Kings brawl",
+          "url": "https://sports.yahoo.com/nhl/articles/benches-empty-over-dozen-players-154321521.html",
+          "source": "Yahoo Sports"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.1,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights).",
+        "Mainstream news coverage — event-driven, not a durable merch niche."
+      ]
+    },
+    {
+      "title": "robbie williams",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Fri, 11 Dec 2026 19:40:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "Nelson-raised dancer toured with Robbie Williams",
+          "url": "https://www.topsouthnow.co.nz/news/6b1871f42de48e000167f9f5",
+          "source": "Top South Now"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "rj mitte",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Fri, 11 Dec 2026 19:40:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "RJ Mitte’s Mother Shares Actor’s ‘Final Message’ Before His Death at 34",
+          "url": "https://people.com/rj-mittes-mother-shares-actors-final-message-before-his-death-at-34-12369204",
+          "source": "People.com"
+        },
+        {
+          "title": "RJ Mitte’s mom shares devastating final message from ‘Breaking Bad’ star before his tragic death",
+          "url": "https://pagesix.com/2026/12/11/celebrity-news/rj-mittes-mom-shares-final-message-from-breaking-bad-star-before-his-death/",
+          "source": "Page Six"
+        },
+        {
+          "title": "RJ Mitte’s mother shares inspirational video of late actor from 1 week before his death",
+          "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/rj-mitte-mother-shares-inspirational-013720574.html",
+          "source": "Yahoo"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.1,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights).",
+        "Reads as news/current affairs (\"death\") rather than an aesthetic."
+      ]
+    },
+    {
+      "title": "highway 2",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Fri, 11 Dec 2026 19:40:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "Section of Highway 2 in Leduc County partially reopens after multi-vehicle crash",
+          "url": "https://www.cbc.ca/lite/story/9.7457245",
+          "source": "CBC"
+        },
+        {
+          "title": "Multi-vehicle crash forces partial closure of Highway 2 south of Edmonton",
+          "url": "https://ca.news.yahoo.com/multi-vehicle-crash-forces-partial-212935939.html",
+          "source": "Yahoo News Canada"
+        },
+        {
+          "title": "Investigation underway into multi-vehicle collision on Highway 2",
+          "url": "https://www.ctvnews.ca/calgary/article/investigation-underway-into-multi-vehicle-collision-on-highway-2/",
+          "source": "CTV News"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.1,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights).",
+        "Reads as news/current affairs (\"crash\") rather than an aesthetic."
+      ]
+    },
+    {
+      "title": "derrick white",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Fri, 11 Dec 2026 19:20:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "Derrick White Trade, Revisited: What Celtics Sent to Spurs and Why Deal Isn’t Done Yet",
+          "url": "https://nesn.com/boston-celtics/news/derrick-white-trade-revisited-celtics-spurs-deal/47cd08b97a6dad03680bb699",
+          "source": "NESN"
+        },
+        {
+          "title": "Boston Celtics Trade Rumors: One Insider Predicts Active Deadline",
+          "url": "https://ca.sports.yahoo.com/news/boston-celtics-trade-rumors-one-222655876.html",
+          "source": "Yahoo"
+        },
+        {
+          "title": "Celtics Weigh Derrick White Trade Amid Shooting Slump",
+          "url": "https://demokratis.co.id/en/celtics-derrick-white-trade-debate",
+          "source": "Demokratis.co.id"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.1,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights).",
+        "Reads as news/current affairs (\"shooting\") rather than an aesthetic."
+      ]
+    },
+    {
+      "title": "nvidia stock volatility jensen huang",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Fri, 11 Dec 2026 19:40:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "Nvidia stock tests a 13-year floor at a valuation not seen since 2008",
+          "url": "https://finance.yahoo.com/markets/article/nvidia-stock-tests-a-13-year-floor-at-a-valuation-not-seen-since-2008-151522826.html",
+          "source": "Yahoo Finance"
+        },
+        {
+          "title": "Nvidia’s Stock Erases Gains Since Jensen Huang’s Return",
+          "url": "https://www.nytimes.com/2026/12/10/business/nvidia-stock-jensen-huang.html",
+          "source": "The New York Times"
+        },
+        {
+          "title": "Could Investing $10,000 in Nvidia Stock in December Make You $100,000 Over the Next Decade?",
+          "url": "https://www.fool.com/investing/2026/12/11/could-investing-10-000-in-nvidia-stock-in-december-make-you-100-000-over-the-next-decade/",
+          "source": "The Motley Fool"
+        }
+      ],
+      "trademarkRisk": "low",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Mainstream news coverage — event-driven, not a durable merch niche.",
+        "Reads as news/current affairs (\"stock\") rather than an aesthetic."
+      ]
+    },
+    {
+      "title": "jessica biel",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Fri, 11 Dec 2026 19:10:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "Justin Timberlake, Jessica Biel Share First Look at 6-Year-Old Son Phineas’ Face",
+          "url": "https://www.eonline.com/news/1438765/justin-timberlake-jessica-biel-reveal-son-phineas-face-in-documentary",
+          "source": "E! News"
+        },
+        {
+          "title": "Jessica Biel and Justin Timberlake’s Cutest Family Moments With Their Sons Over the Years",
+          "url": "https://www.aol.com/articles/jessica-biel-justin-timberlake-cutest-171805000.html",
+          "source": "AOL.com"
+        },
+        {
+          "title": "Justin Timberlake, Jessica Biel Reveal 6-Year-Old Son Phineas’ Face",
+          "url": "https://www.yahoo.com/entertainment/videos/justin-timberlake-jessica-biel-reveal-195111690.html",
+          "source": "Yahoo"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    }
+  ],
+  "youtube": [],
+  "printfulBestsellers": [],
+  "etsyNiches": [],
+  "drawBrief": {
+    "generatedFor": "2026-12-12",
+    "basis": "model-inferred",
+    "disclaimer": "Model-inferred design direction, not demand data. Evergreen niches lead; trending searches only modulate them, because daily trending topics are mostly news and sport and rarely make sellable (or legally safe) merch.",
+    "lead": {
+      "niche": "Seasonal spooky",
+      "motifs": [
+        "friendly ghost",
+        "vintage pumpkin label",
+        "black cat crescent"
+      ],
+      "suggestedProducts": [
+        "graphic tee",
+        "sticker",
+        "mug"
+      ],
+      "why": "Evergreen rotation.",
+      "market": null
+    },
+    "support": {
+      "niche": "Dark academia",
+      "motifs": [
+        "etched owl",
+        "stacked antique books",
+        "marginalia typography"
+      ],
+      "market": null
+    },
+    "blankSuggestion": null,
+    "timelyHooks": [],
+    "timelyHookNote": "No trending search today passed both the printability and trademark-safety filters. That is a normal result — most days, evergreen is the better bet."
+  }
+}
