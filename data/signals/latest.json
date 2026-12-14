@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-13",
-  "generatedAt": "2026-12-13T02:34:19.040Z",
+  "date": "2026-12-14",
+  "generatedAt": "2026-12-14T02:20:57.105Z",
   "sources": [
     {
       "id": "google_trends_rss:US",
@@ -56,118 +56,26 @@
   },
   "trends": [
     {
-      "title": "ufc",
+      "title": "pat cummins",
       "traffic": 10000,
       "trafficLabel": "10000+",
-      "pubDate": "Sat, 12 Dec 2026 17:00:00 -0800",
-      "geo": "GB",
-      "newsItems": [
-        {
-          "title": "Prelim Results | UFC 335: Oliveira vs Lopes",
-          "url": "https://www.ufc.com/news/ufc-335-oliveira-vs-lopes-prelim-results",
-          "source": "UFC.com"
-        },
-        {
-          "title": "UFC 335 predictions",
-          "url": "https://www.mmafighting.com/ufc/525638/ufc-335-predictions",
-          "source": "MMA Fighting"
-        },
-        {
-          "title": "UFC 335: How to watch Oliveira vs. Lopes for free tonight",
-          "url": "https://www.mlive.com/tv/2026/12/ufc-335-how-to-watch-oliveira-vs-lopes-for-free-tonight.html",
-          "source": "MLive.com"
-        }
-      ],
-      "trademarkRisk": "high",
-      "podRelevance": 0,
-      "printable": false,
-      "reasons": [
-        "Coverage from ufc.com — league/studio/label IP very likely."
-      ]
-    },
-    {
-      "title": "hawks vs trail blazers",
-      "traffic": 5000,
-      "trafficLabel": "5000+",
-      "pubDate": "Sat, 12 Dec 2026 18:00:00 -0800",
-      "geo": "US",
-      "newsItems": [
-        {
-          "title": "Blazers vs. Hawks Preview",
-          "url": "https://www.blazersedge.com/gameday-coverage/119635/portland-trail-blazers-atlanta-hawks-nba-preview-injuries-tv-start-time-damian-lillard-cj-mccollum",
-          "source": "Blazer's Edge"
-        },
-        {
-          "title": "Hawks vs. Trail Blazers Prediction, Odds and Best NBA Prop Bets for Saturday, Dec. 12",
-          "url": "https://www.si.com/betting/hawks-vs-trail-blazers-prediction-odds-and-best-nba-prop-bets-for-saturday-dec-12-2026",
-          "source": "Sports Illustrated"
-        },
-        {
-          "title": "Atlanta Hawks @ Portland Trail Blazers Odds",
-          "url": "https://sportsbook.fanduel.com/basketball/nba/atlanta-hawks-@-portland-trail-blazers-36418356",
-          "source": "FanDuel Sportsbook"
-        }
-      ],
-      "trademarkRisk": "high",
-      "podRelevance": 0,
-      "printable": false,
-      "reasons": [
-        "Contains \"vs\" — commonly a protected mark or event name."
-      ]
-    },
-    {
-      "title": "boxing today",
-      "traffic": 5000,
-      "trafficLabel": "5000+",
-      "pubDate": "Sat, 12 Dec 2026 17:50:00 -0800",
+      "pubDate": "Sun, 13 Dec 2026 17:40:00 -0800",
       "geo": "AU",
       "newsItems": [
         {
-          "title": "Fury vs Joshua: Anthony Joshua defeats Tyson Fury to win WBA ‘super’ heavyweight title",
-          "url": "https://www.bbc.com/sport/boxing/articles/cry86e9jv18wo",
-          "source": "BBC"
+          "title": "Australia and New Zealand emerge from Perth bruised but unbeaten",
+          "url": "https://www.abc.net.au/news/2026-12-13/australia-new-zealand-first-test-day-five-analysis/107494302",
+          "source": "ABC News & Headlines – Australian Broadcasting Corporation"
         },
         {
-          "title": "'Should be arrested': Judge torched over ‘f***ing disgusting' call in boxing blockbuster",
-          "url": "https://www.foxsports.com.au/en-AU/news/boxing/tyson-fury-vs-anthony-joshua-reaction-david-haye-scorecard/etn82eoephfv1nbntmf48tpcc",
-          "source": "Fox Sports"
+          "title": "Skittish and wasteful: Don’t be fooled by the result, Australia’s batting jitters are spreading",
+          "url": "https://www.smh.com.au/sport/cricket/skittish-and-wasteful-don-t-be-fooled-by-the-result-australia-s-batting-jitters-are-spreading-20261213-p61m3q.html",
+          "source": "SMH.com.au"
         },
         {
-          "title": "Highlights: Heavyweight humbling as Anthony Joshua and Tyson Fury finally settle rivalry",
-          "url": "https://www.skysports.com/boxing/video/13622880/highlights-anthony-joshua-humbles-the-gypsy-king-aj-outwits-tyson-fury-in-tactical-battle",
-          "source": "Sky Sports"
-        }
-      ],
-      "trademarkRisk": "high",
-      "podRelevance": 0,
-      "printable": false,
-      "reasons": [
-        "Coverage from skysports.com — league/studio/label IP very likely.",
-        "Mainstream news coverage — event-driven, not a durable merch niche.",
-        "Reads as news/current affairs (\"arrested\") rather than an aesthetic."
-      ]
-    },
-    {
-      "title": "suriname",
-      "traffic": 2000,
-      "trafficLabel": "2000+",
-      "pubDate": "Sat, 12 Dec 2026 18:10:00 -0800",
-      "geo": "US",
-      "newsItems": [
-        {
-          "title": "Meer dan 300 Surinaamse bedrijven betrokken bij GranMorgu",
-          "url": "https://www.surinametimes.com/artikel/meer-dan-300-surinaamse-bedrijven-betrokken-bij-granmorgu",
-          "source": "Times of Suriname"
-        },
-        {
-          "title": "Kans op nog meer olievondsten in lucratief Blok 58",
-          "url": "https://www.surinametimes.com/artikel/kans-op-nog-meer-olievondsten-in-lucratief-blok-58",
-          "source": "Times of Suriname"
-        },
-        {
-          "title": "Themabijeenkomst over zwangerschapsafbreking in Suriname",
-          "url": "https://sun.sr/nieuws/lokaal/themabijeenkomst-over-zwangerschapsafbreking-in-suriname?id=46507",
-          "source": "Sun News Suriname"
+          "title": "Carey, Cummins hold firm as Perth Test ends in stalemate",
+          "url": "https://www.cricket.com.au/news/4622960/match-report-australia-v-new-zealand-day-five-stats-highlights-latest-news-corey-rocchiccioli-injury-alex-carey",
+          "source": "cricket.com.au"
         }
       ],
       "trademarkRisk": "medium",
@@ -178,56 +86,26 @@
       ]
     },
     {
-      "title": "knicks game",
-      "traffic": 2000,
-      "trafficLabel": "2000+",
-      "pubDate": "Sat, 12 Dec 2026 18:00:00 -0800",
+      "title": "houston rockets vs chicago bulls",
+      "traffic": 5000,
+      "trafficLabel": "5000+",
+      "pubDate": "Sun, 13 Dec 2026 17:50:00 -0800",
       "geo": "US",
       "newsItems": [
         {
-          "title": "5 things to watch as Heat host Knicks on ABC",
-          "url": "https://www.nba.com/news/5-things-to-watch-knicks-heat-dec-12-2026",
-          "source": "NBA.com"
-        },
-        {
-          "title": "New York Knicks @ Miami Heat Odds",
-          "url": "https://sportsbook.fanduel.com/basketball/nba/new-york-knicks-@-miami-heat-36418359",
-          "source": "FanDuel Sportsbook"
-        },
-        {
-          "title": "The Knicks take on the Heat at Kaseya Center.",
-          "url": "https://www.espn.com/video/clip/_/id/50765392/the-knicks-take-heat-kaseya-center",
-          "source": "ESPN"
-        }
-      ],
-      "trademarkRisk": "high",
-      "podRelevance": 0,
-      "printable": false,
-      "reasons": [
-        "Coverage from nba.com — league/studio/label IP very likely."
-      ]
-    },
-    {
-      "title": "predators vs kraken",
-      "traffic": 1000,
-      "trafficLabel": "1000+",
-      "pubDate": "Sat, 12 Dec 2026 18:10:00 -0800",
-      "geo": "US",
-      "newsItems": [
-        {
-          "title": "Nashville Predators at Seattle Kraken: Game Central, How To Watch, Injury Updates",
-          "url": "https://sports.yahoo.com/nhl/articles/nashville-predators-seattle-kraken-game-210002213.html",
+          "title": "Bulls vs. Rockets (5:00 PM CT): No Norman Powell? Starting Lineups, Injury Report",
+          "url": "https://sports.yahoo.com/nba/articles/bulls-vs-rockets-5-00-220001022.html",
           "source": "Yahoo Sports"
         },
         {
-          "title": "Shane Wright, Matthew Wood square off as Predators visit Kraken",
-          "url": "https://www.cbssports.com/nhl/news/shane-wright-matthew-wood-square-off-as-predators-visit-kraken/",
-          "source": "CBS Sports"
+          "title": "Houston Rockets vs. Chicago Bulls game preview",
+          "url": "https://www.thedreamshake.com/rockets-game-previews/42958/houston-rockets-vs-chicago-bulls-game-preview",
+          "source": "The Dream Shake"
         },
         {
-          "title": "Nashville Predators vs Seattle Kraken Prediction, Picks & Odds | 12 Dec 2026",
-          "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/nashville-predators-vs-seattle-kraken-prediction-odds-2026-12-12/",
-          "source": "Sportsgambler"
+          "title": "Rockets vs. Bulls Prediction, Picks & Odds [12/13/2026]",
+          "url": "https://www.dimers.com/nba/predictions/2026_55_chi_hou",
+          "source": "Dimers"
         }
       ],
       "trademarkRisk": "high",
@@ -238,26 +116,295 @@
       ]
     },
     {
-      "title": "anthony davis",
-      "traffic": 1000,
-      "trafficLabel": "1000+",
-      "pubDate": "Sat, 12 Dec 2026 18:10:00 -0800",
+      "title": "ssc napoli vs ac milan",
+      "traffic": 5000,
+      "trafficLabel": "5000+",
+      "pubDate": "Sun, 13 Dec 2026 16:20:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "Riecco Pulisic, McTominay salva il Napoli. Milan secondo con l'Inter, ma la Lazio scappa",
+          "url": "https://www.gazzetta.it/Calcio/Serie-A/Napoli/13-12-2026/napoli-milan-live-risultato-e-gol-in-diretta-serie-a.shtml",
+          "source": "La Gazzetta dello Sport"
+        },
+        {
+          "title": "Serie A, Napoli-Milan Napoli-Milan 1-1: un pari che favorisce la capolista Lazio",
+          "url": "https://www.rainews.it/maratona/2026/12/calcio-serie-a-giornata-15-udinese-frosinone-cagliari-venezia-lecce-sassuolo-como-bologna-risultati-cronaca-aggiornamenti-diretta-highlights-sintesi-video-8106f25b-30e3-48eb-a784-15261838f224.html",
+          "source": "RaiNews"
+        },
+        {
+          "title": "La panchina di Allegri e la classifica del Milan: perché il pareggio del Maradona non serve a nessuno",
+          "url": "https://twaslnews1.twaslnews.com/9491068/",
+          "source": "شبكة تواصل الإخبارية"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Contains \"vs\" — commonly a protected mark or event name."
+      ]
+    },
+    {
+      "title": "coles supermarkets",
+      "traffic": 5000,
+      "trafficLabel": "5000+",
+      "pubDate": "Sun, 13 Dec 2026 17:10:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "Live: Woolworths flags $180 million hit to sales as cyber fallout continues",
+          "url": "https://www.abc.net.au/news/2026-12-14/asx-markets-business-live-news/107494624",
+          "source": "ABC News & Headlines – Australian Broadcasting Corporation"
+        },
+        {
+          "title": "Coles redirects supplies to regional communities amid Woolworths shortage",
+          "url": "https://thewest.com.au/business/retail/coles-redirects-supplies-to-regional-communities-amid-woolworths-shortage-c-23294710",
+          "source": "The West Australian"
+        },
+        {
+          "title": "Woolies reveals $180m loss after cyber attack, Origin Energy hit",
+          "url": "https://www.couriermail.com.au/business/money/scams/woolworths-fasttracks-sydney-warehouse-expansion-as-cyber-attack-triggers-multistate-food-shortages/news-story/86dbfa2c5e124b34674caef3cf963bbe",
+          "source": "The Courier Mail"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "martha stewart",
+      "traffic": 2000,
+      "trafficLabel": "2000+",
+      "pubDate": "Sun, 13 Dec 2026 17:50:00 -0800",
       "geo": "US",
       "newsItems": [
         {
-          "title": "NBA trade intel: What we're hearing on AD, Zion, Herro, more top targets",
-          "url": "https://www.espn.com/nba/story/_/id/50743336/trade-intel-davis-zion-sabonis-porzingis",
-          "source": "ESPN"
+          "title": "Would Martha Stewart, 85, Ever Post One of Her Infamous Thirst Traps with a Holiday Twist? She Says ... (Exclusive)",
+          "url": "https://people.com/martha-stewart-on-posting-holiday-version-of-infamous-thirst-traps-exclusive-12367430",
+          "source": "People.com"
         },
         {
-          "title": "NBA rumors: Latest on Anthony Davis, Zion Williamson, Evan Mobley, more as trade talks heat up",
-          "url": "https://www.cbssports.com/nba/news/nba-trade-rumors-anthony-davis-zion-williamson-evan-mobley-julius-randle/",
+          "title": "Would Martha Stewart, 85, Ever Post One of Her Infamous Thirst Traps with a Holiday Twist? She Says ... (Exclusive)",
+          "url": "https://www.aol.com/articles/martha-stewart-85-ever-post-153000000.html",
+          "source": "AOL.com"
+        },
+        {
+          "title": "Martha Stewart Admits ‘I Live a Pretty Normal Existence’ Despite a ‘Very Heavy Work Schedule’ (Exclusive)",
+          "url": "https://people.com/martha-stewart-lives-pretty-normal-existence-despite-very-heavy-work-schedule-exclusive-12367098",
+          "source": "People.com"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "western illinois leathernecks men's basketball vs iowa hawkeyes men's basketball",
+      "traffic": 2000,
+      "trafficLabel": "2000+",
+      "pubDate": "Sun, 13 Dec 2026 17:40:00 -0800",
+      "geo": "US",
+      "newsItems": [
+        {
+          "title": "Three Keys And A Pick: Iowa vs. Western Illinois",
+          "url": "https://247sports.com/college/iowa/longformarticle/iowa-basketball-preview-western-illinois-leathernecks-ben-mccollum-294292213/",
+          "source": "247Sports"
+        },
+        {
+          "title": "Iowa routs Western Illinois 76-49 to snap two-game skid",
+          "url": "https://www.cbssports.com/college-basketball/news/iowa-routs-western-illinois-76-49-to-snap-two-game-skid/",
           "source": "CBS Sports"
         },
         {
-          "title": "NBA trade rumors 2026-27: Anthony Davis headlines a flood of trade rumors",
-          "url": "https://www.nbcsports.com/nba/news/nba-trade-rumors-2026-27-anthony-davis-headlines-a-flood-of-trade-rumors",
+          "title": "How to watch Iowa men's basketball vs Western Illinois on Sunday",
+          "url": "https://www.hawkcentral.com/story/sports/college/iowa/basketball-men/2026/12/13/iowa-mens-basketball-western-illinois-tv-channel-stream-how-to-watch/93191933007/",
+          "source": "Hawk Central"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Contains \"vs\" — commonly a protected mark or event name."
+      ]
+    },
+    {
+      "title": "azure storage",
+      "traffic": 2000,
+      "trafficLabel": "2000+",
+      "pubDate": "Sun, 13 Dec 2026 17:50:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "Microsoft has broken its own cloud again – this time Azure storage, and a dozen downstream services",
+          "url": "https://www.theregister.com/off-prem/2026/12/13/microsoft-has-broken-its-own-cloud-again-this-time-azure-storage-and-a-dozen-downstream-services/5316267",
+          "source": "The Register"
+        },
+        {
+          "title": "India’s IndiGo Cancels Flights Amid Microsoft Services Outage",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-14/india-s-indigo-cancels-flights-amid-microsoft-services-outage",
+          "source": "Bloomberg.com"
+        },
+        {
+          "title": "India's IndiGo adjusts flight schedule amid global Microsoft outage",
+          "url": "https://www.reuters.com/world/india/indias-indigo-adjusts-flight-schedule-amid-global-microsoft-outage-2026-12-14/",
+          "source": "Reuters"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.1,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights).",
+        "Mainstream news coverage — event-driven, not a durable merch niche."
+      ]
+    },
+    {
+      "title": "origin subsidiary 1bill data breach",
+      "traffic": 2000,
+      "trafficLabel": "2000+",
+      "pubDate": "Sun, 13 Dec 2026 17:30:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "Energy giant hit by second data breach",
+          "url": "https://www.couriermail.com.au/technology/online/origin-energy-hit-by-second-data-breach-after-cyber-attack-on-1bill-app/news-story/1b1ad72b5ece88d6c8dae6bb2a83502b",
+          "source": "The Courier Mail"
+        },
+        {
+          "title": "Company owned by Australian energy giant Origin hit by cyberattack",
+          "url": "https://www.nine.com.au/australia-news/origin-cyberattack-1bill-energy-supplier-data-breach-20261214-p61m93.html",
+          "source": "Nine.com.au"
+        },
+        {
+          "title": "Energy giant hit by second data breach",
+          "url": "https://www.theaustralian.com.au/news/latest-news/origin-energy-hit-by-second-data-breach-after-cyber-attack-on-1bill-app/news-story/1b1ad72b5ece88d6c8dae6bb2a83502b",
+          "source": "The Australian"
+        }
+      ],
+      "trademarkRisk": "low",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": []
+    },
+    {
+      "title": "waymo",
+      "traffic": 1000,
+      "trafficLabel": "1000+",
+      "pubDate": "Sun, 13 Dec 2026 17:40:00 -0800",
+      "geo": "US",
+      "newsItems": [
+        {
+          "title": "Waymo is increasingly driving around with no passengers",
+          "url": "https://www.sfgate.com/tech/article/waymo-september-report-22569532.php",
+          "source": "SFGATE"
+        },
+        {
+          "title": "Urban Reads: Waymo Robotaxis Rack Up Miles With No One on Board",
+          "url": "https://urbanmilwaukee.com/2026/12/13/urban-reads-waymo-robotaxis-rack-up-miles-with-no-one-on-board/",
+          "source": "Urban Milwaukee"
+        },
+        {
+          "title": "Nearly half of Waymo's California robotaxi miles in September were empty",
+          "url": "https://mlq.ai/news/nearly-half-of-waymos-california-robotaxi-miles-in-september-were-empty/",
+          "source": "MLQ.ai"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "packers vs bills",
+      "traffic": 1000,
+      "trafficLabel": "1000+",
+      "pubDate": "Sun, 13 Dec 2026 17:00:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "Matthew Stafford's twelfth interception of 2026 falls in the hands of Upton Stout",
+          "url": "https://www.nfl.com/videos/matthew-stafford-s-twelfth-interception-of-2026-falls-in-the-hands-of-upton-stout",
+          "source": "NFL.com"
+        },
+        {
+          "title": "Packers vs. Bills | How to watch, stream & listen | Week 14",
+          "url": "https://www.packers.com/news/packers-vs-bills-how-to-watch-stream-listen-week-14-2026",
+          "source": "Green Bay Packers – packers.com"
+        },
+        {
+          "title": "'They've been explosive in every game' | Buffalo prepares for a dynamic Green Bay Packers squad in Week 14",
+          "url": "https://www.buffalobills.com/news/they-ve-been-explosive-in-every-game-buffalo-prepares-for-a-dynamic-green-bay-packers-squad-in-week-14",
+          "source": "Buffalo Bills"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Coverage from nfl.com — league/studio/label IP very likely."
+      ]
+    },
+    {
+      "title": "spurs vs clippers",
+      "traffic": 1000,
+      "trafficLabel": "1000+",
+      "pubDate": "Sun, 13 Dec 2026 15:40:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "NBA: Los Angeles Clippers at San Antonio Spurs",
+          "url": "https://www.reutersconnect.com/item/nba-los-angeles-clippers-at-san-antonio-spurs/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVVTQVRPREFZMzA1ODYxNDI",
+          "source": "Reuters Connect"
+        },
+        {
+          "title": "Clippers Spurs Basketball",
+          "url": "https://www.corsicanadailysun.com/sports/national_sports/clippers-spurs-basketball/image_d4e44f94-e089-5d27-9b3f-0cef9ff315e5.html",
+          "source": "Corsicana Daily Sun"
+        },
+        {
+          "title": "Spurs vs Clippers Prediction and NBA Tips - 14 December 2026",
+          "url": "https://www.statsinsider.com.au/news/spurs-vs-clippers-prediction-and-nba-tips-14-december-2026",
+          "source": "Stats Insider"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Contains \"vs\" — commonly a protected mark or event name."
+      ]
+    },
+    {
+      "title": "detroit lions chuck clark",
+      "traffic": 1000,
+      "trafficLabel": "1000+",
+      "pubDate": "Sun, 13 Dec 2026 18:00:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "Lions safety Chuck Clark ejected after throwing punches, then flips birds, chair",
+          "url": "https://www.espn.com/nfl/story/_/id/50771663/lions-safety-clark-ejected-throwing-punches",
+          "source": "ESPN"
+        },
+        {
+          "title": "NFL will consider Chuck Clark situation on Monday",
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-will-consider-chuck-clark-situation-on-monday",
           "source": "NBC Sports"
+        },
+        {
+          "title": "Notable injuries, news from Sunday's Week 14 games: Lions' Chuck Clark ejected; Browns WR exits",
+          "url": "https://www.nfl.com/news/notable-injuries-news-sunday-week-14-games-2026",
+          "source": "NFL.com"
         }
       ],
       "trademarkRisk": "high",
@@ -268,57 +415,176 @@
       ]
     },
     {
-      "title": "karl anthony towns",
-      "traffic": 1000,
-      "trafficLabel": "1000+",
-      "pubDate": "Sat, 12 Dec 2026 18:00:00 -0800",
+      "title": "matt lafleur",
+      "traffic": 500,
+      "trafficLabel": "500+",
+      "pubDate": "Sun, 13 Dec 2026 18:00:00 -0800",
       "geo": "US",
       "newsItems": [
         {
-          "title": "Magic Johnson named 2027 Met Gala co-chair, thanks Karl-Anthony Towns",
-          "url": "https://www.espn.com/nba/story/_/id/50746147/met-gala-2027-magic-johnson-co-chair",
+          "title": "Matt LaFleur talks about the difficulty of preparing for Josh Allen",
+          "url": "https://www.nfl.com/videos/matt-lafleur-talks-about-the-difficulty-of-preparing-for-josh-allen",
+          "source": "NFL.com"
+        },
+        {
+          "title": "Packers Head Coach Matt LaFleur Says Bills Josh Allen is His Favorite QB to Watch",
+          "url": "https://sports.yahoo.com/nfl/articles/packers-head-coach-matt-lafleur-161640535.html",
+          "source": "Yahoo Sports"
+        },
+        {
+          "title": "Matt LaFleur talks about the difficulty of preparing for Josh Allen",
+          "url": "https://sports.yahoo.com/general/videos/matt-lafleur-talks-difficulty-preparing-213028112.html",
+          "source": "Yahoo Sports"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Coverage from nfl.com — league/studio/label IP very likely."
+      ]
+    },
+    {
+      "title": "telemundo",
+      "traffic": 500,
+      "trafficLabel": "500+",
+      "pubDate": "Sun, 13 Dec 2026 17:50:00 -0800",
+      "geo": "US",
+      "newsItems": [
+        {
+          "title": "Hallan a una persona sin vida tras llamada médica en San Juan",
+          "url": "https://www.telemundo40.com/noticias/local/hallan-a-una-persona-sin-vida-tras-llamada-medica-en-san-juan/2564420/",
+          "source": "Telemundo McAllen"
+        },
+        {
+          "title": "Liga MX presenta el calendario del Clausura 2027: conoce TODAS las fechas clave",
+          "url": "https://www.telemundo.com/deportes/liga-mx/liga-mx-presenta-el-calendario-del-clausura-2027-conoce-todas-las-fech-rcna614395",
+          "source": "Telemundo"
+        },
+        {
+          "title": "¡Es oficial! Así quedó el calendario del Clausura 2027 de la Liga MX",
+          "url": "https://www.mediotiempo.com/futbol/liga-mx/oficial-calendario-clausura-2027-liga-mx",
+          "source": "Mediotiempo"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "kevin zeitler",
+      "traffic": 500,
+      "trafficLabel": "500+",
+      "pubDate": "Sun, 13 Dec 2026 17:40:00 -0800",
+      "geo": "US",
+      "newsItems": [
+        {
+          "title": "The Three Players Who Could Fix Green Bay's Late Offense",
+          "url": "https://sports.yahoo.com/general/videos/three-players-could-fix-green-002424389.html",
+          "source": "Yahoo Sports"
+        },
+        {
+          "title": "Kevin Zeitler (back/ankle) cleared to play Sunday",
+          "url": "https://www.fantasypros.com/nfl/news/625910/kevin-zeitler-backankle-cleared-to-play-sunday.php",
+          "source": "FantasyPros"
+        },
+        {
+          "title": "Packers' Kevin Zeitler: Full participant in Wednesday's practice",
+          "url": "https://www.cbssports.com/fantasy/football/news/packers-kevin-zeitler-full-participant-in-wednesdays-practice/",
+          "source": "CBS Sports"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "greg rousseau",
+      "traffic": 500,
+      "trafficLabel": "500+",
+      "pubDate": "Sun, 13 Dec 2026 17:40:00 -0800",
+      "geo": "US",
+      "newsItems": [
+        {
+          "title": "Buffalo Bills inactives at Packers | SNF Week 14",
+          "url": "https://www.buffalobills.com/news/buffalo-bills-inactives-at-packers-snf-week-14",
+          "source": "Buffalo Bills"
+        },
+        {
+          "title": "Bills sack leader Greg Rousseau (knee) out for SNF vs. Packers",
+          "url": "https://www.espn.com/nfl/story/_/id/50753779/bills-olb-greg-rousseau-knee-ruled-snf-vs-packers",
           "source": "ESPN"
         },
         {
-          "title": "Met Gala Announces Its Dress Code and Co-Chairs",
-          "url": "https://www.nytimes.com/2026/12/10/style/met-gala-dress-code-theme-chairs.html",
-          "source": "The New York Times"
-        },
-        {
-          "title": "Revisiting Margot Robbie and Jacob Elordi’s Dynamic-Duo Style",
-          "url": "https://www.vogue.com/slideshow/margot-robbie-jacob-elordi-duo-style-2027-met-gala-co-chairs",
-          "source": "Vogue"
+          "title": "Capaccio: Bills at Packers: Sal's keys, notes and stats",
+          "url": "https://www.audacy.com/wgr550/sports/bills/capaccio-bills-at-packers-sal-s-keys-notes-and-stats",
+          "source": "Audacy"
         }
       ],
       "trademarkRisk": "high",
       "podRelevance": 0,
       "printable": false,
       "reasons": [
-        "Coverage from espn.com — league/studio/label IP very likely.",
-        "Mainstream news coverage — event-driven, not a durable merch niche."
+        "Coverage from espn.com — league/studio/label IP very likely."
       ]
     },
     {
-      "title": "parramatta eels",
-      "traffic": 1000,
-      "trafficLabel": "1000+",
-      "pubDate": "Sat, 12 Dec 2026 17:40:00 -0800",
-      "geo": "AU",
+      "title": "terrel bernard",
+      "traffic": 500,
+      "trafficLabel": "500+",
+      "pubDate": "Sun, 13 Dec 2026 17:40:00 -0800",
+      "geo": "US",
       "newsItems": [
         {
-          "title": "Knights' 'all-time' Best spray as new targets revealed; Roosters close in on $1m star",
-          "url": "https://www.foxsports.com.au/en-AU/news/rugby-league/nrl-live-transfer-updates-and-latest-signing-news/vio46mxkt23o1oix9t4wjz067",
-          "source": "Fox Sports"
+          "title": "NFL hands down fines to Bills and Patriots players after Week 13 matchup",
+          "url": "https://www.wgrz.com/article/sports/nfl/bills/bills-terrel-bernard-fined-18678-after-patriots-loss/71-701687e2-dcdc-4737-a3cd-526006defab8",
+          "source": "WGRZ"
         },
         {
-          "title": "All-time spray: Knights officials savage Eels in heated phone call",
-          "url": "https://www.dailytelegraph.com.au/sport/nrl/knights-report-eels-to-nrl-integrity-unit-over-bradman-best-draw-up-highprofile-hit-list/news-story/39c0198562eddd0917ae2b205f61ff05",
-          "source": "The Daily Telegraph"
+          "title": "Buffalo Bills and New England Patriots LBs fined for Week 13 play",
+          "url": "https://www.buffalorumblings.com/buffalo-bills-news/147498/buffalo-bills-and-new-england-patriots-lbs-fined-for-week-13-play",
+          "source": "Buffalo Rumblings"
         },
         {
-          "title": "Best heads to Eels and Turbo brothers re-sign with Manly",
-          "url": "https://www.abc.net.au/news/2026-12-10/bradman-best-signs-parramatta-eels-2028/107486220",
-          "source": "ABC News & Headlines – Australian Broadcasting Corporation"
+          "title": "Patriots LB Robert Spillane Fined for Hit on Bills TE",
+          "url": "https://nesn.com/new-england-patriots/news/robert-spillane-fined-patriots-bills-hit-dalton-kincaid/e0d5ad7781fd9a4d4bf7fd4a",
+          "source": "NESN"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Contains \"nfl\" — commonly a protected mark or event name."
+      ]
+    },
+    {
+      "title": "tucker kraft",
+      "traffic": 500,
+      "trafficLabel": "500+",
+      "pubDate": "Sun, 13 Dec 2026 18:00:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "Packers TE Tucker Kraft leaves field on cart with knee injury",
+          "url": "https://ca.sports.yahoo.com/news/packers-te-tucker-kraft-leaves-field-on-cart-with-knee-injury-021017642.html",
+          "source": "Yahoo Sports"
+        },
+        {
+          "title": "Career-threatening injuries have scuttled Packers’ plan to build around Tucker Kraft",
+          "url": "https://www.packersnews.com/story/sports/nfl/packers/2026/12/10/injuries-scuttled-packers-plan-to-build-around-tight-end-tucker-kraft/93172704007/",
+          "source": "PackersNews.com"
+        },
+        {
+          "title": "Tucker Kraft held to two catches in Week 13",
+          "url": "https://www.fantasypros.com/nfl/news/624833/tucker-kraft-held-to-two-catches-week-13.php",
+          "source": "FantasyPros"
         }
       ],
       "trademarkRisk": "medium",
@@ -329,86 +595,116 @@
       ]
     },
     {
-      "title": "garry lyon",
-      "traffic": 1000,
-      "trafficLabel": "1000+",
-      "pubDate": "Sat, 12 Dec 2026 17:10:00 -0800",
+      "title": "basketball",
+      "traffic": 500,
+      "trafficLabel": "500+",
+      "pubDate": "Sun, 13 Dec 2026 17:20:00 -0800",
       "geo": "AU",
       "newsItems": [
         {
-          "title": "Introducing the Lyons: Garry Lyon and Nicky Brownless marry on the Mornington Peninsula",
-          "url": "https://www.heraldsun.com.au/entertainment/confidential/garry-lyon-and-nicky-brownless-marry-in-intimate-ceremony-surrounded-by-footy-royalty/news-story/4409c5d62ef756fbd214fe35df02e6e6",
+          "title": "Live stream: How to watch the Australian Country Junior Basketball Cup",
+          "url": "https://www.heraldsun.com.au/sport/live-streams/basketball/2027-australian-country-junior-basketball-cup-live-stream-hub-watch-every-day-exclusively-on-kommunitytv/news-story/cf8de129c1f1f511e2bf8d3868c1ffdb",
           "source": "Herald Sun"
         },
         {
-          "title": "Footy great marries former friend’s ex-wife",
-          "url": "https://www.news.com.au/sport/afl/nicky-brownless-marries-garry-lyon-set-to-change-name/news-story/6d67ca8bf1a590f188a2fc5bf1f524a3",
-          "source": "News.com.au"
+          "title": "Game Preview: San Antonio Spurs vs Los Angeles Clippers",
+          "url": "https://www.poundingtherock.com/spurs-game-previews/111894/game-preview-san-antonio-spurs-vs-los-angeles-clippers",
+          "source": "Pounding The Rock"
         },
         {
-          "title": "Garry Lyon marries Nicky Brownless in intimate wedding",
-          "url": "https://www.dailymail.com/tvshowbiz/article-16365283/Garry-Lyon-marries-Nicky-Brownless.html",
-          "source": "Daily Mail"
+          "title": "NBA: Los Angeles Clippers at San Antonio Spurs",
+          "url": "https://www.reutersconnect.com/item/nba-los-angeles-clippers-at-san-antonio-spurs/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVVTQVRPREFZMzA1ODYxNDI",
+          "source": "Reuters Connect"
         }
       ],
       "trademarkRisk": "medium",
       "podRelevance": 0.25,
       "printable": false,
       "reasons": [
-        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+        "Contains \"vs\" — commonly a protected mark or event name."
       ]
     },
     {
-      "title": "canucks vs kings",
+      "title": "kings vs pelicans",
       "traffic": 500,
       "trafficLabel": "500+",
-      "pubDate": "Sat, 12 Dec 2026 18:10:00 -0800",
-      "geo": "US",
+      "pubDate": "Sun, 13 Dec 2026 17:20:00 -0800",
+      "geo": "AU",
       "newsItems": [
         {
-          "title": "12/12 Preview - No Morning Skate Today + Byfield/Gustafsson Availability Unknown, Second Period Shifts, Back-to-Back",
-          "url": "https://lakingsinsider.com/2026/12/12/12-12-preview-no-morning-skate-today-byfield-gustafsson-availability-unknown-second-period-shifts-back-to-back/",
-          "source": "LA Kings Insider"
+          "title": "Keegan Murray (ankle) downgraded to out Sunday",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-13/keegan-murray-ankle-downgraded-to-out-sunday",
+          "source": "NBC Sports"
         },
         {
-          "title": "Canucks at Kings projected lineups",
-          "url": "https://www.nhl.com/news/vancouver-canucks-los-angeles-kings-game-preview-december-12-2026",
-          "source": "NHL.com"
+          "title": "Keegan Murray injury update ahead of Pelicans",
+          "url": "https://www.talkbasket.net/233731-keegan-murray-injury-update-ahead-of-pelicans",
+          "source": "TalkBasket.net"
         },
         {
-          "title": "Vancouver Canucks vs Los Angeles Kings Prediction, Picks & Odds | 12 Dec 2026",
-          "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/vancouver-canucks-vs-los-angeles-kings-prediction-odds-2026-12-12/",
-          "source": "Sportsgambler"
+          "title": "Keegan Murray Injury: Questionable for Sunday",
+          "url": "https://www.rotowire.com/basketball/headlines/keegan-murray-injury-questionable-for-sunday-543281",
+          "source": "RotoWire"
         }
       ],
       "trademarkRisk": "high",
       "podRelevance": 0,
       "printable": false,
       "reasons": [
-        "Coverage from nhl.com — league/studio/label IP very likely."
+        "Contains \"vs\" — commonly a protected mark or event name."
       ]
     },
     {
-      "title": "robert eggers",
-      "traffic": 500,
-      "trafficLabel": "500+",
-      "pubDate": "Sat, 12 Dec 2026 18:10:00 -0800",
+      "title": "deportivo toluca fútbol club",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Sun, 13 Dec 2026 18:00:00 -0800",
       "geo": "US",
       "newsItems": [
         {
-          "title": "‘Werwulf’ First Reactions: Robert Eggers’ Latest Is the ‘Most Evil,’ ‘Gruesome’ Film of the Year With a ‘Bone-Chilling Performance’ From Aaron Taylor-Johnson",
-          "url": "https://variety.com/2026/film/news/werwulf-first-reactions-robert-eggers-horror-movie-1236969622/",
-          "source": "Variety"
+          "title": "Toluca va por DT mundialista para 'olvidar' al Turco",
+          "url": "https://www.tudn.com/futbol/liga-mx/diego-alonso-principal-candidato-para-ser-entrenador-de-toluca-en-el-clausura-2027",
+          "source": "TUDN"
         },
         {
-          "title": "Robert Eggers’ ‘Werwulf’: First Reactions",
-          "url": "https://www.hollywoodreporter.com/movies/movie-news/werwulf-first-reactions-robert-eggers-aaron-taylor-johnson-1236774602/",
+          "title": "Mohamed pone punto final a su época dorada con Toluca",
+          "url": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17619948/mohamed-pone-punto-final-a-su-epoca-dorada-con-toluca",
+          "source": "ESPN Deportes"
+        },
+        {
+          "title": "Toluca ya tiene técnico para la nueva era sin Antonio Mohamed",
+          "url": "https://www.marca.com/mx/futbol/liga-mx/2026/12/13/toluca-tecnico-nueva-antonio-mohamed.html",
+          "source": "MARCA"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Coverage from espndeportes.espn.com — league/studio/label IP very likely."
+      ]
+    },
+    {
+      "title": "julia roberts",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Sun, 13 Dec 2026 16:00:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "Change Your Name To Julia Roberts, ‘Cuz These 16 Dresses Will Make You Feel Like The Lead In A Rom-Com",
+          "url": "https://www.buzzfeed.com/emmagkershaw/change-your-name-to-julia-roberts-dresses-feel-romcom-an",
+          "source": "BuzzFeed"
+        },
+        {
+          "title": "Taylor Swift Gets Personal With Julia Roberts: “I Can Love the Moment I’m in Without Anxiety”",
+          "url": "https://www.hollywoodreporter.com/music/music-features/taylor-swift-interview-julia-roberts-1236766228/",
           "source": "The Hollywood Reporter"
         },
         {
-          "title": "Lily-Rose Depp's Tattered Dress Is Chanel for Goths",
-          "url": "https://www.wmagazine.com/fashion/lily-rose-depp-custom-black-chanel-werwulf-premiere",
-          "source": "W Magazine"
+          "title": "5 things we learned about Taylor Swift from the Hollywood Reporter cover story",
+          "url": "https://www.deseret.com/entertainment/2026/12/03/5-things-we-learned-about-taylor-swift-from-the-hollywood-reporter-cover-story/",
+          "source": "Deseret News"
         }
       ],
       "trademarkRisk": "medium",
@@ -419,782 +715,26 @@
       ]
     },
     {
-      "title": "columbus vs west boca",
-      "traffic": 500,
-      "trafficLabel": "500+",
-      "pubDate": "Sat, 12 Dec 2026 18:00:00 -0800",
-      "geo": "US",
-      "newsItems": [
-        {
-          "title": "West Boca vs. Columbus, Open Division state championship live updates",
-          "url": "https://sports.yahoo.com/high-school-sports/articles/west-boca-vs-columbus-open-210030749.html",
-          "source": "Yahoo Sports"
-        },
-        {
-          "title": "West Boca Raton vs. Christopher Columbus: How to Watch FHSAA Open Football Championship Live",
-          "url": "https://www.si.com/high-school/florida/west-boca-raton-vs-christopher-columbus-how-to-watch-fhsaa-open-football-championship-live-01m9ehmszgrq",
-          "source": "Sports Illustrated"
-        },
-        {
-          "title": "Columbus vs. West Boca Raton: Watch Florida high school football state title game live from Miami",
-          "url": "https://www.al.com/tv/2026/12/columbus-vs-west-boca-raton-watch-florida-high-school-football-state-title-game-live-from-miami.html",
-          "source": "AL.com"
-        }
-      ],
-      "trademarkRisk": "high",
-      "podRelevance": 0,
-      "printable": false,
-      "reasons": [
-        "Contains \"vs\" — commonly a protected mark or event name."
-      ]
-    },
-    {
-      "title": "heat vs knicks",
-      "traffic": 500,
-      "trafficLabel": "500+",
-      "pubDate": "Sat, 12 Dec 2026 17:00:00 -0800",
+      "title": "lilibet charlotte fast runners",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Sun, 13 Dec 2026 15:50:00 -0800",
       "geo": "GB",
       "newsItems": [
         {
-          "title": "Game Discussion Thread: Knicks at Heat, December 12, 2026",
-          "url": "https://www.postingandtoasting.com/knicks-game-threads/92221/game-discussion-thread-knicks-at-heat-december-12-2026",
-          "source": "Posting and Toasting"
+          "title": "Princess Lilibet and Princess Charlotte Share Special Skill",
+          "url": "https://www.marieclaire.com/celebrity/royals/meghan-markle-reveals-princess-lilibet-very-talented-special-skill-charlotte/",
+          "source": "Marie Claire"
         },
         {
-          "title": "5 things to watch as Heat host Knicks on ABC",
-          "url": "https://www.nba.com/news/5-things-to-watch-knicks-heat-dec-12-2026",
-          "source": "NBA.com"
-        },
-        {
-          "title": "Miami Heat and New York Knicks headed for playoff collision: Five on the Floor",
-          "url": "https://bvmsports.com/2026/12/12/miami-heat-and-new-york-knicks-headed-for-playoff-collision-five-on-the-floor/",
-          "source": "BVM Sports"
-        }
-      ],
-      "trademarkRisk": "high",
-      "podRelevance": 0,
-      "printable": false,
-      "reasons": [
-        "Coverage from nba.com — league/studio/label IP very likely."
-      ]
-    },
-    {
-      "title": "cavaliers vs warriors",
-      "traffic": 500,
-      "trafficLabel": "500+",
-      "pubDate": "Sat, 12 Dec 2026 16:30:00 -0800",
-      "geo": "GB",
-      "newsItems": [
-        {
-          "title": "Licensable picture: NBA: Golden State Warriors at Cleveland Cavaliers",
-          "url": "https://www.reutersconnect.com/item/nba-golden-state-warriors-at-cleveland-cavaliers/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVVTQVRPREFZMzA1NzcwNDQ",
-          "source": "Reuters Connect"
-        },
-        {
-          "title": "Cavs vs Warriors | Rocket Game Preview",
-          "url": "https://www.nba.com/cavaliers/news/preview-gswcle-261212",
-          "source": "NBA.com"
-        },
-        {
-          "title": "Warriors vs. Cavaliers Prediction, Odds and Best NBA Prop Bets for Saturday, Dec. 12",
-          "url": "https://www.si.com/betting/warriors-vs-cavaliers-prediction-odds-and-best-nba-prop-bets-for-saturday-dec-12-2026",
-          "source": "Sports Illustrated"
-        }
-      ],
-      "trademarkRisk": "high",
-      "podRelevance": 0,
-      "printable": false,
-      "reasons": [
-        "Coverage from nba.com — league/studio/label IP very likely."
-      ]
-    },
-    {
-      "title": "whitecaps",
-      "traffic": 500,
-      "trafficLabel": "500+",
-      "pubDate": "Sat, 12 Dec 2026 16:10:00 -0800",
-      "geo": "GB",
-      "newsItems": [
-        {
-          "title": "'Bought-in' St. Louis City takes identity road as USOC, MLS Cup double hunt continues",
-          "url": "https://uk.sports.yahoo.com/news/bought-st-louis-city-takes-211154082.html",
-          "source": "Yahoo"
-        },
-        {
-          "title": "One year after Lionel Messi, will Thomas Müller be the next world-class star to lift the MLS Cup?",
-          "url": "https://en.as.com/soccer/one-year-after-lionel-messi-will-thomas-muller-be-the-next-world-class-star-to-lift-the-mls-cup-f202612-n/",
-          "source": "Diario AS"
-        },
-        {
-          "title": "Vancouver target return to MLS Cup final after 2025 heartbreak",
-          "url": "https://www.beinsports.com/en-us/soccer/mls/articles/vancouver-target-return-to-mls-cup-final-after-2025-heartbreak-2026-12-11",
-          "source": "beIN SPORTS"
-        }
-      ],
-      "trademarkRisk": "medium",
-      "podRelevance": 0.25,
-      "printable": false,
-      "reasons": [
-        "Contains \"city\" — commonly a protected mark or event name."
-      ]
-    },
-    {
-      "title": "76ers vs magic",
-      "traffic": 500,
-      "trafficLabel": "500+",
-      "pubDate": "Sat, 12 Dec 2026 16:00:00 -0800",
-      "geo": "GB",
-      "newsItems": [
-        {
-          "title": "4 Reasons To Watch Franz Wagner, Magic Vs. LeBron James, 76ers",
-          "url": "https://www.si.com/nba/magic/onsi/4-reasons-to-watch-franz-wagner-magic-vs-lebron-james-76ers-01m9nej979an",
-          "source": "Sports Illustrated"
-        },
-        {
-          "title": "NBA Moneyline Parlay: +260 Prediction for Saturday, December 12",
-          "url": "https://www.actionnetwork.com/nba/nba-moneyline-parlay-260-prediction-for-saturday-december-12",
-          "source": "Action Network"
-        },
-        {
-          "title": "Sixers vs. Magic preview: Can Maxey and Co. find their shooting touch?",
-          "url": "http://metrophiladelphia.com/stories/sixers-magic-preview-tyrese-maxey-lebron-james-joel-embiid,165983",
-          "source": "Metro Philadelphia"
-        }
-      ],
-      "trademarkRisk": "high",
-      "podRelevance": 0,
-      "printable": false,
-      "reasons": [
-        "Contains \"vs\" — commonly a protected mark or event name.",
-        "Reads as news/current affairs (\"shooting\") rather than an aesthetic."
-      ]
-    },
-    {
-      "title": "canucks vs kings",
-      "traffic": 500,
-      "trafficLabel": "500+",
-      "pubDate": "Sat, 12 Dec 2026 18:10:00 -0800",
-      "geo": "CA",
-      "newsItems": [
-        {
-          "title": "Canucks at Kings projected lineups",
-          "url": "https://www.nhl.com/news/vancouver-canucks-los-angeles-kings-game-preview-december-12-2026",
-          "source": "NHL.com"
-        },
-        {
-          "title": "12/12 Preview - No Morning Skate Today + Byfield/Gustafsson Availability Unknown, Second Period Shifts, Back-to-Back",
-          "url": "https://lakingsinsider.com/2026/12/12/12-12-preview-no-morning-skate-today-byfield-gustafsson-availability-unknown-second-period-shifts-back-to-back/",
-          "source": "LA Kings Insider"
-        },
-        {
-          "title": "Kings look to rebound against reeling Canucks",
-          "url": "https://www.cbssports.com/nhl/news/kings-look-to-rebound-against-reeling-canucks/",
-          "source": "CBS Sports"
-        }
-      ],
-      "trademarkRisk": "high",
-      "podRelevance": 0,
-      "printable": false,
-      "reasons": [
-        "Coverage from nhl.com — league/studio/label IP very likely."
-      ]
-    },
-    {
-      "title": "suns vs timberwolves",
-      "traffic": 500,
-      "trafficLabel": "500+",
-      "pubDate": "Sat, 12 Dec 2026 17:20:00 -0800",
-      "geo": "AU",
-      "newsItems": [
-        {
-          "title": "Minnesota Timberwolves @ Phoenix Suns Odds",
-          "url": "https://sportsbook.fanduel.com/basketball/nba/minnesota-timberwolves-@-phoenix-suns-36418355",
-          "source": "FanDuel Sportsbook"
-        },
-        {
-          "title": "Suns vs Timberwolves live updates. Murray coming off bench again",
-          "url": "https://www.azcentral.com/story/sports/nba/suns/2026/12/12/phoenix-suns-vs-minnesota-timberwolves-live-updates-nba-analysis--live/93202099007/",
-          "source": "azcentral.com and The Arizona Republic"
-        },
-        {
-          "title": "MINNEAPOLIMEDIA SPORTS | MINNESOTA BIG 7: Timberwolves and Wild Seek Saturday Rebounds as Vikings' NFC North Championship Pursuit Intensifies and Frost Prepare for Seattle",
-          "url": "https://minneapolimedia.town.news/g/coon-rapids-mn/n/400708/minneapolimedia-sports-minnesota-big-7-timberwolves-and-wild-seek",
-          "source": "MinneapoliMedia"
-        }
-      ],
-      "trademarkRisk": "high",
-      "podRelevance": 0,
-      "printable": false,
-      "reasons": [
-        "Contains \"vs\" — commonly a protected mark or event name."
-      ]
-    },
-    {
-      "title": "joe pyfer",
-      "traffic": 200,
-      "trafficLabel": "200+",
-      "pubDate": "Sat, 12 Dec 2026 18:10:00 -0800",
-      "geo": "US",
-      "newsItems": [
-        {
-          "title": "Rocket Arena set to host UFC Fight Night",
-          "url": "https://www.cleveland.com/sports/2026/12/rocket-arena-set-to-host-ufc-fight-night.html",
-          "source": "Cleveland.com"
-        },
-        {
-          "title": "Rising Middleweight Clash Between (#6) Joe Pyfer And (#13) Bo Nickal Headlines UFC Return To Cleveland",
-          "url": "https://www.ufc.com/news/rising-middleweight-clash-between-6-joe-pyfer-and-13-bo-nickal-headlines-ufc-return-cleveland",
-          "source": "UFC.com"
-        },
-        {
-          "title": "Former bantamweight champion’s retirement bout announced for UFC Cleveland",
-          "url": "https://www.mmafighting.com/ufc/525215/cody-garbrandt-retirement-bout-announced-for-ufc-cleveland",
-          "source": "MMA Fighting"
-        }
-      ],
-      "trademarkRisk": "high",
-      "podRelevance": 0,
-      "printable": false,
-      "reasons": [
-        "Coverage from ufc.com — league/studio/label IP very likely."
-      ]
-    },
-    {
-      "title": "wizards vs hornets",
-      "traffic": 200,
-      "trafficLabel": "200+",
-      "pubDate": "Sat, 12 Dec 2026 16:10:00 -0800",
-      "geo": "GB",
-      "newsItems": [
-        {
-          "title": "Starters For Hornets - Wizards Revealed!",
-          "url": "https://www.si.com/nba/hornets/onsi/starters-for-hornets-wizards-revealed",
-          "source": "Sports Illustrated"
-        },
-        {
-          "title": "NBA Best Bets Today, 12/12: Picks, Predictions & Player Props - Saturday",
-          "url": "https://www.fantasyalarm.com/articles/nba/best-bets/nba-best-bets-today-11-12-picks-predictions-player-props-saturday/199926",
-          "source": "Fantasy Alarm"
-        },
-        {
-          "title": "Can the Charlotte Hornets Avoid Complete Disaster Against the Wizards on Saturday?",
-          "url": "https://sports.yahoo.com/nba/articles/charlotte-hornets-avoid-complete-disaster-192823822.html",
-          "source": "Yahoo Sports"
-        }
-      ],
-      "trademarkRisk": "high",
-      "podRelevance": 0,
-      "printable": false,
-      "reasons": [
-        "Contains \"vs\" — commonly a protected mark or event name."
-      ]
-    },
-    {
-      "title": "suriname",
-      "traffic": 200,
-      "trafficLabel": "200+",
-      "pubDate": "Sat, 12 Dec 2026 18:20:00 -0800",
-      "geo": "CA",
-      "newsItems": [
-        {
-          "title": "Meer dan 300 Surinaamse bedrijven betrokken bij GranMorgu",
-          "url": "https://www.surinametimes.com/artikel/meer-dan-300-surinaamse-bedrijven-betrokken-bij-granmorgu",
-          "source": "Times of Suriname"
-        },
-        {
-          "title": "Kans op nog meer olievondsten in lucratief Blok 58",
-          "url": "https://www.surinametimes.com/artikel/kans-op-nog-meer-olievondsten-in-lucratief-blok-58",
-          "source": "Times of Suriname"
-        },
-        {
-          "title": "Themabijeenkomst over zwangerschapsafbreking in Suriname",
-          "url": "https://sun.sr/nieuws/lokaal/themabijeenkomst-over-zwangerschapsafbreking-in-suriname?id=46507",
-          "source": "Sun News Suriname"
-        }
-      ],
-      "trademarkRisk": "medium",
-      "podRelevance": 0.25,
-      "printable": false,
-      "reasons": [
-        "Short proper-noun query — likely a person or brand (likeness/name rights)."
-      ]
-    },
-    {
-      "title": "capitals – avalanche",
-      "traffic": 200,
-      "trafficLabel": "200+",
-      "pubDate": "Sat, 12 Dec 2026 18:10:00 -0800",
-      "geo": "CA",
-      "newsItems": [
-        {
-          "title": "Capitals at Avalanche projected lineups",
-          "url": "https://www.nhl.com/news/washington-capitals-colorado-avalanche-game-preview-december-12-2026",
-          "source": "NHL.com"
-        },
-        {
-          "title": "Preview: A Mile High Ov-ation",
-          "url": "https://sports.yahoo.com/nhl/articles/preview-mile-high-ov-ation-195027783.html",
-          "source": "Yahoo Sports"
-        },
-        {
-          "title": "Capitals morning skate: Chychrun joins road trip, Carbery compares Hutson to Makar, and Avalanche remain without MacKinnon",
-          "url": "https://russianmachineneverbreaks.com/2026/12/12/capitals-morning-skate-chychrun-joins-road-trip-hutson-makar-avalanche-mackinnon/",
-          "source": "RMNB"
-        }
-      ],
-      "trademarkRisk": "high",
-      "podRelevance": 0,
-      "printable": false,
-      "reasons": [
-        "Coverage from nhl.com — league/studio/label IP very likely."
-      ]
-    },
-    {
-      "title": "dune 2",
-      "traffic": 200,
-      "trafficLabel": "200+",
-      "pubDate": "Sat, 12 Dec 2026 18:10:00 -0800",
-      "geo": "CA",
-      "newsItems": [
-        {
-          "title": "Dune: Part Three has a Zendaya problem",
-          "url": "https://www.cbc.ca/news/entertainment/dune-part-three-review-9.7454221",
-          "source": "CBC"
-        },
-        {
-          "title": "‘Dune: Part Three’ Sets An Unfortunate Rotten Tomatoes Review-Score Record",
-          "url": "https://www.forbes.com/sites/paultassi/2026/12/10/dune-part-three-sets-an-unfortunate-rotten-tomatoes-review-score-record/",
-          "source": "Forbes"
-        },
-        {
-          "title": "Dune: Part Three First Reviews: Epic in Scope, Visually Stunning, and Packed with Spectacular Action",
-          "url": "https://editorial.rottentomatoes.com/article/dune-part-three-first-reviews/",
-          "source": "Rotten Tomatoes"
-        }
-      ],
-      "trademarkRisk": "medium",
-      "podRelevance": 0.25,
-      "printable": false,
-      "reasons": [
-        "Contains \"score\" — commonly a protected mark or event name."
-      ]
-    },
-    {
-      "title": "emily blunt",
-      "traffic": 200,
-      "trafficLabel": "200+",
-      "pubDate": "Sat, 12 Dec 2026 18:10:00 -0800",
-      "geo": "CA",
-      "newsItems": [
-        {
-          "title": "John Krasinski Tells Wife Emily Blunt ‘You Are Magic’ as She Calls Him ‘My Angel’ While Accepting Award",
-          "url": "https://people.com/john-krasinski-praises-wife-emily-blunt-as-magic-while-presenting-her-with-award-12367783",
+          "title": "Prince Archie Earns Rugby Honor at His New School as Meghan Markle Reveals Princess Lilibet’s Talent",
+          "url": "https://people.com/prince-harry-inherited-prince-harry-love-rugby-princess-lilibet-fast-runner-12366903",
           "source": "People.com"
         },
         {
-          "title": "Emily Blunt gets the Kirk Douglas Award. John Krasinski brings the love letter.",
-          "url": "https://digg.com/entertainment/kz06w592",
-          "source": "Digg"
-        },
-        {
-          "title": "Emily Blunt Gave It a Little Mustard at the Santa Barbara Film Fest",
-          "url": "https://www.gofugyourself.com/emily-blunt-gave-it-a-little-mustard-at-the-santa-barbara-film-fest/",
-          "source": "Go Fug Yourself"
-        }
-      ],
-      "trademarkRisk": "medium",
-      "podRelevance": 0.25,
-      "printable": false,
-      "reasons": [
-        "Short proper-noun query — likely a person or brand (likeness/name rights)."
-      ]
-    },
-    {
-      "title": "robbie williams",
-      "traffic": 200,
-      "trafficLabel": "200+",
-      "pubDate": "Sat, 12 Dec 2026 18:00:00 -0800",
-      "geo": "CA",
-      "newsItems": [
-        {
-          "title": "Robbie Williams Opens Up About Autism and Mental Health",
-          "url": "https://cwibc.co.id/en/robbie-williams-autism-mental-health",
-          "source": "cwibc.co.id"
-        },
-        {
-          "title": "Robbie Williams Revisits Buenos Aires While Exploring Autism",
-          "url": "https://suaragarut.id/en/robbie-williams-autism-buenos-aires",
-          "source": "SuaraGarut.ID"
-        },
-        {
-          "title": "Nelson-raised dancer toured with Robbie Williams",
-          "url": "https://www.topsouthnow.co.nz/news/6b1871f42de48e000167f9f5",
-          "source": "Top South Now"
-        }
-      ],
-      "trademarkRisk": "medium",
-      "podRelevance": 0.25,
-      "printable": false,
-      "reasons": [
-        "Short proper-noun query — likely a person or brand (likeness/name rights)."
-      ]
-    },
-    {
-      "title": "iran news",
-      "traffic": 200,
-      "trafficLabel": "200+",
-      "pubDate": "Sat, 12 Dec 2026 18:00:00 -0800",
-      "geo": "AU",
-      "newsItems": [
-        {
-          "title": "Iran war live: Tehran says air defences rebuilt; Israel kills 9 in Gaza",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza",
-          "source": "Al Jazeera"
-        },
-        {
-          "title": "Iran’s Missile Production Reaches Strategic Level: IRGC General",
-          "url": "https://www.tasnimnews.ir/en/news/2026/12/06/3766244/iran-s-missile-production-reaches-strategic-level-irgc-general",
-          "source": "Tasnim"
-        },
-        {
-          "title": "Iranian Revolutionary Guard: Missile Stockpile Not Depleted, Production Rates Witness Significant Increase",
-          "url": "https://yaffaps.com/en/page-148692.html",
-          "source": "شبكة يافا الإخبارية"
-        }
-      ],
-      "trademarkRisk": "medium",
-      "podRelevance": 0,
-      "printable": false,
-      "reasons": [
-        "Short proper-noun query — likely a person or brand (likeness/name rights).",
-        "Mainstream news coverage — event-driven, not a durable merch niche.",
-        "Reads as news/current affairs (\"war\") rather than an aesthetic."
-      ]
-    },
-    {
-      "title": "jazz vs nuggets",
-      "traffic": 200,
-      "trafficLabel": "200+",
-      "pubDate": "Sat, 12 Dec 2026 17:50:00 -0800",
-      "geo": "AU",
-      "newsItems": [
-        {
-          "title": "Preview: Utah Jazz Look to Extend Winning Streak Against Nuggets",
-          "url": "https://www.nba.com/jazz/news/preview-utah-jazz-look-to-extend-winning-streak-against-nuggets",
-          "source": "NBA.com"
-        },
-        {
-          "title": "Denver Nuggets at Utah Jazz - NBA Game Summary - Dec 12, 2026",
-          "url": "https://www.usatoday.com/sports/nba/event/2026/3018860/summary/?itm_source=oembed&itm_medium=sports&itm_campaign=scoreboard&site=USAT&itm_content=NBA&tile=7",
-          "source": "USA Today"
-        },
-        {
-          "title": "Jazz Injury Report vs. Nuggets Has One Player Upgraded, Another Downgraded",
-          "url": "https://www.si.com/nba/jazz/onsi/jazz-injury-report-vs-nuggets-has-one-player-upgraded-another-downgraded",
-          "source": "Sports Illustrated"
-        }
-      ],
-      "trademarkRisk": "high",
-      "podRelevance": 0,
-      "printable": false,
-      "reasons": [
-        "Coverage from nba.com — league/studio/label IP very likely.",
-        "Mainstream news coverage — event-driven, not a durable merch niche."
-      ]
-    },
-    {
-      "title": "muammar gaddafi",
-      "traffic": 200,
-      "trafficLabel": "200+",
-      "pubDate": "Sat, 12 Dec 2026 17:50:00 -0800",
-      "geo": "AU",
-      "newsItems": [
-        {
-          "title": "Police investigate Andrew’s links to Muammar Gaddafi",
-          "url": "https://www.thetimes.com/uk/crime/article/andrew-former-prince-muammar-gaddafi-investigation-jrl530c7k",
-          "source": "The Times"
-        },
-        {
-          "title": "Defeating Terrorism and Unending Boko Haramism in Nigeria: State Policing or Muammar Gaddafi Option?",
-          "url": "https://www.thisdaylive.com/2026/12/13/defeating-terrorism-and-unending-boko-haramism-in-nigeria-state-policing-or-muammar-gaddafi-option/",
-          "source": "THISDAYLIVE"
-        },
-        {
-          "title": "Nigeria’s Fight Against Terrorism Will Be Won When Families Can Stay Home",
-          "url": "https://independent.ng/nigerias-fight-against-terrorism-will-be-won-when-families-can-stay-home/",
-          "source": "Independent Newspaper Nigeria"
-        }
-      ],
-      "trademarkRisk": "medium",
-      "podRelevance": 0.25,
-      "printable": false,
-      "reasons": [
-        "Short proper-noun query — likely a person or brand (likeness/name rights)."
-      ]
-    },
-    {
-      "title": "sydney swans",
-      "traffic": 200,
-      "trafficLabel": "200+",
-      "pubDate": "Sat, 12 Dec 2026 17:30:00 -0800",
-      "geo": "AU",
-      "newsItems": [
-        {
-          "title": "Stripper's NSFW party photos at heart of Sydney Swans' new legal fight",
-          "url": "https://www.dailymail.com/sport/afl/article-16355413/Sydney-Swans-strippers-civil-lawsuit-PTSD-living-fear-inside-story.html",
-          "source": "Daily Mail"
-        },
-        {
-          "title": "'Monitoring for months': Curveball in Swans' Pullman saga as lawyers unearth new footage",
-          "url": "https://www.foxsports.com.au/en-AU/news/australian-rules/fresh-twist-in-sydney-swans-pullman-hotel-saga-players-lawyers-challenging-claims/1dktcwqiwracv1hi0foi0pbv6v",
-          "source": "Fox Sports"
-        },
-        {
-          "title": "The driving force behind Thomas",
-          "url": "https://play.afl/zh-hans/node/4449",
-          "source": "Play AFL"
-        }
-      ],
-      "trademarkRisk": "medium",
-      "podRelevance": 0.25,
-      "printable": false,
-      "reasons": [
-        "Short proper-noun query — likely a person or brand (likeness/name rights)."
-      ]
-    },
-    {
-      "title": "manchester traffic",
-      "traffic": 100,
-      "trafficLabel": "100+",
-      "pubDate": "Sat, 12 Dec 2026 17:20:00 -0800",
-      "geo": "GB",
-      "newsItems": [
-        {
-          "title": "M60 crash RECAP after traffic stopped and long queues build",
-          "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/m60-crash-live-updates-traffic-35047287",
-          "source": "Manchester Evening News"
-        },
-        {
-          "title": "JUST IN | Drivers are being held on the motorway",
-          "url": "https://www.facebook.com/ManchesterEveningNews/posts/just-in-drivers-are-being-held-on-the-motorway/1692703242892034/",
-          "source": "Facebook"
-        },
-        {
-          "title": "Two-car crash near causes long delays for motorists on M60",
-          "url": "https://www.messengernewspapers.co.uk/news/26812973.two-car-crash-near-trafford-centre-causes-long-delays/",
-          "source": "Messenger Newspapers"
-        }
-      ],
-      "trademarkRisk": "medium",
-      "podRelevance": 0.1,
-      "printable": false,
-      "reasons": [
-        "Short proper-noun query — likely a person or brand (likeness/name rights).",
-        "Reads as news/current affairs (\"crash\") rather than an aesthetic."
-      ]
-    },
-    {
-      "title": "mls",
-      "traffic": 100,
-      "trafficLabel": "100+",
-      "pubDate": "Sat, 12 Dec 2026 17:10:00 -0800",
-      "geo": "GB",
-      "newsItems": [
-        {
-          "title": "Jack Harrison leads New England Revolution’s return to MLS Cup with 2-0 win over Charlotte",
-          "url": "https://www.theguardian.com/football/2026/dec/12/mls-playoffs-new-england-revolution-charlotte-fc-vancouver-whitecaps-st-louis",
-          "source": "The Guardian"
-        },
-        {
-          "title": "MLS Cup Playoffs: Ranking every potential final with first-time champion guaranteed",
-          "url": "https://www.cbssports.com/soccer/news/mls-cup-playoffs-ranking-every-potential-final-with-first-time-champion-guaranteed/",
-          "source": "CBS Sports"
-        },
-        {
-          "title": "New England vs Charlotte FC Live Stream – Kick-off Time, Line-ups & Live Score (MLS) | All Football",
-          "url": "https://m.dongqiudi.com/en/live/new-england-vs-charlotte-fc/50002006-50118791",
-          "source": "懂球帝"
-        }
-      ],
-      "trademarkRisk": "medium",
-      "podRelevance": 0.1,
-      "printable": false,
-      "reasons": [
-        "Contains \"vs\" — commonly a protected mark or event name.",
-        "Mainstream news coverage — event-driven, not a durable merch niche."
-      ]
-    },
-    {
-      "title": "edinburgh news",
-      "traffic": 100,
-      "trafficLabel": "100+",
-      "pubDate": "Sat, 12 Dec 2026 16:50:00 -0800",
-      "geo": "GB",
-      "newsItems": [
-        {
-          "title": "Edinburgh carer removed from register after 11-year campaign of neglect and theft",
-          "url": "https://www.edinburghnews.scotsman.com/news/courts/edinburgh-carer-banned-from-sector-after-11-years-of-extremely-serious-neglect-9501079",
-          "source": "Edinburgh News"
-        },
-        {
-          "title": "Vile carer who left disabled woman starving and suffering hallucinations is struck off",
-          "url": "https://www.dailyrecord.co.uk/news/scottish-news/vile-carer-who-left-disabled-37962607",
-          "source": "Daily Record"
-        },
-        {
-          "title": "Callous Edinburgh woman withheld food and medication from disabled local",
-          "url": "https://www.edinburghlive.co.uk/news/edinburgh-news/callous-edinburgh-woman-withheld-food-35035034",
-          "source": "Edinburgh Live"
-        }
-      ],
-      "trademarkRisk": "medium",
-      "podRelevance": 0.25,
-      "printable": false,
-      "reasons": [
-        "Short proper-noun query — likely a person or brand (likeness/name rights)."
-      ]
-    },
-    {
-      "title": "river plate",
-      "traffic": 100,
-      "trafficLabel": "100+",
-      "pubDate": "Sat, 12 Dec 2026 16:10:00 -0800",
-      "geo": "GB",
-      "newsItems": [
-        {
-          "title": "River vs. Rosario Central EN VIVO por la final del Torneo Clausura: ¡anulado el gol al Canalla!",
-          "url": "https://www.ole.com.ar/futbol-primera/river-vs-rosario-central-vivo-final-torneo-clausura-hora-ver-tv-online-formaciones_0_3vglJIVJWB.html",
-          "source": "Olé"
-        },
-        {
-          "title": "Las dos atajadas de Beltrán y la definición de Thiago Almada que le aseguraron el título a River en los penales",
-          "url": "https://es-us.noticias.yahoo.com/deportes/atajadas-beltr%C3%A1n-definici%C3%B3n-thiago-almada-015551681.html",
-          "source": "Yahoo"
-        },
-        {
-          "title": "Santiago Beltrán se tomó revancha en los penales tras la eliminación de River en la Copa Sudamericana",
-          "url": "https://www.tycsports.com/river-plate/santiago-beltran-se-tomo-revancha-penales-eliminacion-river-copa-sudamericana-id775151.html",
-          "source": "TyC Sports"
-        }
-      ],
-      "trademarkRisk": "medium",
-      "podRelevance": 0.25,
-      "printable": false,
-      "reasons": [
-        "Contains \"vs\" — commonly a protected mark or event name."
-      ]
-    },
-    {
-      "title": "mr irrelevant",
-      "traffic": 100,
-      "trafficLabel": "100+",
-      "pubDate": "Sat, 12 Dec 2026 18:20:00 -0800",
-      "geo": "CA",
-      "newsItems": [
-        {
-          "title": "David Corenswet on Playing Superman Amid Changes at DC Studios",
-          "url": "https://www.vanityfair.com/story/mr-irrelevant-jonathan-levine-david-corenswet-isabel-may-michael-shannon-screening-room",
-          "source": "Vanity Fair"
-        },
-        {
-          "title": "Skydance, NFL out to show why ‘Mr. Irrelevant’ matters",
-          "url": "https://www.sportsbusinessjournal.com/Articles/2026/12/07/skydance-nfl-out-to-show-why-mr-irrelevant-matters/",
-          "source": "Sports Business Journal"
-        },
-        {
-          "title": "NY Premiere of \"Mr. Irrelevant\"",
-          "url": "https://www.bdtonline.com/news/nation_world/ny-premiere-of-mr-irrelevant/image_0cd810ea-5f42-5341-9e2f-d525605cee8e.html",
-          "source": "Bluefield Daily Telegraph"
-        }
-      ],
-      "trademarkRisk": "medium",
-      "podRelevance": 0.25,
-      "printable": false,
-      "reasons": [
-        "Contains \"premiere\" — commonly a protected mark or event name."
-      ]
-    },
-    {
-      "title": "practical magic",
-      "traffic": 100,
-      "trafficLabel": "100+",
-      "pubDate": "Sat, 12 Dec 2026 18:20:00 -0800",
-      "geo": "CA",
-      "newsItems": [
-        {
-          "title": "Stream It Or Skip It: ‘Practical Magic 2’ on HBO Max, reuniting Sandra Bullock and Nicole Kidman",
-          "url": "https://decider.com/2026/12/11/practical-magic-2-hbo-max-review/",
-          "source": "Decider"
-        },
-        {
-          "title": "‘Practical Magic 2′ Hits $30M In Home Entertainment Revenue; Franchise Leads Warner Bros’ Roster In 2026",
-          "url": "https://deadline.com/2026/12/practical-magic-2-home-entertainment-revenue-warner-bros-1237242535/",
-          "source": "Deadline"
-        },
-        {
-          "title": "Grab Your Midnight Margaritas (Recipe): ‘Practical Magic 2’ is Streaming Now",
-          "url": "https://horrorfuel.com/2026/12/12/grab-your-midnight-margaritas-recipe-practical-magic-2-is-streaming-now/",
-          "source": "Horror Fuel"
-        }
-      ],
-      "trademarkRisk": "medium",
-      "podRelevance": 0.25,
-      "printable": false,
-      "reasons": [
-        "Short proper-noun query — likely a person or brand (likeness/name rights)."
-      ]
-    },
-    {
-      "title": "appletv",
-      "traffic": 100,
-      "trafficLabel": "100+",
-      "pubDate": "Sat, 12 Dec 2026 18:00:00 -0800",
-      "geo": "CA",
-      "newsItems": [
-        {
-          "title": "Is the new Apple TV 4K worth the upgrade?",
-          "url": "https://www.geekingout.ca/apple-tv-4k-review-small-upgrades-save-your-sanity",
-          "source": "https://www.geekingout.ca/"
-        },
-        {
-          "title": "Roku is cheaper, but one Apple TV 4K feature won me over",
-          "url": "https://www.makeuseof.com/roku-is-cheaper-but-one-apple-tv-4k-feature-won-me-over/",
-          "source": "MakeUseOf"
-        },
-        {
-          "title": "I gave up my Fire TV Stick for an Apple TV 4K, and I can't go back",
-          "url": "https://www.pocket-lint.com/i-gave-up-my-fire-tv-stick-for-an-apple-tv-4k-and-i-cant-go-back/",
-          "source": "Pocket-lint"
-        }
-      ],
-      "trademarkRisk": "medium",
-      "podRelevance": 0.25,
-      "printable": false,
-      "reasons": [
-        "Short proper-noun query — likely a person or brand (likeness/name rights)."
-      ]
-    },
-    {
-      "title": "james cameron quitte disney",
-      "traffic": 100,
-      "trafficLabel": "100+",
-      "pubDate": "Sat, 12 Dec 2026 18:00:00 -0800",
-      "geo": "CA",
-      "newsItems": [
-        {
-          "title": "Avatar 4 : James Cameron se veut rassurant malgré son deal chez Paramount",
-          "url": "https://www.premiere.fr/Cinema/News-Cinema/Avatar-4-James-Cameron-se-veut-rassurant-malgre-son-deal-chez-Paramount",
-          "source": "Première"
-        },
-        {
-          "title": "« Ce qu'ils projettent de faire est sans précédent de mon vivant, et je veux y participer » : James Cameron signe avec Skydance et annonce deux films à gros budget",
-          "url": "https://www.lesechos.fr/tech-medias/medias/ce-quils-projettent-de-faire-est-sans-precedent-de-mon-vivant-et-je-veux-y-participer-james-cameron-signe-avec-skydance-et-annonce-deux-films-a-gros-budget-2267559",
-          "source": "Les Echos"
-        },
-        {
-          "title": "L’action Skydance est en tendance vendredi : que se passe-t-il avec le partenariat de James Cameron",
-          "url": "https://fr.benzinga.com/latest-news/laction-skydance-est-en-tendance-vendredi-que-se-passe-t-il-avec-le-partenariat-de-james-cameron/",
-          "source": "Benzinga France"
+          "title": "Meghan says Prince Archie loves to play rugby as she joins Harry on public visit",
+          "url": "https://www.itv.com/news/2026-12-11/meghan-says-prince-archie-loves-to-play-rugby-as-she-joins-harry-on-public-visit",
+          "source": "ITVX"
         }
       ],
       "trademarkRisk": "low",
@@ -1203,26 +743,88 @@
       "reasons": []
     },
     {
-      "title": "country",
-      "traffic": 100,
-      "trafficLabel": "100+",
-      "pubDate": "Sat, 12 Dec 2026 17:20:00 -0800",
-      "geo": "AU",
+      "title": "ben gvir",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Sun, 13 Dec 2026 15:20:00 -0800",
+      "geo": "GB",
       "newsItems": [
         {
-          "title": "Ranked: The World’s Safest Countries to Visit in 2027",
-          "url": "https://www.visualcapitalist.com/ranked-the-worlds-safest-countries-to-visit-in-2027/",
-          "source": "Visual Capitalist"
+          "title": "Benjamin Netanyahu endorses violent, racist Israeli anti-government protest",
+          "url": "https://www.theguardian.com/world/2026/dec/13/violence-chants-of-death-to-arabs-israeli-anti-government-protest",
+          "source": "The Guardian"
         },
         {
-          "title": "Ranked: The World’s Safest Countries to Visit in 2027",
-          "url": "https://travel.yahoo.com/guides/italy/rome/articles/ranked-world-safest-countries-visit-110534555.html",
-          "source": "Yahoo"
+          "title": "Israel’s new government seals the exclusion of Palestinian citizens",
+          "url": "https://www.aljazeera.com/opinions/2026/12/13/israels-new-government-seals-the-exclusion-of-palestinian-citizens",
+          "source": "Al Jazeera"
         },
         {
-          "title": "Push for birthing on country access in all Australian hospitals under new roadmap",
-          "url": "https://www.abc.net.au/news/2026-12-13/new-roadmap-calls-for-birthing-on-country-model-indigenous-women/107422074",
-          "source": "ABC News & Headlines – Australian Broadcasting Corporation"
+          "title": "Trump to meet Israel's Eisenkot at Mar-a-Lago as he weighs Iran strikes",
+          "url": "https://www.axios.com/2026/12/13/trump-eisenkot-israel-mar-a-lago-iran",
+          "source": "Axios"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.1,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights).",
+        "Mainstream news coverage — event-driven, not a durable merch niche."
+      ]
+    },
+    {
+      "title": "abbas araghchi",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Sun, 13 Dec 2026 18:00:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "Araghchi visits Libya, Niger: Why is Iran courting Tripoli and the Sahel?",
+          "url": "https://www.aljazeera.com/news/2026/12/13/araghchi-visits-libya-niger-why-is-iran-courting-tripoli-and-the-sahel",
+          "source": "Al Jazeera"
+        },
+        {
+          "title": "Iran’s foreign minister arrives in Libya for first visit in 15 years",
+          "url": "https://www.timesofisrael.com/liveblog_entry/irans-foreign-minister-arrives-in-libya-for-first-visit-in-15-years/",
+          "source": "The Times of Israel"
+        },
+        {
+          "title": "Araqchi Arrives in Libya as Part of Tour of Africa",
+          "url": "https://www.tasnimnews.ir/en/news/2026/12/13/3771298/araqchi-arrives-in-libya-as-part-of-tour-of-africa",
+          "source": "Tasnim"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.1,
+      "printable": false,
+      "reasons": [
+        "Contains \"tour\" — commonly a protected mark or event name.",
+        "Mainstream news coverage — event-driven, not a durable merch niche."
+      ]
+    },
+    {
+      "title": "claudie mercier",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Sun, 13 Dec 2026 18:00:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "Claudie Mercier hospitalisée d'urgence et voici pourquoi",
+          "url": "https://www.billie.ca/Claudie-Mercier-hospitalisee-pour-une-infection-a-la-jambe",
+          "source": "billie"
+        },
+        {
+          "title": "Claudie Mercier hospitalisée: Problème de santé et prise de conscience",
+          "url": "https://hollywoodpq.com/claudie-mercier-hospitalisee-probleme-de-sante-et-prise-de-conscience/",
+          "source": "Hollywood PQ"
+        },
+        {
+          "title": "Claudie Mercier explique pourquoi elle est présentement hospitalisée",
+          "url": "https://www.petitpetitgamin.com/2026/12/13/claudie-mercier-explique-pourquoi-elle-est-presentement-hospitalisee/",
+          "source": "Petit Petit Gamin"
         }
       ],
       "trademarkRisk": "medium",
@@ -1233,11 +835,41 @@
       ]
     },
     {
-      "title": "super2 series",
-      "traffic": 100,
-      "trafficLabel": "100+",
-      "pubDate": "Sat, 12 Dec 2026 17:00:00 -0800",
-      "geo": "AU",
+      "title": "погода завтра",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Sun, 13 Dec 2026 18:00:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "Прогноз погоды в Азербайджане на 13.12.2026 - Видео",
+          "url": "https://oxu.az/ru/obshestvo/prognoz-pogody-v-azerbajdzhane-na-13-12-2026",
+          "source": "Oxu.Az"
+        },
+        {
+          "title": "Прогноз погоды на завтра в Азербайджане",
+          "url": "https://azertag.az/ru/xeber/prognoz_pogody_na_zavtra_v_azerbaidzhane-4549905",
+          "source": "Azərtac"
+        },
+        {
+          "title": "В понедельник в Баку 11 градусов тепла, северо-западный ветер",
+          "url": "https://caliber.az/post/v-ponedelnik-v-baku-13-gradusov-tepla-severo-zapadnyj-veter",
+          "source": "Caliber.Az"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "الطقس غدًا",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Sun, 13 Dec 2026 18:00:00 -0800",
+      "geo": "CA",
       "newsItems": [],
       "trademarkRisk": "medium",
       "podRelevance": 0.25,
@@ -1245,36 +877,369 @@
       "reasons": [
         "Short proper-noun query — likely a person or brand (likeness/name rights)."
       ]
+    },
+    {
+      "title": "israel",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Sun, 13 Dec 2026 18:00:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "Benjamin Netanyahu endorses violent, racist Israeli anti-government protest",
+          "url": "https://www.theguardian.com/world/2026/dec/13/violence-chants-of-death-to-arabs-israeli-anti-government-protest",
+          "source": "The Guardian"
+        },
+        {
+          "title": "Israeli police blast water cannon at protesters blocking Tel Aviv highway",
+          "url": "https://www.smh.com.au/world/israeli-police-blast-water-cannon-at-protesters-blocking-tel-aviv-highway-20261214-p61m9v.html",
+          "source": "SMH.com.au"
+        },
+        {
+          "title": "Watch: What does Israel's new leader mean for the US and Trump?",
+          "url": "https://www.bbc.com/news/videos/cmy86enw85g2o",
+          "source": "BBC"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.1,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights).",
+        "Mainstream news coverage — event-driven, not a durable merch niche."
+      ]
+    },
+    {
+      "title": "alexander volkanovski",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Sun, 13 Dec 2026 17:10:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "Alexander Volkanovski Details UFC 333 Scale Error and Team Challenges",
+          "url": "https://gadget.qoo10.co.id/en/news/alexander-volkanovski-ufc-333-scale-error-team-challenges/",
+          "source": "gadget.qoo10.co.id"
+        },
+        {
+          "title": "Volkanovski Reveals UFC 333 Weight Scale Error in Abu Dhabi",
+          "url": "https://cwibc.co.id/en/volkanovski-ufc-333-weight-scale-error",
+          "source": "cwibc.co.id"
+        },
+        {
+          "title": "Volkanovski Reveals Faulty Scale Before UFC 333 Title Defense",
+          "url": "https://www.limapagi.id/en/volkanovski-faulty-scale-ufc-333",
+          "source": "Limapagi"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Contains \"ufc\" — commonly a protected mark or event name."
+      ]
+    },
+    {
+      "title": "wes maas maas group buyout",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Sun, 13 Dec 2026 17:10:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "Maas Group founder Wes Maas makes $1.4b bid for his own company",
+          "url": "https://www.afr.com/companies/infrastructure/maas-group-founder-wes-maas-makes-1-4b-bid-for-his-own-company-20261214-p61m7p",
+          "source": "AFR"
+        },
+        {
+          "title": "Maas Group Holdings Receives $4.25 Per Share Takeover Proposal from CEO-Linked Entity",
+          "url": "https://kalkine.com.au/news/announcements/maas-group-holdings-receives-425-per-share-takeover-proposal-from-ceo-linked-entity",
+          "source": "Kalkine"
+        },
+        {
+          "title": "Wes Maas makes $1.4b bid for his own firm; OpenAI says criminals using Chinese models are behind hacks; $1.8m home sold via AI for $900 fee",
+          "url": "https://www.afr.com/markets/equity-markets/wes-maas-makes-1-4b-bid-for-his-own-firm-openai-says-criminals-using-chinese-models-are-behind-hacks-1-8m-home-sold-via-ai-for-900-fee-20261214-p61m9r",
+          "source": "AFR"
+        }
+      ],
+      "trademarkRisk": "low",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": []
+    },
+    {
+      "title": "h",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Sun, 13 Dec 2026 18:00:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "JD Vance Has a Warning for America’s CEOs: Share the Wealth or Risk Socialism",
+          "url": "https://time.com/article/2026/12/13/jd-vance-has-a-warning-for-america-s-ceos-share-the-wealth-or-risk-socialism/",
+          "source": "Time Magazine"
+        },
+        {
+          "title": "Vance tells Fortune 100 CEOs that Trump ‘won the argument’ on immigration",
+          "url": "https://apnews.com/article/jd-vance-speech-trump-immigration-ceos-33e62d28f3abcb438ffad6bd223927f9",
+          "source": "AP News"
+        },
+        {
+          "title": "JD Vance warns CEOs that growing economic inequality will lead to US socialism",
+          "url": "https://www.theguardian.com/us-news/2026/dec/12/jd-vance-ai-worker-benefits",
+          "source": "The Guardian"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.1,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights).",
+        "Mainstream news coverage — event-driven, not a durable merch niche."
+      ]
+    },
+    {
+      "title": "clavicular",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Sun, 13 Dec 2026 15:50:00 -0800",
+      "geo": "GB",
+      "newsItems": [],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "claudia schiffer",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Sun, 13 Dec 2026 15:20:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "Family-Reunion in Paris! Für Tochter Deva: Vincent Cassel und Monica Bellucci strahlen bei Premierenfeier",
+          "url": "https://www.gala.de/beauty-fashion/fashion/fuer-tochter-deva--vincent-cassel-und-monica-bellucci-strahlen-bei-premierenfeier_23033836-20830138.html",
+          "source": "GALA.de"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "cruz azul",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Sun, 13 Dec 2026 18:10:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "Cruz Azul vs. Chivas Guadalajara prediction, where to watch, live stream: Liga MX prediction, odds, lineups",
+          "url": "https://www.cbssports.com/soccer/news/cruz-azul-vs-chivas-guadalajara-prediction-where-to-watch-live-stream-liga-mx-prediction-odds-lineups/",
+          "source": "CBS Sports"
+        },
+        {
+          "title": "Licensable picture: Liga MX - Final - Second Leg - Guadalajara v Cruz Azul",
+          "url": "https://www.reutersconnect.com/item/liga-mx-final-second-leg-guadalajara-v-cruz-azul/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0UwM1FFNlM",
+          "source": "Reuters Connect"
+        },
+        {
+          "title": "We’ll give our all to win the final 90 and be champions - Gabriel Milito",
+          "url": "https://sports.yahoo.com/soccer/articles/ll-win-final-90-champions-064100518.html",
+          "source": "Yahoo Sports"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Contains \"vs\" — commonly a protected mark or event name."
+      ]
+    },
+    {
+      "title": "justin sackett",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Sun, 13 Dec 2026 18:00:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "29-Year-Old Climber Dies in Fall While Traversing ‘Mountains He Knew Well,’ Family Says",
+          "url": "https://people.com/29-year-old-climber-dies-in-fall-while-traversing-mountains-he-knew-well-family-says-12369040",
+          "source": "People.com"
+        },
+        {
+          "title": "'Unlike anyone I've ever met': Friend remembers climbing guide Justin Sackett after deadly fall",
+          "url": "https://www.king5.com/article/news/community/friend-remembers-snoqualmie-guide-killed-in-fall-justin-sackett/281-ccfa6e3e-7f8e-4cc3-946b-ea529a36ece8",
+          "source": "king5.com"
+        },
+        {
+          "title": "Guide Justin Sackett Dies in U.S. Climbing Accident",
+          "url": "https://explorersweb.com/everest-guide-justin-sackett-dies-in-u-s-climbing-accident/",
+          "source": "Explorersweb »"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "american airlines boeing 737",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Sun, 13 Dec 2026 18:00:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "\"Stop, Stop\": American Airlines Boeing 737 Aborts O'Hare Takeoff With Vehicles On Runway",
+          "url": "https://simpleflying.com/american-airlines-boeing-737-aborted-takeoff-chicago-ohare-vehicles-runway/",
+          "source": "Simple Flying"
+        },
+        {
+          "title": "American Airlines Aborts Boeing 737 Takeoff at O'Hare",
+          "url": "https://www.limapagi.id/en/american-airlines-aborts-boeing-takeoff",
+          "source": "Limapagi"
+        },
+        {
+          "title": "American Airlines Boeing 737 Aborts O'Hare Takeoff Over Runway Vehicles",
+          "url": "https://demokratis.co.id/en/american-airlines-aborts-737-takeoff",
+          "source": "Demokratis.co.id"
+        }
+      ],
+      "trademarkRisk": "low",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": []
+    },
+    {
+      "title": "justin timberlake docuseries",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Sun, 13 Dec 2026 18:00:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "Will we ever really know what happened between Justin Timberlake and Britney Spears?",
+          "url": "https://www.theguardian.com/culture/2026/dec/12/justin-timberlake-documentary-britney-spears",
+          "source": "The Guardian"
+        },
+        {
+          "title": "Britney Spears Seemingly Responds to Justin Timberlake’s ‘Cry Me a River’ Documentary Comments",
+          "url": "https://www.billboard.com/music/music-news/britney-spears-responds-justin-timberlake-documentary-1236404373/",
+          "source": "Billboard"
+        },
+        {
+          "title": "Britney Spears Is Standing by Her Version of Events",
+          "url": "https://www.vulture.com/article/britney-spears-response-timberlake.html",
+          "source": "Vulture"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.1,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights).",
+        "Mainstream news coverage — event-driven, not a durable merch niche."
+      ]
+    },
+    {
+      "title": "tobias harris",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Sun, 13 Dec 2026 18:00:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "Sources: Veteran F Tobias Harris set to make season debut for depleted Spurs",
+          "url": "https://www.espn.com.au/nba/story/_/id/50765129/tobias-harris-set-make-season-debut-depleted-spurs",
+          "source": "ESPN"
+        },
+        {
+          "title": "Spurs’ Tobias Harris Expected To Make Season Debut Sunday",
+          "url": "https://www.hoopsrumors.com/2026/12/spurs-tobias-harris-expected-to-make-season-debut-sunday.html",
+          "source": "Hoops Rumors"
+        },
+        {
+          "title": "Spurs Receive Encouraging Update After NBA Cup Final Disappointment",
+          "url": "https://sports.yahoo.com/nba/articles/spurs-receive-encouraging-nba-cup-033017828.html",
+          "source": "Yahoo Sports"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Contains \"season\" — commonly a protected mark or event name."
+      ]
+    },
+    {
+      "title": "josh giddey",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Sun, 13 Dec 2026 17:30:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "Bulls 115-107 Rockets (14 Dec, 2026) Game Recap",
+          "url": "https://www.espn.com.au/nba/recap/_/gameId/401910101",
+          "source": "ESPN"
+        },
+        {
+          "title": "Bennedict Mathurin (foot) downgraded to out Sunday",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-13/bennedict-mathurin-foot-downgraded-to-out-sunday",
+          "source": "NBC Sports"
+        },
+        {
+          "title": "Matas Buzelis elevates for the big-time swat",
+          "url": "https://www.espn.com/video/clip/_/id/50776055/matas-buzelis-elevates-big-swat",
+          "source": "ESPN"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Coverage from espn.com — league/studio/label IP very likely."
+      ]
     }
   ],
   "youtube": [],
   "printfulBestsellers": [],
   "etsyNiches": [],
   "drawBrief": {
-    "generatedFor": "2026-12-13",
+    "generatedFor": "2026-12-14",
     "basis": "model-inferred",
     "disclaimer": "Model-inferred design direction, not demand data. Evergreen niches lead; trending searches only modulate them, because daily trending topics are mostly news and sport and rarely make sellable (or legally safe) merch.",
     "lead": {
-      "niche": "Cosy reading",
+      "niche": "Cottagecore botanical",
       "motifs": [
-        "cat on a book stack",
-        "tea and paperback",
-        "library window light"
+        "pressed flowers",
+        "mushroom clusters",
+        "hand-lettered herbs"
       ],
       "suggestedProducts": [
-        "mug",
+        "graphic tee",
         "tote bag",
-        "graphic tee"
+        "poster"
       ],
-      "why": "Seasonally weighted for 2026-12.",
+      "why": "Evergreen rotation.",
       "market": null
     },
     "support": {
-      "niche": "Celestial / tarot",
+      "niche": "Outdoors / van life",
       "motifs": [
-        "moon phases",
-        "hand-drawn tarot suit",
-        "constellation map"
+        "retro park badge",
+        "mountain line art",
+        "camper silhouette"
       ],
       "market": null
     },
