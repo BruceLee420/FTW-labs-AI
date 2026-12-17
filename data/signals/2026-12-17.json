@@ -1,0 +1,1313 @@
+{
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-17T17:05:18.033Z",
+  "sources": [
+    {
+      "id": "google_trends_rss:US",
+      "status": "ok",
+      "count": 10,
+      "license": "public_first_party_feed",
+      "confidence": "medium"
+    },
+    {
+      "id": "google_trends_rss:GB",
+      "status": "ok",
+      "count": 10,
+      "license": "public_first_party_feed",
+      "confidence": "medium"
+    },
+    {
+      "id": "google_trends_rss:CA",
+      "status": "ok",
+      "count": 10,
+      "license": "public_first_party_feed",
+      "confidence": "medium"
+    },
+    {
+      "id": "google_trends_rss:AU",
+      "status": "ok",
+      "count": 10,
+      "license": "public_first_party_feed",
+      "confidence": "medium"
+    },
+    {
+      "id": "youtube_data_api",
+      "status": "not_configured",
+      "note": "Set YOUTUBE_API_KEY to enable."
+    },
+    {
+      "id": "printful_catalog_bestsellers",
+      "status": "not_configured",
+      "note": "Set PRINTFUL_TOKEN to enable."
+    },
+    {
+      "id": "etsy_open_api_v3",
+      "status": "not_configured",
+      "note": "Set ETSY_API_KEY as 'keystring:sharedsecret'."
+    }
+  ],
+  "errors": [],
+  "counts": {
+    "trends": 40,
+    "trendsPrintable": 0,
+    "youtube": 0,
+    "printfulBestsellers": 0,
+    "etsyNiches": 0
+  },
+  "trends": [
+    {
+      "title": "supreme",
+      "traffic": 5000,
+      "trafficLabel": "5000+",
+      "pubDate": "Thu, 17 Dec 2026 07:50:00 -0800",
+      "geo": "US",
+      "newsItems": [
+        {
+          "title": "Justices to Hear Appeal of Verdict Against Trump for Defaming E. Jean Carroll",
+          "url": "https://www.nytimes.com/2026/12/16/us/politics/supreme-court-e-jean-carroll-trump.html",
+          "source": "The New York Times"
+        },
+        {
+          "title": "Supreme Court to hear Trump's appeal of E. Jean Carroll defamation verdict",
+          "url": "https://www.npr.org/2026/12/16/nx-s1-6081351/e-jean-carroll-trump-defamation-supreme-court",
+          "source": "NPR"
+        },
+        {
+          "title": "Court agrees to decide whether federal government may take President Trump’s place in E. Jean Carroll suit",
+          "url": "https://www.scotusblog.com/2026/12/court-agrees-to-decide-whether-federal-government-may-take-president-trumps-place-in-and-dispose/",
+          "source": "SCOTUSblog"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights).",
+        "Mainstream news coverage — event-driven, not a durable merch niche.",
+        "Reads as news/current affairs (\"court\") rather than an aesthetic."
+      ]
+    },
+    {
+      "title": "estados unidos",
+      "traffic": 2000,
+      "trafficLabel": "2000+",
+      "pubDate": "Thu, 17 Dec 2026 08:10:00 -0800",
+      "geo": "US",
+      "newsItems": [
+        {
+          "title": "La economía de Cuba ya empezó a ser dominada por EE. UU.",
+          "url": "https://www.nytimes.com/es/2026/12/16/espanol/america-latina/cuba-estados-unidos-economia.html",
+          "source": "The New York Times"
+        },
+        {
+          "title": "Afirman que Estados Unidos ha comenzado a tomar el control sobre partes vitales de la economía de Cuba",
+          "url": "https://www.clarin.com/mundo/afirman-estados-unidos-comenzado-tomar-control-partes-vitales-economia-cuba_0_xmfoV4Psam.html",
+          "source": "Clarin.com"
+        },
+        {
+          "title": "USA Today informa que el Gobierno de Trump presionó a Cuba para que renunciara al control de sus industrias estatales",
+          "url": "https://www.democracynow.org/es/2026/12/16/titulares/usa_today_report_trump_admin_pressed_cuba_to_relinquish_control_over_state_owned_industries",
+          "source": "Democracy Now!"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.1,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights).",
+        "Mainstream news coverage — event-driven, not a durable merch niche."
+      ]
+    },
+    {
+      "title": "clay higgins",
+      "traffic": 2000,
+      "trafficLabel": "2000+",
+      "pubDate": "Thu, 17 Dec 2026 07:40:00 -0800",
+      "geo": "US",
+      "newsItems": [
+        {
+          "title": "Trump says he’d ‘rather not focus on’ Epstein files as he reviews bill seeking their release",
+          "url": "https://www.theguardian.com/us-news/2026/dec/04/trump-bill-epstein-files",
+          "source": "The Guardian"
+        },
+        {
+          "title": "Trump says will look at Epstein bill, warns of 'very tricky territory'",
+          "url": "https://www.reuters.com/world/us/trump-says-will-look-epstein-bill-has-not-come-his-desk-yet-2026-12-04/",
+          "source": "Reuters"
+        },
+        {
+          "title": "Trump offers first comments on Epstein files bill since it passed House, Senate",
+          "url": "https://thehill.com/homenews/administration/6259254-trump-comments-epstein-transparency-act/",
+          "source": "The Hill"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights).",
+        "Mainstream news coverage — event-driven, not a durable merch niche.",
+        "Reads as news/current affairs (\"senate\") rather than an aesthetic."
+      ]
+    },
+    {
+      "title": "senator britt",
+      "traffic": 1000,
+      "trafficLabel": "1000+",
+      "pubDate": "Thu, 17 Dec 2026 08:00:00 -0800",
+      "geo": "US",
+      "newsItems": [
+        {
+          "title": "Richard Shelby on Katie Britt presidential speculation: ‘She’s got a lot to offer’",
+          "url": "https://www.al.com/life/2026/12/richard-shelby-on-katie-britt-presidential-speculation-shes-got-a-lot-to-offer.html",
+          "source": "AL.com"
+        },
+        {
+          "title": "Top Financial Regulators Testify on Oversight of U.S. Financial System",
+          "url": "https://www.c-span.org/event/senate-committee/top-financial-regulators-testify-on-oversight-of-us-financial-system/450444",
+          "source": "C-SPAN"
+        },
+        {
+          "title": "Senate Banking Committee hears from top financial regulators",
+          "url": "https://thehill.com/homenews/senate/6281128-watch-live-senate-banking-committee-hears-from-top-financial-regulators/",
+          "source": "The Hill"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.1,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights).",
+        "Reads as news/current affairs (\"senate\") rather than an aesthetic."
+      ]
+    },
+    {
+      "title": "the chase mark labbett",
+      "traffic": 1000,
+      "trafficLabel": "1000+",
+      "pubDate": "Thu, 17 Dec 2026 08:30:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "The Chase star Mark Labbett taken to hospital before Christmas panto",
+          "url": "https://www.bbc.co.uk/news/articles/c84gnwg5nzgxo",
+          "source": "BBC"
+        },
+        {
+          "title": "The Chase’s Anne Hegerty shares health update after Mark Labbett rushed to intensive care",
+          "url": "https://www.independent.co.uk/arts-entertainment/tv/news/mark-labbett-the-chase-hospital-anne-hegerty-b3104366.html",
+          "source": "The Independent"
+        },
+        {
+          "title": "Anne Hegerty gives major Mark Labbett intensive care update as star 'anaesthetised'",
+          "url": "https://www.express.co.uk/celebrity-news/2274621/mark-labbett-hospital-anne-hegerty-update",
+          "source": "Daily Express"
+        }
+      ],
+      "trademarkRisk": "low",
+      "podRelevance": 0.1,
+      "printable": false,
+      "reasons": [
+        "Mainstream news coverage — event-driven, not a durable merch niche."
+      ]
+    },
+    {
+      "title": "climbing",
+      "traffic": 1000,
+      "trafficLabel": "1000+",
+      "pubDate": "Thu, 17 Dec 2026 04:20:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "Boy plunges up to 10 metres from indoor climbing centre wall",
+          "url": "https://www.theage.com.au/national/boy-plunges-up-to-10-metres-from-indoor-climbing-centre-wall-20261217-p61net.html",
+          "source": "The Age"
+        },
+        {
+          "title": "Watch A Current Affair - Season 2026 - Boy survives terrifying indoor climbing wall fall",
+          "url": "https://www.9now.com.au/a-current-affair/season-2026/clip-cmxranqah000b0gqs0jio058f",
+          "source": "9Now"
+        },
+        {
+          "title": "Moment nine-year-old plunges up to 10m from indoor climbing centre wall",
+          "url": "https://www.nine.com.au/australia-news/a-current-affair/moment-nine-year-old-plunges-up-to-10m-from-indoor-climbing-centre-wall-20261217-p61nej.html",
+          "source": "Nine.com.au"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Contains \"season\" — commonly a protected mark or event name."
+      ]
+    },
+    {
+      "title": "senator moreno",
+      "traffic": 500,
+      "trafficLabel": "500+",
+      "pubDate": "Thu, 17 Dec 2026 08:50:00 -0800",
+      "geo": "US",
+      "newsItems": [
+        {
+          "title": "Sen. Moreno demands answers from Norfolk Southern: I-Team",
+          "url": "https://fox8.com/news/sen-moreno-demands-answers-from-norfolk-southern-i-team/",
+          "source": "FOX 8 News"
+        },
+        {
+          "title": "Moreno Demands Norfolk Southern Restore Quality Service for Ohio Business",
+          "url": "https://www.moreno.senate.gov/newsroom/press-releases/moreno-demands-norfolk-southern-restore-quality-service-for-ohio-business/",
+          "source": "U.S. Senate (.gov)"
+        },
+        {
+          "title": "Commentary: Why is Sherrod Brown extending bipartisan courtesy while Moreno flaunts childish partisan trolling?",
+          "url": "https://www.yahoo.com/news/politics/articles/commentary-why-sherrod-brown-extending-083059975.html",
+          "source": "Yahoo"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "south park",
+      "traffic": 500,
+      "trafficLabel": "500+",
+      "pubDate": "Thu, 17 Dec 2026 08:50:00 -0800",
+      "geo": "US",
+      "newsItems": [
+        {
+          "title": "‘South Park’ Creators Troll Trump With A Super Intelligent Name Change",
+          "url": "https://www.huffpost.com/entry/south-park-creators-troll-trump-with-a-superintelligent-name-change_n_6b23c0a1e4b0f4f0202dd7f9",
+          "source": "HuffPost"
+        },
+        {
+          "title": "‘South Park’ Season 30 Sets 10 Episodes for 2027; Creators Drop ‘South America’ Title Change to ‘Help Skydance’s Push for $6 Billion in Post-Merger Savings’",
+          "url": "https://variety.com/2026/tv/news/south-park-season-30-2027-south-america-title-change-1236976657/",
+          "source": "Variety"
+        },
+        {
+          "title": "'South Park' Lays Off 'America' to Help Skydance Save Money",
+          "url": "https://www.awn.com/news/south-park-lays-america-help-skydance-save-money",
+          "source": "Animation World Network"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Contains \"season\" — commonly a protected mark or event name."
+      ]
+    },
+    {
+      "title": "senator kim",
+      "traffic": 500,
+      "trafficLabel": "500+",
+      "pubDate": "Thu, 17 Dec 2026 08:10:00 -0800",
+      "geo": "US",
+      "newsItems": [
+        {
+          "title": "Trahan unveils new draft of AI safety bill - Live Updates",
+          "url": "https://www.politico.com/live-updates/2026/12/16/congress/trahan-unveils-new-draft-of-ai-safety-bill-01214864",
+          "source": "Politico"
+        },
+        {
+          "title": "Sen. Mark Kelly introduces sweeping AI safeguards as he sees potential for ‘serious harm’",
+          "url": "https://www.nbcnews.com/politics/congress/sen-mark-kelly-introduces-sweeping-ai-safeguards-rcna614742",
+          "source": "NBC News"
+        },
+        {
+          "title": "Exclusive / Bipartisan proposal could block AI models",
+          "url": "https://www.semafor.com/article/12/14/2026/bipartisan-proposal-could-block-ai-models",
+          "source": "Semafor"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.1,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights).",
+        "Mainstream news coverage — event-driven, not a durable merch niche."
+      ]
+    },
+    {
+      "title": "andy kim",
+      "traffic": 500,
+      "trafficLabel": "500+",
+      "pubDate": "Thu, 17 Dec 2026 08:10:00 -0800",
+      "geo": "US",
+      "newsItems": [
+        {
+          "title": "OPT Bill Would Write Student Work Program Into Law, Add Dual Intent",
+          "url": "https://immigration-analytics.com/2026/12/16/opt-bill-senate-codify-student-work/",
+          "source": "immigration-analytics.com"
+        },
+        {
+          "title": "Andy Kim: US: Senate bill would codify student work programme",
+          "url": "https://www.ap7am.com/en/141597/us-senate-bill-would-codify-student-work-programme",
+          "source": "AP7AM"
+        },
+        {
+          "title": "US senators introduce new bill to protect OPT permanently and grant dual intent to F-1 students, offering",
+          "url": "https://timesofindia.indiatimes.com/education/study-abroad/us-senators-introduce-new-bill-to-protect-opt-permanently-and-grant-dual-intent-to-f-1-students-offering-indian-graduates-greater-immigration-flexibility-in-america/articleshow/136808876.cms",
+          "source": "The Times of India"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.1,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights).",
+        "Reads as news/current affairs (\"senate\") rather than an aesthetic."
+      ]
+    },
+    {
+      "title": "death",
+      "traffic": 500,
+      "trafficLabel": "500+",
+      "pubDate": "Thu, 17 Dec 2026 08:40:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "Man charged over 'targeted' hit-and-run death of social media influencer",
+          "url": "https://www.bbc.co.uk/news/articles/ckqx554110xyo",
+          "source": "BBC"
+        },
+        {
+          "title": "Man in court on murder charge after death of influencer in crash",
+          "url": "https://www.itv.com/news/2026-12-17/man-in-court-on-murder-charge-after-death-of-influencer-in-crash",
+          "source": "ITVX"
+        },
+        {
+          "title": "Outdoor survival influencer killed after being hit by car in Scotland",
+          "url": "https://www.independent.co.uk/bulletin/news/scottish-survival-expert-peter-parker-yuill-dead-b3103998.html",
+          "source": "The Independent"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights).",
+        "Mainstream news coverage — event-driven, not a durable merch niche.",
+        "Reads as news/current affairs (\"court\") rather than an aesthetic."
+      ]
+    },
+    {
+      "title": "john mincher",
+      "traffic": 500,
+      "trafficLabel": "500+",
+      "pubDate": "Thu, 17 Dec 2026 08:00:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "Former Great British Bake Off contestant in court over alleged child abuse images",
+          "url": "https://www.independent.co.uk/news/uk/crime/john-mincher-great-british-bake-off-b3104593.html",
+          "source": "The Independent"
+        },
+        {
+          "title": "Bake Off star appears in court charged with making child sex abuse images",
+          "url": "https://www.thesun.co.uk/tvandshowbiz/41418527/bake-off-star-court-child-abuse-images/",
+          "source": "The Sun"
+        },
+        {
+          "title": "Former Great British Bake Off contestant, 39, in court over child abuse image charge",
+          "url": "https://www.birmingham-now.co.uk/news/26827724.bake-offs-john-mincher-court-child-abuse-images/",
+          "source": "https://www.birmingham-now.co.uk/"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.1,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights).",
+        "Reads as news/current affairs (\"court\") rather than an aesthetic."
+      ]
+    },
+    {
+      "title": "supreme",
+      "traffic": 500,
+      "trafficLabel": "500+",
+      "pubDate": "Thu, 17 Dec 2026 08:00:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "US Supreme Court to review E Jean Carroll judgement against Trump",
+          "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo",
+          "source": "BBC"
+        },
+        {
+          "title": "Supreme court to review $83m verdict that Trump defamed E Jean Carroll",
+          "url": "https://www.theguardian.com/us-news/2026/dec/16/e-jean-carroll-supreme-court-trump-review",
+          "source": "The Guardian"
+        },
+        {
+          "title": "US Supreme Court to review DOJ push to shield Trump from defamation verdict",
+          "url": "https://www.aljazeera.com/news/2026/12/16/us-supreme-court-to-review-doj-push-to-shield-trump-from-defamation-verdict",
+          "source": "Al Jazeera"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights).",
+        "Mainstream news coverage — event-driven, not a durable merch niche.",
+        "Reads as news/current affairs (\"court\") rather than an aesthetic."
+      ]
+    },
+    {
+      "title": "whoopi goldberg",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Thu, 17 Dec 2026 08:40:00 -0800",
+      "geo": "US",
+      "newsItems": [
+        {
+          "title": "‘The View’: Whoopi Reveals One of Her Employees ‘Was Disappeared’ 3 Weeks Ago by ICE",
+          "url": "https://www.thewrap.com/creative-content/tv-shows/whoopi-goldberg-employee-disappeared-by-ice/",
+          "source": "TheWrap"
+        },
+        {
+          "title": "Whoopi Goldberg Says Legal Employee “Disappeared” After Deportation: “My Guy Was Not A Criminal”",
+          "url": "https://deadline.com/2026/12/whoopi-goldberg-employee-disappeared-ice-1237250689/",
+          "source": "Deadline"
+        },
+        {
+          "title": "Whoopi Goldberg reveals she employed immigrant worker who was deported",
+          "url": "https://www.foxnews.com/video/6409762266112",
+          "source": "Fox News"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.1,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights).",
+        "Mainstream news coverage — event-driven, not a durable merch niche."
+      ]
+    },
+    {
+      "title": "truth social",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Thu, 17 Dec 2026 08:10:00 -0800",
+      "geo": "US",
+      "newsItems": [
+        {
+          "title": "Trump Media Explores Truth Social Spinoff After Closing Nuclear Fusion Merger",
+          "url": "https://www.nytimes.com/2026/12/16/business/trump-media-truth-social-spinoff.html",
+          "source": "The New York Times"
+        },
+        {
+          "title": "Hit By Harsh Winds in Crypto and Politics, Trumps Pivot to Hot New Market",
+          "url": "https://www.wsj.com/finance/hit-by-harsh-winds-in-crypto-and-politics-trumps-pivot-to-hot-new-market-78d2393b",
+          "source": "WSJ"
+        },
+        {
+          "title": "Trump Media shareholders approve merger with cash-strapped nuclear fusion company",
+          "url": "https://www.cnbc.com/2026/12/14/trump-media-tae-technologies-nuclear-fusion-merger.html",
+          "source": "CNBC"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.1,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights).",
+        "Mainstream news coverage — event-driven, not a durable merch niche."
+      ]
+    },
+    {
+      "title": "british transport police",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Thu, 17 Dec 2026 08:40:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "Tube police probed over claims officers told to target Algerians",
+          "url": "https://www.bbc.co.uk/news/articles/cwr7gg02x2m7o",
+          "source": "BBC"
+        },
+        {
+          "title": "23 police officers under investigation over London Underground 'stop and search' operation",
+          "url": "https://news.sky.com/story/23-police-officers-under-investigation-over-london-underground-stop-and-search-operation-13624873",
+          "source": "Sky News"
+        },
+        {
+          "title": "BTP officers under investigation after botched stop-and-search operation",
+          "url": "https://www.itv.com/news/london/2026-12-17/btp-officers-under-investigation-after-botched-stop-and-search-operation",
+          "source": "ITVX"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.1,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights).",
+        "Mainstream news coverage — event-driven, not a durable merch niche."
+      ]
+    },
+    {
+      "title": "bunting",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Thu, 17 Dec 2026 08:40:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "World Darts Championship LIVE RESULTS: Bunting BEATS Sakai, Price in action",
+          "url": "https://www.thesun.co.uk/sport/41420307/world-darts-championship-live-results-bunting-price-updates/",
+          "source": "The Sun"
+        },
+        {
+          "title": "Stephen Bunting's worrying hospital trip the night before World Darts Championship clash",
+          "url": "https://www.express.co.uk/sport/othersport/2275087/Stephen-Bunting-PDC-World-Championship-Hospital-Sakai",
+          "source": "Daily Express"
+        },
+        {
+          "title": "Stephen Bunting targeting 'huge honour' at World Championship that only one player has achieved this century",
+          "url": "https://www.sportbible.com/darts/stephen-bunting-interview-pdc-world-darts-championship-bdo-857877-20261216",
+          "source": "SPORTbible"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "aston villa cash boost fifa",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Thu, 17 Dec 2026 08:10:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "FIFA agrees formula for Club World Cup solidarity payments, top clubs to receive up to $892k - The Athletic",
+          "url": "https://www.nytimes.com/athletic/7867798/2026/12/16/club-world-cup-fifa-solidarity-payment/",
+          "source": "The New York Times"
+        },
+        {
+          "title": "EFC plays integral role in delivering USD 125m in solidarity for European clubs",
+          "url": "https://www.efcfootball.com/en/news/efc-plays-integral-role-in-delivering-usd-125m-in-solidarity-for-european-clubs",
+          "source": "European Club Association"
+        },
+        {
+          "title": "Arsenal awarded surprise cash boost after FIFA reach £195m agreement",
+          "url": "https://www.standard.co.uk/sport/football/arsenal-fc-fifa-cash-boost-b1309434.html",
+          "source": "London Evening Standard"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.1,
+      "printable": false,
+      "reasons": [
+        "Contains \"world cup\" — commonly a protected mark or event name.",
+        "Mainstream news coverage — event-driven, not a durable merch niche."
+      ]
+    },
+    {
+      "title": "paul ince",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Thu, 17 Dec 2026 08:00:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "Ex-England star Ince charged with assaulting police officer",
+          "url": "https://www.bbc.co.uk/news/articles/cm78224qvzq5o",
+          "source": "BBC"
+        },
+        {
+          "title": "Paul Ince charged with assaulting a police officer and motoring offences",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/17/paul-ince-charged-with-assaulting-a-police-officer-and-motoring-offences",
+          "source": "The Guardian"
+        },
+        {
+          "title": "Former England captain Paul Ince charged with attacking police officer",
+          "url": "https://www.telegraph.co.uk/football/2026/12/17/paul-ince-charged-with-attacking-police-officer/",
+          "source": "The Telegraph"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.1,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights).",
+        "Mainstream news coverage — event-driven, not a durable merch niche."
+      ]
+    },
+    {
+      "title": "al-hilal vs abha",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Thu, 17 Dec 2026 08:30:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "Al-Hilal Saudi FC vs Abha - Prediction, where to watch, kick-off time and line-ups 17-12-2026",
+          "url": "https://onefootball.com/en/betting/predictions/al-hilal-saudi-fc-vs-abha-17-12-2026",
+          "source": "OneFootball"
+        },
+        {
+          "title": "Second meeting: Inzaghi takes on Ben Zekri ahead of Al-Hilal v Abha clash",
+          "url": "https://www.goal.com/en/news/second-meeting-inzaghi-takes-on-ben-zekri-ahead-of-al-hilal-v-abha-clash/blt521a664fdce9852a",
+          "source": "Goal.com"
+        },
+        {
+          "title": "Al Hilal vs Abha: Earlier Kick-Off as Hilal Chase Al Nassr’s 40 Points",
+          "url": "https://houseofsaud.com/al-hilal-vs-abha-kick-off-time-december-17-2026/",
+          "source": "https://houseofsaud.com/"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Contains \"vs\" — commonly a protected mark or event name."
+      ]
+    },
+    {
+      "title": "nhl all star voting",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Thu, 17 Dec 2026 08:30:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "Report: Capitals’ Ovechkin requested not to be on NHL All-Star Game ballot",
+          "url": "https://www.tsn.ca/nhl/article/report-capitals-ovechkin-requested-not-to-be-on-nhl-all-star-game-ballot/",
+          "source": "TSN"
+        },
+        {
+          "title": "Capitals' Alex Ovechkin removes himself from all-star ballot",
+          "url": "https://www.sportsnet.ca/nhl/article/capitals-alex-ovechkin-removes-himself-from-all-star-ballot/",
+          "source": "Sportsnet.ca"
+        },
+        {
+          "title": "Report: Capitals’ Alex Ovechkin asked to be removed from 2027 NHL All-Star voter’s ballot",
+          "url": "https://www.dailyfaceoff.com/news/washington-capitals-alex-ovechkin-asked-removed-2027-nhl-all-star-game-vote-ballot",
+          "source": "Daily Faceoff"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Contains \"game\" — commonly a protected mark or event name."
+      ]
+    },
+    {
+      "title": "nancy mace",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Thu, 17 Dec 2026 08:10:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "Congresswoman repeatedly deadnames Dem trans colleague in scathing farewell speech",
+          "url": "https://www.al.com/politics/2026/12/congresswoman-repeatedly-deadnames-dem-trans-colleague-in-scathing-farewell-speech.html",
+          "source": "AL.com"
+        },
+        {
+          "title": "Rep. Mace reflects on Waffle House, Citadel and Congressional record in farewell speech",
+          "url": "https://wach.com/news/local/rep-mace-reflects-on-waffle-house-citadel-and-congressional-record-in-farewell-speech",
+          "source": "WACH.com"
+        },
+        {
+          "title": "‘TRUMP CALLED ME…’: Nancy Mace Makes Stunning Epstein Revelation In Farewell Speech; Shocks GOP",
+          "url": "https://timesofindia.indiatimes.com/videos/international/trump-called-me-nancy-mace-makes-stunning-epstein-revelation-in-farewell-speech-shocks-gop/videoshow/136801124.cms",
+          "source": "The Times of India"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "francis ouellette",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Thu, 17 Dec 2026 08:00:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "Et nous aimerons encore | Un poème écrit par l’IA finaliste du Prix de poésie Radio-Canada",
+          "url": "https://www.lapresse.ca/arts/litterature/2026-12-17/et-nous-aimerons-encore/un-poeme-ecrit-par-l-ia-finaliste-du-prix-de-poesie-radio-canada.php",
+          "source": "La Presse"
+        },
+        {
+          "title": "Prix de la poésie 2026 : Radio-Canada sélectionne un texte généré par l’intelligence artificielle",
+          "url": "https://www.journaldequebec.com/2026/12/17/prix-de-la-poesie-2026--radio-canada-selectionne-un-texte-genere-par-lintelligence-artificielle",
+          "source": "Journal de Québec"
+        },
+        {
+          "title": "Un poème écrit par l’IA finaliste du Prix de la création Radio-Canada",
+          "url": "https://www.ledevoir.com/lire/1033193/poeme-ecrit-ia-finaliste-prix-creation-radio-canada",
+          "source": "Le Devoir"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "steam winter sale",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Thu, 17 Dec 2026 07:40:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "Steam Awards: Best game of the last 10 years – players can now vote",
+          "url": "https://www.notebookcheck.net/Steam-Awards-Best-game-of-the-last-10-years-players-can-now-vote.1481838.0.html",
+          "source": "Notebookcheck"
+        },
+        {
+          "title": "Steam Winter Sale 2026: Start Time, End Date, Steam Awards",
+          "url": "https://www.techloy.com/steam-winter-sale-2026-start-time/",
+          "source": "Techloy"
+        },
+        {
+          "title": "How do you vote in the 2026 Steam Awards? Categories, Hall of Fame ballot and the January 2 deadline",
+          "url": "https://twaslnews1.twaslnews.com/9787218/",
+          "source": "شبكة تواصل الإخبارية"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Contains \"game\" — commonly a protected mark or event name."
+      ]
+    },
+    {
+      "title": "cyber attacks",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Thu, 17 Dec 2026 07:30:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "Burke silent on calls to Beijing over AI hacks",
+          "url": "https://www.theaustralian.com.au/nation/politics/tony-burke-silent-on-calls-to-beijing-over-chinesedeveloped-ai-hacks/news-story/172aea2de1419994c0870732a4c4081e",
+          "source": "The Australian"
+        },
+        {
+          "title": "Cyber threats test 'fine line' of public trust in AI",
+          "url": "https://www.canberratimes.com.au/story/9411561/cyber-threats-test-fine-line-of-public-trust-in-ai/",
+          "source": "The Canberra Times"
+        },
+        {
+          "title": "Australia can’t wait for Trump and Xi to tame AI",
+          "url": "https://www.afr.com/politics/federal/australia-can-t-wait-for-trump-and-xi-to-tame-ai-20261216-p61mkh",
+          "source": "AFR"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "secret wars cast",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Thu, 17 Dec 2026 05:20:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "Kevin Feige Confirms 'Avengers: Secret Wars' Already Filmed Scenes Ahead of 2027 Production Start",
+          "url": "https://hypebeast.com/2026/12/kevin-feige-confirms-avengers-secret-wars-already-filmed-scenes-ahead-of-2027-production-start",
+          "source": "Hypebeast"
+        },
+        {
+          "title": "Marvel Boss Reveals ‘Avengers: Secret Wars’ Has Already Started Filming",
+          "url": "https://collider.com/marvel-avengers-secret-wars-production-update/",
+          "source": "Collider"
+        },
+        {
+          "title": "When Will ‘Avengers: Secret Wars’ Come Out? Everything To Know About ‘Doomsday’ Sequel",
+          "url": "https://www.yahoo.com/entertainment/movies/articles/avengers-secret-wars-come-everything-111528896.html",
+          "source": "Yahoo"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "secret wars movie",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Thu, 17 Dec 2026 04:50:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "Tom Holland’s Fred Astaire Movie Delays Filming to Fall 2027",
+          "url": "https://variety.com/2026/film/news/tom-holland-fred-astaire-movie-delays-filming-sony-1236976014/",
+          "source": "Variety"
+        },
+        {
+          "title": "The Fred Astaire Film To Swap Spider-Men?",
+          "url": "https://www.darkhorizons.com/the-fred-astaire-film-to-swap-spider-men/",
+          "source": "Dark Horizons"
+        },
+        {
+          "title": "Tom Holland's real-life drama with Sabrina Carpenter gets disappointing filming update",
+          "url": "https://www.digitalspy.com/movies/a74721565/tom-holland-sabrina-carpenter-film-disappointing-update/",
+          "source": "Digital Spy"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Contains \"movie\" — commonly a protected mark or event name."
+      ]
+    },
+    {
+      "title": "thunderbolts",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Thu, 17 Dec 2026 04:20:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "Thunderbolts made us BELIEVE again! | Road to Avengers: Doomsday",
+          "url": "https://couchsoup.com/thebowl/thunderbolts-made-us-believe-again-road-to-avengers-doomsday",
+          "source": "CouchSoup"
+        },
+        {
+          "title": "‘Thunderbolts*’ Revisited With Grace Ntwambe | Road to Doomsday #7",
+          "url": "https://poppednews.com/2026/12/16/thunderbolts-road-to-doomsday-poppedcast/",
+          "source": "Popped News"
+        },
+        {
+          "title": "New Avengers Star Confirms What the Thunderbolts Bring to Doomsday Over the OG Marvel Heroes [EXCLUSIVE]",
+          "url": "https://comicbook.com/movies/news/new-avengers-star-confirms-what-the-thunderbolts-bring-to-doomsday-over-the-og-marvel-heroes-exlcusive/",
+          "source": "ComicBook.com"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "fantastic four",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Thu, 17 Dec 2026 04:00:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "Avengers: Doomsday Toy Leak Ties Back to This Infamous Doctor Doom Story",
+          "url": "https://www.polygon.com/avengers-doomsday-latverian-witches/",
+          "source": "Polygon.com"
+        },
+        {
+          "title": "Avengers: Doomsday: Doctor Doom's Connection To The Fantastic Four Explained",
+          "url": "https://www.looper.com/2348749/avengers-doomsday-doctor-doom-connection-fantastic-four-explained/",
+          "source": "Looper"
+        },
+        {
+          "title": "AVENGERS: DOOMSDAY Producer Reveals Which Marvel Hero Will Surprise Audiences the Most",
+          "url": "https://geektyrant.com/news/avengers-doomsday-producer-reveals-which-marvel-hero-will-surprise-audiences-the-most",
+          "source": "GeekTyrant"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "scott parker squad selection west ham",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Thu, 17 Dec 2026 08:50:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "Team News | Parker issues squad update",
+          "url": "https://www.whufc.com/en/news/team-news-or-parker-issues-squad-update-17-dec-2026",
+          "source": "West Ham United"
+        },
+        {
+          "title": "All signs are pointing towards a Josh Ajala start vs Birmingham",
+          "url": "https://www.hammers.news/columnist/why-josh-ajala-looks-likely-to-start-for-west-ham-at-birmingham/",
+          "source": "Hammers News"
+        },
+        {
+          "title": "West Ham suffer fresh injury blow as potential Jarrod Bowen return date emerges – report",
+          "url": "https://westhamworld.co.uk/team-news-2/west-ham-injury-news-austbo-jarrod-bowen-return-date",
+          "source": "West Ham World"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Coverage from whufc.com — league/studio/label IP very likely."
+      ]
+    },
+    {
+      "title": "archie brown",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Thu, 17 Dec 2026 08:10:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "Man Utd eye £20m ‘left-back of the year’ in first Pochettino transfer",
+          "url": "https://www.standard.co.uk/sport/football/man-utd-transfer-news-pochettino-brown-b1309166.html",
+          "source": "London Evening Standard"
+        },
+        {
+          "title": "Man Utd’s transfer targets: a £19m left-back, Saudi duo and Spanish striker on radar",
+          "url": "https://inews.co.uk/sport/football/man-utd-transfer-targets-archie-brown-ivan-toney-4983767",
+          "source": "The i Paper"
+        },
+        {
+          "title": "Man Utd set to pay release clause to make £19m star their first January signing",
+          "url": "https://metro.co.uk/2026/12/17/man-utd-set-pay-release-clause-make-19m-star-first-january-signing-29854819/",
+          "source": "Metro.co.uk"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "judite sousa",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Thu, 17 Dec 2026 08:40:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "Portuguese journalist Judite Sousa dies in Lisbon at the age of 66",
+          "url": "https://www.euronews.com/2026/12/17/portuguese-journalist-judite-sousa-dies-in-lisbon-at-the-age-of-66",
+          "source": "Euronews.com"
+        },
+        {
+          "title": "Judite Sousa, one of Portugal most recognised journalists, dies",
+          "url": "https://www.theportugalnews.com/news/2026-12-17/judite-sousa-one-of-portugal-most-recognised-journalists-dies/1132748",
+          "source": "The Portugal News"
+        },
+        {
+          "title": "Portuguese television journalism icon Judite Sousa dies aged 66",
+          "url": "https://www.portugalresident.com/portuguese-television-journalism-icon-judite-sousa-dies-aged-66/",
+          "source": "Portugal Resident"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "moderna",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Thu, 17 Dec 2026 08:30:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "Moderna se dispara en Bolsa, más de un 750% en el año, con los avances de su vacuna contra el cáncer",
+          "url": "https://cincodias.elpais.com/companias/2026-12-17/moderna-se-dispara-en-bolsa-mas-de-un-750-en-el-ano-con-los-avances-de-su-vacuna-contra-el-cancer.html",
+          "source": "Cinco Días"
+        },
+        {
+          "title": "Moderna anuncia hallazgos positivos en una vacuna contra el cáncer de vejiga junto a MSD",
+          "url": "https://www.consalud.es/salud35/internacional/moderna-anuncia-hallazgos-positivos-en-una-vacuna-contra-el-cancer-de-vejiga-junto-a-msd.html",
+          "source": "ConSalud"
+        },
+        {
+          "title": "Moderna sube hasta un 38 % tras el ensayo de cáncer de vejiga con Merck",
+          "url": "https://www.rankia.com/blog/bolsa-al-dia/7592835-moderna-subida-bolsa-ensayo-merck",
+          "source": "Rankia"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "house of lords",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Thu, 17 Dec 2026 08:20:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "U.K. will abolish Parliament's unelected 700-year-old House of Lords: prime minister",
+          "url": "https://www.cbc.ca/news/world/uk-parliament-house-of-lords-burnham-9.7465237",
+          "source": "CBC"
+        },
+        {
+          "title": "Does Andy Burnham’s 10-year plan live up to the hype? Our panel responds",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/17/andy-burnham-10-year-plan-hype-panel",
+          "source": "The Guardian"
+        },
+        {
+          "title": "Burnham Vows to Scrap U.K. House of Lords and Replace It With an Elected Senate",
+          "url": "https://www.nytimes.com/2026/12/17/world/europe/burnham-uk-abolish-house-of-lords.html",
+          "source": "The New York Times"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights).",
+        "Mainstream news coverage — event-driven, not a durable merch niche.",
+        "Reads as news/current affairs (\"senate\") rather than an aesthetic."
+      ]
+    },
+    {
+      "title": "philadelphia phillies",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Thu, 17 Dec 2026 08:00:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "Phillies Make Plenty of Sense as Fit for White Sox Free Agent",
+          "url": "https://ca.sports.yahoo.com/news/phillies-plenty-sense-fit-white-203001381.html",
+          "source": "Yahoo"
+        },
+        {
+          "title": "LOCKOUT STANDOFF: Philadelphia Phillies Face MLB Chaos as Early Lockout Talks Yield NO Positive News",
+          "url": "https://www.kens5.com/video/sports/locked-on/lo-philadelphia/phillies-show/lockout-standoff-philadelphia-phillies-face-mlb-chaos-as-early-lockout-talks-yield-no-positive-news/535-15d7e96d-cf26-421c-bb02-7a6206e319ae",
+          "source": "kens5.com"
+        },
+        {
+          "title": "Phillies' Bullpen Still Has One Major Problem to Solve Before Opening Day",
+          "url": "https://www.si.com/mlb/phillies/onsi/phillies-bullpen-still-has-one-major-problem-to-solve-before-opening-day",
+          "source": "Sports Illustrated"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Contains \"mlb\" — commonly a protected mark or event name."
+      ]
+    },
+    {
+      "title": "julianne moore",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Thu, 17 Dec 2026 07:30:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "Julianne Moore and Andrew Scott Cry Together as They Unpack Their Oscar-Bound Roles in ‘The Debut’ and ‘Elsinore’: ‘This Story Touches People’",
+          "url": "https://variety.com/2026/film/features/julianne-moore-andrew-scott-cry-the-debut-elsinore-1236966537/",
+          "source": "Variety"
+        },
+        {
+          "title": "The Acting Frontrunners and the Emotional Moment",
+          "url": "https://www.awardsdaily.com/2026/12/15/the-acting-frontrunners-and-the-emotional-moment/",
+          "source": "Awards Daily"
+        },
+        {
+          "title": "Andrew Scott Makes Blunt Admission About Being Gay Actor in Hollywood",
+          "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/andrew-scott-makes-blunt-admission-163957114.html",
+          "source": "Yahoo"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Contains \"oscar\" — commonly a protected mark or event name."
+      ]
+    },
+    {
+      "title": "florence pugh",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Thu, 17 Dec 2026 05:40:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "Florence Pugh style: Her best fashion from the Dune: Part Three, Avengers: Doomsday and East of Eden red carpets",
+          "url": "https://www.nine.com.au/lifestyle/fashion-beauty/florence-pugh-style-red-carpet-fashion-dune-part-three-avengers-doomsday-east-of-eden-20261215-p61mon.html",
+          "source": "Nine.com.au"
+        },
+        {
+          "title": "Florence Pugh’s D&G Dress Has the Biggest Cutout for ‘Avengers: Doomsday’",
+          "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/florence-pugh-d-g-dress-095743403.html",
+          "source": "Yahoo"
+        },
+        {
+          "title": "Florence Pugh Dresses Up the LBD With a Canary Yellow Cape",
+          "url": "https://www.wmagazine.com/fashion/florence-pugh-dolce-gabbana-cape-avengers-doomsday",
+          "source": "W Magazine"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "avengers doomsday post credit scene",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Thu, 17 Dec 2026 05:30:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "Avengers: Doomsday’s post-credits scene is exclusive to ‘Infinity Vision’",
+          "url": "https://www.theverge.com/entertainment/1057352/avengers-doomsday-post-credits-scene-infinity-vision",
+          "source": "The Verge"
+        },
+        {
+          "title": "Why Even Indie Theaters Are Warming to Disney’s Infinity Vision",
+          "url": "https://www.indiewire.com/news/business/indie-theaters-disney-infinity-vision-avengers-doomsday-1235236753/",
+          "source": "IndieWire"
+        },
+        {
+          "title": "How Many Post-Credits Scenes Does Avengers: Doomsday Have? Here's Your Spoiler-Free Answer",
+          "url": "https://www.bgr.com/2348710/avengers-doomsday-how-many-post-credits-scenes/",
+          "source": "BGR"
+        }
+      ],
+      "trademarkRisk": "low",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": []
+    },
+    {
+      "title": "doomsday box office",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Thu, 17 Dec 2026 05:10:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "‘Doomsday’ Explosion: How Did Marvel Studios Ignite the Box Office After Fatigue Debate?",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-box-office-dune-part-three-dunesday-1236778758/",
+          "source": "The Hollywood Reporter"
+        },
+        {
+          "title": "U.K. and Ireland Forecast: AVENGERS: DOOMSDAY Poised to Unseat SPIDER-MAN: BRAND NEW DAY as Third Highest-Grossing Film of All Time",
+          "url": "https://www.boxofficepro.com/u-k-and-ireland-forecast-avengers-doomsday-poised-to-unseat-spider-man-brand-new-day-as-third-highest-grossing-film-of-all-time/",
+          "source": "Boxoffice Pro"
+        },
+        {
+          "title": "‘Avengers: Doomsday’ Box Office: MCU Film Beats ‘Dhurandhar: The Revenge’ And ‘Jailer 2’ To Record 2026’s Highest Morning Occupancy, Crosses ₹60 Crore Mark",
+          "url": "https://varietyindia.com/avengers-doomsday-box-office-mcu-film-beats-dhurandhar-the-revenge-and-jailer-2-to-record-2026s-highest-morning-occupancy-crosses/",
+          "source": "Variety India"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.1,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights).",
+        "Reads as news/current affairs (\"forecast\") rather than an aesthetic."
+      ]
+    },
+    {
+      "title": "荣梓杉",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Thu, 17 Dec 2026 03:40:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "知名童星被曝“聚众淫乱”，品牌天塌了！",
+          "url": "https://www.yeeyi.com/news/details/3314974/",
+          "source": "yeeyi"
+        },
+        {
+          "title": "《沙海之门》制片人深夜痛骂荣梓杉！电影陷死局，打码无法过审、换脸太贵",
+          "url": "https://www.1688.com.au/culture/entertainment/2026/12/17/1831011",
+          "source": "1688澳洲新闻网"
+        },
+        {
+          "title": "聚众淫乱传闻引爆热搜 荣梓杉涉强奸被刑拘",
+          "url": "https://newswav.com/article/%E8%81%9A%E4%BC%97%E6%B7%AB%E4%B9%B1%E4%BC%A0%E9%97%BB%E5%BC%95%E7%88%86%E7%83%AD%E6%90%9C-%E8%8D%A3%E6%A2%93%E6%9D%89%E6%B6%89%E5%BC%BA%E5%A5%B8%E8%A2%AB%E5%88%91%E6%8B%98-A2612_7v5BQR",
+          "source": "Newswav"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    }
+  ],
+  "youtube": [],
+  "printfulBestsellers": [],
+  "etsyNiches": [],
+  "drawBrief": {
+    "generatedFor": "2026-12-17",
+    "basis": "model-inferred",
+    "disclaimer": "Model-inferred design direction, not demand data. Evergreen niches lead; trending searches only modulate them, because daily trending topics are mostly news and sport and rarely make sellable (or legally safe) merch.",
+    "lead": {
+      "niche": "Outdoors / van life",
+      "motifs": [
+        "retro park badge",
+        "mountain line art",
+        "camper silhouette"
+      ],
+      "suggestedProducts": [
+        "graphic tee",
+        "mug",
+        "sticker"
+      ],
+      "why": "Evergreen rotation.",
+      "market": null
+    },
+    "support": {
+      "niche": "Seasonal spooky",
+      "motifs": [
+        "friendly ghost",
+        "vintage pumpkin label",
+        "black cat crescent"
+      ],
+      "market": null
+    },
+    "blankSuggestion": null,
+    "timelyHooks": [],
+    "timelyHookNote": "No trending search today passed both the printability and trademark-safety filters. That is a normal result — most days, evergreen is the better bet."
+  }
+}
