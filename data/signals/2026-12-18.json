@@ -1,0 +1,1308 @@
+{
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-18T16:37:23.163Z",
+  "sources": [
+    {
+      "id": "google_trends_rss:US",
+      "status": "ok",
+      "count": 10,
+      "license": "public_first_party_feed",
+      "confidence": "medium"
+    },
+    {
+      "id": "google_trends_rss:GB",
+      "status": "ok",
+      "count": 10,
+      "license": "public_first_party_feed",
+      "confidence": "medium"
+    },
+    {
+      "id": "google_trends_rss:CA",
+      "status": "ok",
+      "count": 10,
+      "license": "public_first_party_feed",
+      "confidence": "medium"
+    },
+    {
+      "id": "google_trends_rss:AU",
+      "status": "ok",
+      "count": 10,
+      "license": "public_first_party_feed",
+      "confidence": "medium"
+    },
+    {
+      "id": "youtube_data_api",
+      "status": "not_configured",
+      "note": "Set YOUTUBE_API_KEY to enable."
+    },
+    {
+      "id": "printful_catalog_bestsellers",
+      "status": "not_configured",
+      "note": "Set PRINTFUL_TOKEN to enable."
+    },
+    {
+      "id": "etsy_open_api_v3",
+      "status": "not_configured",
+      "note": "Set ETSY_API_KEY as 'keystring:sharedsecret'."
+    }
+  ],
+  "errors": [],
+  "counts": {
+    "trends": 40,
+    "trendsPrintable": 1,
+    "youtube": 0,
+    "printfulBestsellers": 0,
+    "etsyNiches": 0
+  },
+  "trends": [
+    {
+      "title": "tormenta",
+      "traffic": 2000,
+      "trafficLabel": "2000+",
+      "pubDate": "Fri, 18 Dec 2026 08:20:00 -0800",
+      "geo": "US",
+      "newsItems": [
+        {
+          "title": "Clima en Córdoba: cómo seguirá el tiempo este viernes 18 de diciembre",
+          "url": "https://www.cadena3.com/noticia/clima/clima-en-cordoba-como-seguira-el-tiempo-este-viernes-18-de-diciembre_623019",
+          "source": "Cadena 3 Argentina"
+        },
+        {
+          "title": "Córdoba bajo alerta por tormentas fuertes y posible granizo",
+          "url": "https://www.identidadcorrentina.com.ar/noticia/49415_crdoba-bajo-alerta-por-tormentas-fuertes-y-posible-granizo.htm",
+          "source": "Identidad Correntina"
+        },
+        {
+          "title": "Llegó la lluvia y aflojó el calor en Córdoba: las zonas bajo alerta por tormentas",
+          "url": "https://eldoce.tv/actualidad/2026/12/18/se-activan-las-tormentas-en-cordoba-las-zonas-bajo-alerta-durante-este-viernes/",
+          "source": "eldoce"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "the view",
+      "traffic": 2000,
+      "trafficLabel": "2000+",
+      "pubDate": "Fri, 18 Dec 2026 08:10:00 -0800",
+      "geo": "US",
+      "newsItems": [
+        {
+          "title": "Joy Behar reveals plan to step down from full-time 'The View' role",
+          "url": "https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/18/joy-behar-the-view-shoulder-injury/93292078007/",
+          "source": "USA Today"
+        },
+        {
+          "title": "Trump-Hating Host Steps Back From ‘The View’",
+          "url": "https://www.huffpost.com/entry/joy-behar-pulling-back-from-the-view-shoulder_n_6b24fde3e4b01f37956864b8",
+          "source": "HuffPost"
+        },
+        {
+          "title": "Joy Behar reveals she's scaling back her appearances on 'The View'",
+          "url": "https://www.yahoo.com/news/videos/joy-behar-reveals-shes-scaling-134956432.html",
+          "source": "Yahoo"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.1,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights).",
+        "Mainstream news coverage — event-driven, not a durable merch niche."
+      ]
+    },
+    {
+      "title": "liberal mp",
+      "traffic": 2000,
+      "trafficLabel": "2000+",
+      "pubDate": "Fri, 18 Dec 2026 05:40:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "Newly elected Victorian MP denies allegation of grooming teenager",
+          "url": "https://www.abc.net.au/news/2026-12-18/new-victorian-coalition-mp-accused-of-grooming-teenager/107515956",
+          "source": "ABC News & Headlines – Australian Broadcasting Corporation"
+        },
+        {
+          "title": "Victorian Liberal MP alleged to have groomed teenager sent on leave",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/18/victorian-liberal-mp-grooming-allegations-teenager-police-investigation-ntwnfb",
+          "source": "The Guardian"
+        },
+        {
+          "title": "Liberal MP on leave over allegations he groomed and assaulted a teenage boy",
+          "url": "https://www.theage.com.au/national/victoria/liberal-mp-on-leave-over-allegations-he-groomed-and-assaulted-a-teenage-boy-20261218-p61nlw.html",
+          "source": "The Age"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.1,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights).",
+        "Mainstream news coverage — event-driven, not a durable merch niche."
+      ]
+    },
+    {
+      "title": "house of lords of the united kingdom",
+      "traffic": 1000,
+      "trafficLabel": "1000+",
+      "pubDate": "Fri, 18 Dec 2026 07:40:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "Palace statement was 'reasonable', Burnham says",
+          "url": "https://www.bbc.com/news/videos/cx9877qvz432o",
+          "source": "BBC"
+        },
+        {
+          "title": "Did Charles think he was being bounced? Unpicking the palace’s Lords intervention",
+          "url": "https://www.theguardian.com/politics/2026/dec/18/king-charles-lords-intervention-andy-burnham",
+          "source": "The Guardian"
+        },
+        {
+          "title": "Lord Speaker's statement in response to government proposals to reform the upper Chamber",
+          "url": "https://www.parliament.uk/business/lords/lord-speaker/events/lord-speakers-statement-in-response-to-government-proposals/",
+          "source": "UK Parliament"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Contains \"united\" — commonly a protected mark or event name.",
+        "Mainstream news coverage — event-driven, not a durable merch niche."
+      ]
+    },
+    {
+      "title": "ukraine kerch bridge",
+      "traffic": 1000,
+      "trafficLabel": "1000+",
+      "pubDate": "Fri, 18 Dec 2026 07:30:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "Putin defends war. Days later, Ukraine hits his prized Crimea bridge",
+          "url": "https://www.aljazeera.com/news/2026/12/18/russia-pounds-ukraines-cities-as-its-forces-struggle-on-the-battlefield",
+          "source": "Al Jazeera"
+        },
+        {
+          "title": "Ukraine strikes Crimea’s Kerch Bridge again but causes no critical damage, a Russian official says",
+          "url": "https://www.cp24.com/news/world/2026/12/18/ukraine-strikes-crimeas-kerch-bridge-again-but-causes-no-critical-damage-a-russian-official-says/",
+          "source": "CP24"
+        },
+        {
+          "title": "Ukraine hits Russian bridge to Crimea again, a week before U.S.-negotiated holiday ceasefire",
+          "url": "https://www.theglobeandmail.com/world/article-ukraine-strikes-kerch-bridge-crimea/",
+          "source": "The Globe and Mail"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights).",
+        "Mainstream news coverage — event-driven, not a durable merch niche.",
+        "Reads as news/current affairs (\"war\") rather than an aesthetic."
+      ]
+    },
+    {
+      "title": "fortnite",
+      "traffic": 1000,
+      "trafficLabel": "1000+",
+      "pubDate": "Fri, 18 Dec 2026 07:30:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "Palworld Launches on the Epic Games Store December 15",
+          "url": "https://www.pocketpair.jp/en/game-news/palworld-launches-on-the-epic-games-store-december-15/",
+          "source": "株式会社ポケットペア"
+        },
+        {
+          "title": "Epic fumbles Fortnite's Depresso outfit, promises refunds and free copies to affected Palworld buyers on its store",
+          "url": "https://digg.com/gaming/nm7m0rk8",
+          "source": "Digg"
+        },
+        {
+          "title": "Fortnite's new Palworld crossover brings 2 bonus rewards and a 1,500 V-Bucks perk",
+          "url": "https://www.gamingbible.com/news/fortnite-palworld-crossover-rewards-1500-v-bucks-049569-20261215",
+          "source": "GAMINGbible"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "sonny baker",
+      "traffic": 1000,
+      "trafficLabel": "1000+",
+      "pubDate": "Fri, 18 Dec 2026 03:30:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "Dizzying and dynamic England skittle South Africa to dominate second day of first Test",
+          "url": "https://www.theguardian.com/sport/2026/dec/18/dizzying-and-dynamic-england-skittle-south-africa-to-dominate-second-day-of-first-test",
+          "source": "The Guardian"
+        },
+        {
+          "title": "South Africa vs England: Baker, Robinson, Atkinson lead tourists in Johannesburg",
+          "url": "https://www.bbc.com/sport/cricket/articles/cj75225vg269o?xtor=AL-72-%5Bpartner%5D-%5Byahoo.north.america%5D-%5Bheadline%5D-%5Bsport%5D-%5Bbizdev%5D-%5Bisapi%5D",
+          "source": "BBC"
+        },
+        {
+          "title": "Nortje six-for dynamites England drive at the Wanderers",
+          "url": "https://www.cricket.com.au/news/4625475/match-report-south-africa-v-england-day-one-test-series-wtc-championship-anrich-nortje-asa-tribe-stats-latest-news",
+          "source": "cricket.com.au"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.1,
+      "printable": false,
+      "reasons": [
+        "Contains \"vs\" — commonly a protected mark or event name.",
+        "Mainstream news coverage — event-driven, not a durable merch niche."
+      ]
+    },
+    {
+      "title": "kasımpaşa vs fenerbahçe",
+      "traffic": 500,
+      "trafficLabel": "500+",
+      "pubDate": "Fri, 18 Dec 2026 08:20:00 -0800",
+      "geo": "US",
+      "newsItems": [
+        {
+          "title": "🚨 11'LER BELLİ OLDU | Kasımpaşa - Fenerbahçe maçı ne zaman, saat kaçta, hangi kanalda? (Süper Lig 16. hafta)",
+          "url": "https://www.fanatik.com.tr/fenerbahce/live-kasimpasa-fenerbahce-maci-ne-zaman-saat-kacta-hangi-kanalda-11ler-belli-oldu-2648542",
+          "source": "Fanatik"
+        },
+        {
+          "title": "Kasımpaşa maçı öncesi Fenerbahçe'de Nelson Semedo gelişmesi",
+          "url": "https://www.cumhuriyet.com.tr/spor/kasimpasa-maci-oncesi-fenerbahce-de-nelson-semedo-gelismesi-2566111",
+          "source": "Cumhuriyet"
+        },
+        {
+          "title": "Fenerbahçe'de sürpriz gelişme! Maça dakikalar kala kadrodan çıkarıldı",
+          "url": "https://spor.haber7.com/fenerbahce/haber/3686121-fenerbahcede-surpriz-gelisme-maca-dakikalar-kala-kadrodan-cikarildi",
+          "source": "Haber 7"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Contains \"vs\" — commonly a protected mark or event name."
+      ]
+    },
+    {
+      "title": "cj bailey",
+      "traffic": 500,
+      "trafficLabel": "500+",
+      "pubDate": "Fri, 18 Dec 2026 08:10:00 -0800",
+      "geo": "US",
+      "newsItems": [
+        {
+          "title": "CJ Bailey to transfer from NC State. Will Philip Rivers’ son play as a freshman?",
+          "url": "https://www.nytimes.com/athletic/7831178/2026/12/18/cj-bailey-nc-state-transfer-portal-philip-rivers/",
+          "source": "The New York Times"
+        },
+        {
+          "title": "NC State quarterback CJ Bailey plans to enter NCAA transfer portal",
+          "url": "https://sports.yahoo.com/college-football/articles/nc-state-quarterback-cj-bailey-155913964.html",
+          "source": "Yahoo Sports"
+        },
+        {
+          "title": "TRANSFER ALERT: QB CJ Bailey Will Enter the Transfer Portal",
+          "url": "https://insidepacksports.com/s/20030/transfer-alert-qb-cj-bailey-will-enter-the-transfer-portal",
+          "source": "Inside Pack Sports"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.1,
+      "printable": false,
+      "reasons": [
+        "Contains \"ncaa\" — commonly a protected mark or event name.",
+        "Mainstream news coverage — event-driven, not a durable merch niche."
+      ]
+    },
+    {
+      "title": "prince william jessie webb memorial",
+      "traffic": 500,
+      "trafficLabel": "500+",
+      "pubDate": "Fri, 18 Dec 2026 08:00:00 -0800",
+      "geo": "US",
+      "newsItems": [
+        {
+          "title": "Prince William Quietly Attends Memorial for Childhood Nanny Without Prince Harry",
+          "url": "https://people.com/prince-william-quietly-attends-memorial-service-childhood-nanny-jessie-webb-without-prince-harry-12392535",
+          "source": "People.com"
+        },
+        {
+          "title": "Prince William secretly attends memorial service for beloved former nanny – without Prince Harry",
+          "url": "https://www.hellomagazine.com/royalty/941830/prince-william-secretly-attends-memorial-service-former-nanny-jessie-webb-exclusive/",
+          "source": "HELLO!"
+        },
+        {
+          "title": "Prince William Attends Memorial Service of Beloved Person From Childhood Without Prince Harry",
+          "url": "https://www.instyle.com/prince-william-memorial-service-nanny-without-prince-harry-12392727",
+          "source": "InStyle"
+        }
+      ],
+      "trademarkRisk": "low",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": []
+    },
+    {
+      "title": "gemini helium",
+      "traffic": 500,
+      "trafficLabel": "500+",
+      "pubDate": "Fri, 18 Dec 2026 07:50:00 -0800",
+      "geo": "US",
+      "newsItems": [
+        {
+          "title": "Google launches Gemini Helium AI model that can cut coding costs",
+          "url": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html",
+          "source": "CNBC"
+        },
+        {
+          "title": "Google announces ‘Gemini Helium’ to replace one-month-old Hydrogen",
+          "url": "https://9to5google.com/2026/12/18/gemini-helium/",
+          "source": "9to5Google"
+        },
+        {
+          "title": "Google rolls out a faster, cheaper Gemini model as the AI race shifts to price",
+          "url": "https://finance.yahoo.com/technology/article/google-rolls-out-a-faster-cheaper-gemini-model-as-the-ai-race-shifts-to-price-160000046.html",
+          "source": "Yahoo Finance"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.1,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights).",
+        "Mainstream news coverage — event-driven, not a durable merch niche."
+      ]
+    },
+    {
+      "title": "farm bill",
+      "traffic": 500,
+      "trafficLabel": "500+",
+      "pubDate": "Fri, 18 Dec 2026 07:50:00 -0800",
+      "geo": "US",
+      "newsItems": [
+        {
+          "title": "Congress passes first farm bill in 8 years with major impacts to SNAP, pesticides and more",
+          "url": "https://www.cnn.com/2026/12/18/politics/farm-bill-snap-vote",
+          "source": "CNN"
+        },
+        {
+          "title": "Senate passes farm bill that delays some SNAP cuts, sending measure to Trump",
+          "url": "https://www.nbcnews.com/politics/congress/senate-passes-farm-bill-delays-snap-cuts-sending-measure-trump-rcna614507",
+          "source": "NBC News"
+        },
+        {
+          "title": "Farmers poised for some relief as Congress passes first new farm bill in 8 years",
+          "url": "https://www.washingtonpost.com/business/2026/12/18/farmers-get-relief-farm-bill-passes/",
+          "source": "The Washington Post"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights).",
+        "Mainstream news coverage — event-driven, not a durable merch niche.",
+        "Reads as news/current affairs (\"senate\") rather than an aesthetic."
+      ]
+    },
+    {
+      "title": "kasımpaşa vs fenerbahçe",
+      "traffic": 500,
+      "trafficLabel": "500+",
+      "pubDate": "Fri, 18 Dec 2026 08:10:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "Kasımpaşa vs Fenerbahçe: Turkish Süper Lig stats & head-to-head",
+          "url": "https://www.bbc.co.uk/sport/football/live/c65y170edwq4t",
+          "source": "BBC"
+        },
+        {
+          "title": "Kasimpasa vs Fenerbahce Prediction, Betting Tips, Lineups & Odds | 18 Dec 2026",
+          "url": "https://www.sportsgambler.com/betting-tips/football/kasimpasa-vs-fenerbahce-prediction-lineups-odds-2026-12-18/",
+          "source": "Sportsgambler"
+        },
+        {
+          "title": "Belözoğlu returns to Fenerbahçe bench against Kasımpaşa",
+          "url": "https://www.tufutbolero.com/en/news/belozoglu-returns-to-fenerbahce-bench-against-kasimpasa-23b032",
+          "source": "Tu Futbolero"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Contains \"vs\" — commonly a protected mark or event name.",
+        "Mainstream news coverage — event-driven, not a durable merch niche."
+      ]
+    },
+    {
+      "title": "swimming australia olympic swimmers feud",
+      "traffic": 500,
+      "trafficLabel": "500+",
+      "pubDate": "Fri, 18 Dec 2026 03:20:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "‘The girls carry the team’: Social media feud erupts between Olympic swimming stars",
+          "url": "https://www.smh.com.au/sport/swimming/the-girls-carry-the-team-social-media-feud-erupts-between-olympic-swimming-stars-20261218-p61nj7.html",
+          "source": "SMH.com.au"
+        },
+        {
+          "title": "Australian Swimmers Feud On Social Media Over Gender Divide: \"The Girls Carry The Team\"",
+          "url": "https://swimswam.com/australian-swimmers-feud-on-social-media-over-gender-divide-the-girls-carry-the-team/",
+          "source": "SwimSwam"
+        },
+        {
+          "title": "Olympic swimming feud exposed in ugly social media exchange: ‘Boys vs. girls’",
+          "url": "https://nypost.com/2026/12/18/sports/olympic-swimming-feud-exposed-in-ugly-social-media-exchange-boys-vs-girls/",
+          "source": "New York Post"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Contains \"vs\" — commonly a protected mark or event name."
+      ]
+    },
+    {
+      "title": "daniel radcliffe",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Fri, 18 Dec 2026 08:20:00 -0800",
+      "geo": "US",
+      "newsItems": [
+        {
+          "title": "'We had a great chat': New Harry Potter on meeting Daniel Radcliffe",
+          "url": "https://www.bbc.com/news/videos/cqn83d823z4no",
+          "source": "BBC"
+        },
+        {
+          "title": "‘Be nice to the crew,’ ‘really enjoy yourself’ and ‘steal as many props as you can’: How the original ‘Harry Potter’ cast is passing the wand to the new generation",
+          "url": "https://www.yahoo.com/entertainment/tv/article/be-nice-to-the-crew-really-enjoy-yourself-and-steal-as-many-props-as-you-can-how-the-original-harry-potter-cast-is-passing-the-wand-to-the-new-generation-130000668.html",
+          "source": "Yahoo"
+        },
+        {
+          "title": "‘Harry Potter’ Star Dominic McLaughlin Reveals How His Harry Will Be ‘More Cheeky, Sassy’ in New HBO Series (Exclusive)",
+          "url": "https://people.com/harry-potter-dominic-mclaughlin-bringing-more-cheeky-sassy-version-new-series-exclusive-12382215",
+          "source": "People.com"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.1,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights).",
+        "Mainstream news coverage — event-driven, not a durable merch niche."
+      ]
+    },
+    {
+      "title": "easton messer",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Fri, 18 Dec 2026 08:10:00 -0800",
+      "geo": "US",
+      "newsItems": [
+        {
+          "title": "Florida Atlantic’s Easton Messer closes in on 300 collegiate catches, eyes NFL shot",
+          "url": "https://apnews.com/article/easton-messer-florida-atlantic-nfl-931fc11e77013ddfe17e5d49f94a3fea",
+          "source": "AP News"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.1,
+      "printable": false,
+      "reasons": [
+        "Contains \"nfl\" — commonly a protected mark or event name.",
+        "Mainstream news coverage — event-driven, not a durable merch niche."
+      ]
+    },
+    {
+      "title": "detective",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Fri, 18 Dec 2026 07:50:00 -0800",
+      "geo": "US",
+      "newsItems": [
+        {
+          "title": "Antonio Spraggs says former Chicago Police Department Detective Reynaldo Guevara framed him for Chicago shooting and carjacking",
+          "url": "https://abc7chicago.com/post/antonio-spraggs-says-former-chicago-police-department-detective-reynaldo-guevara-framed-shooting-carjacking/20174927/",
+          "source": "ABC7 Chicago"
+        },
+        {
+          "title": "He spent 23 years in jail. He's one of dozens who say a Chicago police detective framed them",
+          "url": "https://www.yahoo.com/news/videos/spent-23-years-jail-hes-135721978.html",
+          "source": "Yahoo"
+        },
+        {
+          "title": "Wrongfully Convicted Chicago Police",
+          "url": "https://www.yoursun.com/ap/national/wrongfully-convicted-chicago-police/image_18bc216b-4774-5b71-ba75-42db5b79d8ed.html",
+          "source": "yoursun.com"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.1,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights).",
+        "Reads as news/current affairs (\"shooting\") rather than an aesthetic."
+      ]
+    },
+    {
+      "title": "why are prince harry and meghan markle traveling to california for christmas",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Fri, 18 Dec 2026 08:20:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "Exclusive | Prince Harry and Meghan Markle hiding out from the royals in California for Christmas: sources",
+          "url": "https://pagesix.com/2026/12/13/royal-family/prince-harry-and-meghan-markle-hiding-out-from-the-royals-in-california-for-christmas-sources/",
+          "source": "Page Six"
+        },
+        {
+          "title": "Why it is right to freeze out Harry and Meghan this Christmas",
+          "url": "https://www.telegraph.co.uk/news/2026/12/18/why-it-is-right-to-freeze-out-harry-meghan-this-christmas/",
+          "source": "The Telegraph"
+        },
+        {
+          "title": "Prince Harry and Meghan Markle returning to US in hours after Royal Family snub",
+          "url": "https://www.express.co.uk/news/royal/2274931/prince-harry-meghan-markle-us-return-royal-family",
+          "source": "Daily Express"
+        }
+      ],
+      "trademarkRisk": "low",
+      "podRelevance": 0.75,
+      "printable": true,
+      "reasons": [
+        "Matches print-on-demand vocabulary (\"christmas\")."
+      ]
+    },
+    {
+      "title": "sara cox",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Fri, 18 Dec 2026 08:20:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "'Makes you a fast runner!' - Breightmet gets unexpected shoutout on Radio 2",
+          "url": "https://www.theboltonnews.co.uk/news/26819193.breightmet-radio-2-shoutout-vernon-kay-sara-cox/",
+          "source": "The Bolton News"
+        },
+        {
+          "title": "Ask for advice, overshare and try the two-drinks trick: how to win at small talk",
+          "url": "https://www.theguardian.com/lifeandstyle/2026/dec/18/how-win-small-talk-party-sara-cox-philippa-perry-cariad-lloyd",
+          "source": "The Guardian"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.1,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights).",
+        "Mainstream news coverage — event-driven, not a durable merch niche."
+      ]
+    },
+    {
+      "title": "roberto martinez",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Fri, 18 Dec 2026 08:10:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "USMNT in final stages of hiring Roberto Martínez as next coach",
+          "url": "https://www.theguardian.com/football/2026/dec/18/usmnt-roberto-martinez-coach-hiring",
+          "source": "The Guardian"
+        },
+        {
+          "title": "Sources: Martínez near deal to replace Pochettino as USMNT coach",
+          "url": "https://www.espn.co.uk/football/story/_/id/50818700/roberto-martinez-usmnt-head-coach-pochettino",
+          "source": "ESPN"
+        },
+        {
+          "title": "Cherundolo revela conversaciones sobre su futuro con Estados Unidos",
+          "url": "https://www.espn.com.mx/futbol/nota/_/id/17633688/steve-cherundolo-futuro-seleccion-estados-unidos",
+          "source": "ESPN México"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.1,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights).",
+        "Mainstream news coverage — event-driven, not a durable merch niche."
+      ]
+    },
+    {
+      "title": "man utd transfer news",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Fri, 18 Dec 2026 07:50:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "Marcus Rashford: Man Utd boss Mauricio Pochettino happy after talks",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cm4gnnn93nzgo",
+          "source": "BBC"
+        },
+        {
+          "title": "Rashford summoned by Pochettino for discipline talks after nightclub visit",
+          "url": "https://www.telegraph.co.uk/football/2026/12/18/rashford-pochettino-talks-discipline-tape-nightclub-london/",
+          "source": "The Telegraph"
+        },
+        {
+          "title": "Mauricio Pochettino gives Marcus Rashford stern reminder after night out as Man Utd boss reveals talks over 'discipline'",
+          "url": "https://www.thesun.co.uk/sport/41433235/pochettino-rashford-nightclub-man-utd/",
+          "source": "The Sun"
+        }
+      ],
+      "trademarkRisk": "low",
+      "podRelevance": 0.1,
+      "printable": false,
+      "reasons": [
+        "Mainstream news coverage — event-driven, not a durable merch niche."
+      ]
+    },
+    {
+      "title": "strictly come dancing lacey turner",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Fri, 18 Dec 2026 07:40:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "Lacey Turner quit Strictly with suspected broken rib",
+          "url": "https://www.bbc.co.uk/news/articles/cwe85exggxx3o",
+          "source": "BBC"
+        },
+        {
+          "title": "Lacey Turner reveals the agonising injury that forced her out of Strictly Come Dancing",
+          "url": "https://www.mirror.co.uk/tv/tv-news/lacey-turner-reveals-agonising-injury-37973120",
+          "source": "The Mirror"
+        },
+        {
+          "title": "Strictly's Vito Coppola breaks silence on Lacey Turner's exit as he teases final \"special surprise\"",
+          "url": "https://www.digitalspy.com/tv/reality-tv/a74730822/strictly-come-dancing-lacey-turner-vito-coppola-surprise/",
+          "source": "Digital Spy"
+        }
+      ],
+      "trademarkRisk": "low",
+      "podRelevance": 0.1,
+      "printable": false,
+      "reasons": [
+        "Mainstream news coverage — event-driven, not a durable merch niche."
+      ]
+    },
+    {
+      "title": "jaclyn smith",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Fri, 18 Dec 2026 07:40:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "‘Charlie’s Angels’ Icon Jaclyn Smith, 81, Mounts a Plastic Reindeer as Her Husband Laughs",
+          "url": "https://www.yahoo.com/entertainment/celebrity/articles/charlie-angels-icon-jaclyn-smith-235757052.html",
+          "source": "Yahoo"
+        },
+        {
+          "title": "Jaclyn Smith on Life After Breast Cancer: “Don’t Postpone Happiness”",
+          "url": "https://oncodaily.com/stories/celebrities/jaclyn-smith",
+          "source": "Oncodaily"
+        },
+        {
+          "title": "Jaclyn Smith reflects on breast cancer and life today",
+          "url": "https://karlobag.eu/en/entertainment/jaclyn-smith-on-her-breast-cancer-battle-emotional-speech-from-the-charlie-s-ang-j4gzb/",
+          "source": "KarloBag.eu"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "rory mcilroy",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Fri, 18 Dec 2026 07:30:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "Rory McIlroy helping to design Ryder Cup course for 2031 in Spain",
+          "url": "https://www.sportsnet.ca/golf/article/rory-mcilroy-helping-to-design-ryder-cup-course-for-2031-in-spain/",
+          "source": "Sportsnet.ca"
+        },
+        {
+          "title": "Ryder Cup future sites: From Adare Manor to Congressional, here's what's next",
+          "url": "https://ca.sports.yahoo.com/news/ryder-cup-future-sites-adare-123041529.html",
+          "source": "Yahoo"
+        },
+        {
+          "title": "Rory McIlroy to co-design 2031 Ryder Cup course at Camiral",
+          "url": "https://www.bbc.com/sport/golf/articles/c699ezdydz7jo",
+          "source": "BBC"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.1,
+      "printable": false,
+      "reasons": [
+        "Contains \"cup\" — commonly a protected mark or event name.",
+        "Mainstream news coverage — event-driven, not a durable merch niche."
+      ]
+    },
+    {
+      "title": "dave ramsey",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Fri, 18 Dec 2026 07:30:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "'There's no such thing as a forever house': Dave Ramsey tells a debt-free couple earning $125,000 to skip their dream build",
+          "url": "https://fortune.com/2026/12/18/dave-ramsey-caller-dream-home-afford-15-year-mortgage/",
+          "source": "Fortune"
+        },
+        {
+          "title": "'There's No Such Thing as a Forever House': Dave Ramsey Says Dream Homes Justify Overspending",
+          "url": "https://finance.yahoo.com/real-estate/articles/theres-no-thing-forever-house-020008018.html",
+          "source": "Yahoo Finance"
+        },
+        {
+          "title": "The Pros and Cons of Claiming Social Security Earlier",
+          "url": "https://www.wsj.com/personal-finance/retirement/the-pros-and-cons-of-claiming-social-security-earlier-5f9f6a12",
+          "source": "WSJ"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.1,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights).",
+        "Mainstream news coverage — event-driven, not a durable merch niche."
+      ]
+    },
+    {
+      "title": "péninsule de crimée",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Fri, 18 Dec 2026 07:00:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "Guerre en Ukraine | Nouvelle attaque ukrainienne contre le pont de Crimée",
+          "url": "https://www.lapresse.ca/international/europe/2026-12-18/guerre-en-ukraine/nouvelle-attaque-ukrainienne-contre-le-pont-de-crimee.php",
+          "source": "La Presse"
+        },
+        {
+          "title": "Ukraine: le pont de Crimée de nouveau attaqué, une frappe fait trois morts à Louhansk selon Moscou",
+          "url": "https://www.rfi.fr/fr/europe/20261218-ukraine-le-pont-de-crim%C3%A9e-de-nouveau-attaqu%C3%A9-une-frappe-fait-trois-morts-%C3%A0-lougansk-selon-moscou",
+          "source": "RFI"
+        },
+        {
+          "title": "Ukraine en direct : Kiev a de nouveau attaqué le pont de Crimée, la circulation suspendue",
+          "url": "https://www.france24.com/fr/europe/20261218-guerre-ukraine-en-direct-kiev-attaque-pont-crimee-circulation-suspendue-declare-moscou-russie",
+          "source": "France 24"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "f1 news",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Fri, 18 Dec 2026 05:20:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "F1 news: Ex-F1 driver faces six years in jail amid Elvis car mystery",
+          "url": "https://speedcafe.com/f1-news-2026-adrian-sutil-court-case-fraud-what-happened-elvis-car-mercedes-supercars-latest-why/",
+          "source": "Speedcafe.com"
+        },
+        {
+          "title": "Former F1 driver facing lengthy prison sentence in major fraud case",
+          "url": "https://racingnews365.com/former-f1-driver-facing-lengthy-prison-sentence-in-major-fraud-case",
+          "source": "RacingNews365"
+        },
+        {
+          "title": "Adrian Sutil goes on trial over €48 million luxury car allegations",
+          "url": "https://www.grandprix.com/news/adrian-sutil-goes-on-trial-over-48-million-luxury-car-allegations.html",
+          "source": "Grandprix.com"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Contains \"f1\" — commonly a protected mark or event name.",
+        "Reads as news/current affairs (\"trial\") rather than an aesthetic."
+      ]
+    },
+    {
+      "title": "golf",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Fri, 18 Dec 2026 08:00:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "Rory McIlroy to co-design 2031 Ryder Cup course at Camiral",
+          "url": "https://www.bbc.co.uk/sport/golf/articles/c699ezdydz7jo",
+          "source": "BBC"
+        },
+        {
+          "title": "Rory McIlroy Announces Personal News Ahead of Uncertain 2027 PGA Tour Season",
+          "url": "https://sports.yahoo.com/golf/articles/rory-mcilroy-announces-personal-news-180642388.html",
+          "source": "Yahoo Sports"
+        },
+        {
+          "title": "Rory McIlroy lands new job as Ryder Cup venue designer after $7m investment",
+          "url": "https://talksport.com/golf/4772245/rory-mcilroy-new-job-ryder-cup-course-designer/",
+          "source": "talkSPORT"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.1,
+      "printable": false,
+      "reasons": [
+        "Contains \"season\" — commonly a protected mark or event name.",
+        "Mainstream news coverage — event-driven, not a durable merch niche."
+      ]
+    },
+    {
+      "title": "third man records",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Fri, 18 Dec 2026 07:50:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "Third Man Announces Olivia Rodrigo Live at Third Man Records",
+          "url": "https://thirdmanrecords.com/blogs/news/third-man-announces-olivia-rodrigo-live-at-third-man-records",
+          "source": "Third Man Records"
+        },
+        {
+          "title": "Olivia Rodrigo Announces Third Man Records Live Album",
+          "url": "https://www.rollingstone.com/music/music-news/olivia-rodrigo-third-man-records-live-album-book-of-love-1235678644/",
+          "source": "Rolling Stone"
+        },
+        {
+          "title": "Olivia Rodrigo Announces Live at Third Man Records Vinyl",
+          "url": "https://consequence.net/2026/12/olivia-rodrigo-live-at-third-man-records-vinyl/",
+          "source": "Consequence of Sound"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Contains \"album\" — commonly a protected mark or event name."
+      ]
+    },
+    {
+      "title": "yorkdale jam day",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Fri, 18 Dec 2026 08:20:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "Toronto police warn of disruptions at Yorkdale Mall",
+          "url": "https://toronto.citynews.ca/2026/12/18/toronto-police-yorkdale-mall-christmas/",
+          "source": "CityNews Toronto"
+        },
+        {
+          "title": "Toronto police to ramp up Yorkdale patrols over social media posts",
+          "url": "https://www.ctvnews.ca/toronto/video/live/2026/12/18/toronto-police-to-ramp-up-yorkdale-patrols-over-social-media-posts/",
+          "source": "CTV News"
+        },
+        {
+          "title": "Toronto Police warn of 'disruptive' activity planned at major mall this weekend",
+          "url": "https://www.blogto.com/city/2026/12/toronto-police-warn-disruptive-activity-mall-weekend/",
+          "source": "blogTO"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "john tuggle",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Fri, 18 Dec 2026 08:10:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "David Corenswet on Mr. Irrelevant, 'Superman: Man of Tomorrow' and DC Drama",
+          "url": "https://variety.com/2026/film/features/david-corenswet-mr-irrelevant-superman-man-of-tomorrow-dc-drama-1236975787/",
+          "source": "Variety"
+        },
+        {
+          "title": "Tom Cruise Showers Praise on Henry Cavill Superman Successor’s New Movie",
+          "url": "https://www.imdb.com/news/ni66157642/?ref_=nm_nwr_1",
+          "source": "IMDb"
+        },
+        {
+          "title": "Tom Cruise surprises a ‘Mr. Irrelevant’ screening, the film’s account says",
+          "url": "https://digg.com/entertainment/py1t8dal",
+          "source": "Digg"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Contains \"movie\" — commonly a protected mark or event name."
+      ]
+    },
+    {
+      "title": "zohran mamdani",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Fri, 18 Dec 2026 07:50:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "New York City Council passes Mamdani-backed bill on Amazon’s delivery practices",
+          "url": "https://www.cnn.com/2026/12/17/economy/amazon-delivery-new-york",
+          "source": "CNN"
+        },
+        {
+          "title": "How NYC’s delivery regulation bill targeting Amazon could become a national blueprint",
+          "url": "https://www.foxbusiness.com/politics/how-nycs-delivery-regulation-bill-targeting-amazon-could-become-national-blueprint",
+          "source": "Fox Business"
+        },
+        {
+          "title": "New York City moves to regulate Amazon deliveries as company threatens new fees",
+          "url": "https://www.thestar.com/news/world/united-states/new-york-city-moves-to-regulate-amazon-deliveries-as-company-threatens-new-fees/article_b7139001-60ee-5279-8c68-e24b66972d9a.html",
+          "source": "Toronto Star"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.1,
+      "printable": false,
+      "reasons": [
+        "Contains \"city\" — commonly a protected mark or event name.",
+        "Mainstream news coverage — event-driven, not a durable merch niche."
+      ]
+    },
+    {
+      "title": "sri lanka national cricket team",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Fri, 18 Dec 2026 07:50:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "IND vs SL 2026/27, IND vs SL 3rd ODI Match Preview - Sri Lanka seek a slice of history in Ahmedabad decider",
+          "url": "https://www.cricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-3rd-odi-1529237/match-preview",
+          "source": "Cricinfo"
+        },
+        {
+          "title": "Sri Lanka wins the toss and decides to bowl against India in the second ODI cricket match",
+          "url": "https://www.winnipegfreepress.com/uncategorized/2026/12/16/sri-lanka-wins-the-toss-and-decides-to-bowl-against-india-in-the-second-odi-cricket-match",
+          "source": "Winnipeg Free Press"
+        },
+        {
+          "title": "Ahmedabad weather forecast for India vs. Sri Lanka: Chances of rain, average temperatures for 3rd ODI",
+          "url": "https://www.sportingnews.com/in/cricket/news/ahmedabad-weather-forecast-india-sri-lanka-chances-rain-temperatures-3rd-odi/966ac69eac508ee2dd299d1f",
+          "source": "Sporting News"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.1,
+      "printable": false,
+      "reasons": [
+        "Contains \"vs\" — commonly a protected mark or event name.",
+        "Reads as news/current affairs (\"weather\") rather than an aesthetic."
+      ]
+    },
+    {
+      "title": "disney +",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Fri, 18 Dec 2026 07:10:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "Disney World’s New Soap Shop Sets Opening Date",
+          "url": "https://www.disneytouristblog.com/disney-worlds-new-soap-shop-sets-opening-date/",
+          "source": "Disney Tourist Blog"
+        },
+        {
+          "title": "Basin on the Boardwalk Opens at Disney's BoardWalk With Largest Store on Walt Disney World Property",
+          "url": "https://wdwnt.com/2026/12/basin-on-the-boardwalk-opens-at-disneys-boardwalk-with-largest-store-on-walt-disney-world-property/",
+          "source": "WDW News Today"
+        },
+        {
+          "title": "Basin Replaces Longtime BoardWalk Art Gallery Ahead of Christmas Crowds",
+          "url": "https://insidethemagic.net/2026/12/basin-replaces-longtime-boardwalk-art-gallery-ahead-of-christmas-crowds-bwb1/",
+          "source": "Inside the Magic"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "florence pugh",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Fri, 18 Dec 2026 05:00:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "Heidi Klum and Daughter Lou Samuel, 17, Step Out in Contrasting Looks at Avengers: Doomsday Premiere",
+          "url": "https://people.com/heidi-klum-steps-out-with-daughter-lou-samuel-17-at-avengers-doomsday-premiere-12381331",
+          "source": "People.com"
+        },
+        {
+          "title": "Florence Pugh style: Her best fashion from the Dune: Part Three, Avengers: Doomsday and East of Eden red carpets",
+          "url": "https://www.nine.com.au/lifestyle/fashion-beauty/florence-pugh-style-red-carpet-fashion-dune-part-three-avengers-doomsday-east-of-eden-20261215-p61mon.html",
+          "source": "Nine.com.au"
+        },
+        {
+          "title": "Heidi Klum and Lou Samuel Do Mother-Daughter Monochrome Dressing With a Festive Twist",
+          "url": "https://www.vogue.com/article/heidi-klum-and-lou-samuel-mother-daughter-monochrome-festive-dressing-2026-12-16",
+          "source": "Vogue"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Contains \"premiere\" — commonly a protected mark or event name."
+      ]
+    },
+    {
+      "title": "chris evans",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Fri, 18 Dec 2026 04:50:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "Scarlett Johansson Has Something to Say About Chris Evans’ Life After Marriage",
+          "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/scarlett-johansson-something-chris-evans-154311075.html",
+          "source": "Yahoo"
+        },
+        {
+          "title": "Scarlett Johansson Gushes Over Longtime Friend & ‘Avengers’ Co-Star Chris Evans Becoming a Dad",
+          "url": "https://www.imdb.com/news/ni66157268/",
+          "source": "IMDb"
+        },
+        {
+          "title": "Scarlett Johansson Gushes Over Longtime Friend & ‘Avengers’ Co-Star Chris Evans Becoming a Dad",
+          "url": "https://www.justjared.com/2026/12/16/scarlett-johansson-gushes-over-longtime-friend-avengers-co-star-chris-evans-becoming-a-dad/",
+          "source": "Just Jared"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "timothee chalamet",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Fri, 18 Dec 2026 04:30:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "‘Dune: Part Three’ is shaping up to be the blockbuster brand partner of the year",
+          "url": "https://www.marketingbrew.com/stories/dune-brand-partnerships-strategy-cerave-kfc-glamnetic",
+          "source": "Marketing Brew"
+        },
+        {
+          "title": "From Abu Dhabi to Jordan, the Shooting Locations Behind ‘Dune’ are Worth an Overnight",
+          "url": "https://www.prestigeonline.com/th/lifestyle/travel/dune-shooting-locations-liwa-wadi-rum-where-to-stay/",
+          "source": "Prestige Online Singapore"
+        },
+        {
+          "title": "Jordan To Iceland: Destinations That Bring Timothée Chalamet's 'Dune: Part Three' To Life",
+          "url": "https://www.travelandleisureasia.com/sea/destinations/jordan-to-iceland-shooting-locations-that-bring-timothee-chalamets-dune-part-three-to-life/",
+          "source": "Travel and Leisure Asia"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.1,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights).",
+        "Reads as news/current affairs (\"shooting\") rather than an aesthetic."
+      ]
+    },
+    {
+      "title": "marco jansen",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Fri, 18 Dec 2026 04:20:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "Pietersen: Jansen IPL speculation has affected his Test performance",
+          "url": "https://www.cricinfo.com/story/eng-vs-sa-tests-pietersen-jansen-ipl-speculation-has-affected-his-test-performance-1567583",
+          "source": "Cricinfo"
+        },
+        {
+          "title": "'Unfounded and factually incorrect': Cricket South Africa breaks silence on Marco Jansen's reported PSL N",
+          "url": "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/unfounded-and-factually-incorrect-cricket-south-africa-breaks-silence-on-marco-jansens-reported-psl-noc-snub/articleshow/136847800.cms",
+          "source": "The Times of India"
+        },
+        {
+          "title": "Temba Bavuma's Big IPL Warning After Overseas Stars Opt For PSL, Joe Root Reacts To Mega Deals",
+          "url": "https://www.ndtvprofit.com/sports/temba-bavumas-big-ipl-warning-after-overseas-stars-opt-for-psl-joe-root-reacts-to-mega-deals-12477283",
+          "source": "NDTV Profit"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "one championship",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Fri, 18 Dec 2026 04:20:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "The Inner Circle 43 And ONE Friday Fights 183 – Results And Highlights For Every Match",
+          "url": "https://www.onefc.com/news/the-inner-circle-43-and-one-friday-fights-183-results-and-highlights-for-every-match/",
+          "source": "ONE Championship"
+        },
+        {
+          "title": "The Inner Circle 43 Main Event Result: Nabil Anane Bulldozes Nico Carrillo To Seize ONE Featherweight Muay Thai World Title",
+          "url": "https://www.onefc.com/news/the-inner-circle-43-main-event-result-nabil-anane-bulldozes-nico-carrillo-to-seize-one-featherweight-muay-thai-world-title/",
+          "source": "ONE Championship"
+        },
+        {
+          "title": "17-Year-Old Fighter Sandro Bosi Looks To Close 2026 With A Statement At ONE Friday Fights 183",
+          "url": "https://www.beinsports.com/en-us/mixed-martial-arts/one-championship/articles/17-year-old-fighter-sandro-bosi-looks-to-close-2026-with-a-statement-at-one-friday-fights-183-2026-12-17",
+          "source": "beIN SPORTS"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Contains \"match\" — commonly a protected mark or event name."
+      ]
+    },
+    {
+      "title": "내일 날씨",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Fri, 18 Dec 2026 03:00:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "'주말 더 춥다' 서울 영하 5도‥일요일 또다시 눈·비",
+          "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/10001675_37004.html",
+          "source": "MBC 뉴스"
+        },
+        {
+          "title": "내일 서울 체감 -7도 강추위…일요일 곳곳 눈비",
+          "url": "https://www.yonhapnewstv.co.kr/news/MYH20261218152251II0",
+          "source": "연합뉴스TV"
+        },
+        {
+          "title": "주말에 패딩 다시 꺼내세요…체감 영하 10도 한파에 눈까지",
+          "url": "https://news.jtbc.co.kr/article/NB12333608",
+          "source": "JTBC"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    }
+  ],
+  "youtube": [],
+  "printfulBestsellers": [],
+  "etsyNiches": [],
+  "drawBrief": {
+    "generatedFor": "2026-12-18",
+    "basis": "model-inferred",
+    "disclaimer": "Model-inferred design direction, not demand data. Evergreen niches lead; trending searches only modulate them, because daily trending topics are mostly news and sport and rarely make sellable (or legally safe) merch.",
+    "lead": {
+      "niche": "Plant parent",
+      "motifs": [
+        "single-line monstera",
+        "propagation station",
+        "terracotta row"
+      ],
+      "suggestedProducts": [
+        "mug",
+        "tote bag",
+        "poster"
+      ],
+      "why": "Evergreen rotation.",
+      "market": null
+    },
+    "support": {
+      "niche": "Cosy reading",
+      "motifs": [
+        "cat on a book stack",
+        "tea and paperback",
+        "library window light"
+      ],
+      "market": null
+    },
+    "blankSuggestion": null,
+    "timelyHooks": [
+      {
+        "topic": "why are prince harry and meghan markle traveling to california for christmas",
+        "geo": "GB",
+        "traffic": "200+",
+        "trademarkRisk": "low",
+        "caution": "Verify trademark/likeness clearance before printing anything tied to a trending topic."
+      }
+    ],
+    "timelyHookNote": "1 trending topic(s) passed filtering. Still verify clearance yourself."
+  }
+}
