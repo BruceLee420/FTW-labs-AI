@@ -1,0 +1,1312 @@
+{
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-20T15:57:18.623Z",
+  "sources": [
+    {
+      "id": "google_trends_rss:US",
+      "status": "ok",
+      "count": 10,
+      "license": "public_first_party_feed",
+      "confidence": "medium"
+    },
+    {
+      "id": "google_trends_rss:GB",
+      "status": "ok",
+      "count": 10,
+      "license": "public_first_party_feed",
+      "confidence": "medium"
+    },
+    {
+      "id": "google_trends_rss:CA",
+      "status": "ok",
+      "count": 10,
+      "license": "public_first_party_feed",
+      "confidence": "medium"
+    },
+    {
+      "id": "google_trends_rss:AU",
+      "status": "ok",
+      "count": 10,
+      "license": "public_first_party_feed",
+      "confidence": "medium"
+    },
+    {
+      "id": "youtube_data_api",
+      "status": "not_configured",
+      "note": "Set YOUTUBE_API_KEY to enable."
+    },
+    {
+      "id": "printful_catalog_bestsellers",
+      "status": "not_configured",
+      "note": "Set PRINTFUL_TOKEN to enable."
+    },
+    {
+      "id": "etsy_open_api_v3",
+      "status": "not_configured",
+      "note": "Set ETSY_API_KEY as 'keystring:sharedsecret'."
+    }
+  ],
+  "errors": [],
+  "counts": {
+    "trends": 40,
+    "trendsPrintable": 0,
+    "youtube": 0,
+    "printfulBestsellers": 0,
+    "etsyNiches": 0
+  },
+  "trends": [
+    {
+      "title": "arsenal vs man utd",
+      "traffic": 10000,
+      "trafficLabel": "10000+",
+      "pubDate": "Sun, 20 Dec 2026 07:20:00 -0800",
+      "geo": "US",
+      "newsItems": [
+        {
+          "title": "Arsenal vs Manchester United: Premier League preview, team news, stats & head-to-head",
+          "url": "https://www.bbc.com/sport/football/live/c5j9mkye87kkt",
+          "source": "BBC"
+        },
+        {
+          "title": "Marcus Rashford set to start for Manchester United vs. Arsenal - The Athletic",
+          "url": "https://www.nytimes.com/athletic/7877107/2026/12/20/marcus-rashford-manchester-united-team-news/",
+          "source": "The New York Times"
+        },
+        {
+          "title": "Raya: “We expect a very difficult game”",
+          "url": "https://www.arsenal.com/news/raya-we-expect-a-very-difficult-game-aCOdU8k8OwiY",
+          "source": "Arsenal.com"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Contains \"vs\" — commonly a protected mark or event name.",
+        "Mainstream news coverage — event-driven, not a durable merch niche."
+      ]
+    },
+    {
+      "title": "al-nassr vs al kholood",
+      "traffic": 5000,
+      "trafficLabel": "5000+",
+      "pubDate": "Sun, 20 Dec 2026 07:20:00 -0800",
+      "geo": "US",
+      "newsItems": [
+        {
+          "title": "Al Nassr vs Al Kholood: How to watch, Live Stream, TV Channel and Time for a Saudi Super Cup game on Decemb...",
+          "url": "https://bolavip.com/en/soccer/al-nassr-vs-al-kholood-how-to-watch-live-stream-tv-channel-and-time-for-a-saudi-super-cup-game-on-december-20-2026",
+          "source": "Bolavip US"
+        },
+        {
+          "title": "Bento: Super Cup title just two wins away",
+          "url": "https://www.ysscores.com/en/news/14127894/bento-super-cup-title-just-two-wins-away",
+          "source": "YSscores"
+        },
+        {
+          "title": "Ange Postecoglou hopes Cristiano Ronaldo keeps scoring in Saudi Super Cup semifinal after ‘brilliant’ run",
+          "url": "https://worldsoccertalk.com/news/ange-postecoglou-hopes-cristiano-ronaldo-keeps-scoring-in-saudi-super-cup-semifinal-after-brilliant-run/",
+          "source": "World Soccer Talk"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Contains \"vs\" — commonly a protected mark or event name."
+      ]
+    },
+    {
+      "title": "iron man return secret wars",
+      "traffic": 1000,
+      "trafficLabel": "1000+",
+      "pubDate": "Sun, 20 Dec 2026 07:40:00 -0800",
+      "geo": "US",
+      "newsItems": [
+        {
+          "title": "Avengers: Secret Wars Fans Think Movie Will Introduce an RDJ Who’s More Evil Than Doctor Doom",
+          "url": "https://www.yahoo.com/entertainment/movies/articles/avengers-secret-wars-fans-think-172223764.html",
+          "source": "Yahoo"
+        },
+        {
+          "title": "Avengers: Doomsday Confirms Historic Main Character Change for Secret Wars",
+          "url": "https://www.cbr.com/avengers-doomsday-confirms-historic-main-character-change-for-secret-wars/",
+          "source": "Comic Book Resources"
+        },
+        {
+          "title": "Is Doctor Doom A Tony Stark Variant? What We Learn In Avengers: Doomsday",
+          "url": "https://www.bgr.com/2349146/doctor-doom-tony-stark-variant-avengers-doomsday-explained/",
+          "source": "BGR"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Contains \"movie\" — commonly a protected mark or event name."
+      ]
+    },
+    {
+      "title": "arsenal vs man utd",
+      "traffic": 1000,
+      "trafficLabel": "1000+",
+      "pubDate": "Sun, 20 Dec 2026 07:40:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "Arsenal vs Manchester United: Premier League preview, team news, stats & head-to-head",
+          "url": "https://www.bbc.com/sport/football/live/c5j9mkye87kkt",
+          "source": "BBC"
+        },
+        {
+          "title": "Arsenal vs. Man United team news, lineups: Marcus Rashford starts",
+          "url": "https://www.espn.com/soccer/story/_/id/50837657/marcus-rashford-starts-arsenal-vs-manchester-united-team-news",
+          "source": "ESPN"
+        },
+        {
+          "title": "Preview: Arsenal v Manchester United",
+          "url": "https://www.arsenal.com/news/preview-arsenal-v-manchester-united-ag0cd6c4vAeK",
+          "source": "Arsenal.com"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Coverage from espn.com — league/studio/label IP very likely.",
+        "Mainstream news coverage — event-driven, not a durable merch niche."
+      ]
+    },
+    {
+      "title": "sunderland vs palace",
+      "traffic": 1000,
+      "trafficLabel": "1000+",
+      "pubDate": "Sun, 20 Dec 2026 05:20:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "Watch Sunderland vs Crystal Palace live today: Who is broadcasting the match on TV and via live stream?",
+          "url": "https://www.goal.com/en-au/news/live-stream-online-tv-where-to-watch-sunderland-v-crystal-palace/blt7fd979c4f3bf25f9",
+          "source": "Goal.com"
+        },
+        {
+          "title": "Crystal Palace’s Quinten Timber fells Sunderland to book Carabao Cup semi-final",
+          "url": "https://www.theguardian.com/football/2026/dec/16/crystal-palace-sunderland-carabao-cup-quarter-final-match-report",
+          "source": "The Guardian"
+        },
+        {
+          "title": "Sunderland vs Crystal Palace Confirmed Lineups",
+          "url": "https://www.whoscored.com/news/h6Wo6-VH0Ei9ha3SoCOYmQ/show/cng112-20261220-sunderland-vs-crystal-palace-confirmed-lineup-1797771381",
+          "source": "WhoScored.com"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Contains \"vs\" — commonly a protected mark or event name.",
+        "Mainstream news coverage — event-driven, not a durable merch niche."
+      ]
+    },
+    {
+      "title": "nottm forest vs everton",
+      "traffic": 1000,
+      "trafficLabel": "1000+",
+      "pubDate": "Sun, 20 Dec 2026 05:20:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "Premier League: Palace lead Sunderland, Brighton and Forest in front",
+          "url": "https://www.bbc.com/sport/football/live/cvy0exr9wpj7t",
+          "source": "BBC"
+        },
+        {
+          "title": "Sunderland v Crystal Palace, Brighton v Ipswich, Nottingham Forest v Everton: Premier League – live",
+          "url": "https://www.theguardian.com/football/live/2026/dec/20/brighton-ipswich-nottingham-forest-everton-sunderland-crystal-palace-premier-league-live-updates",
+          "source": "The Guardian"
+        },
+        {
+          "title": "Berrada b*llocks bites Man Utd again as Palace win desperation derby",
+          "url": "https://www.football365.com/news/crystal-palace-2-1-man-utd-mateta-heaven-maguire-omar-berrada-worst-defence",
+          "source": "Football365"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0.35,
+      "printable": false,
+      "reasons": [
+        "Contains \"vs\" — commonly a protected mark or event name.",
+        "Mainstream news coverage — event-driven, not a durable merch niche.",
+        "Matches print-on-demand vocabulary (\"forest\")."
+      ]
+    },
+    {
+      "title": "brandon aiyuk",
+      "traffic": 500,
+      "trafficLabel": "500+",
+      "pubDate": "Sun, 20 Dec 2026 07:40:00 -0800",
+      "geo": "US",
+      "newsItems": [
+        {
+          "title": "Brandon Aiyuk, on comeback trail, misses 1st practice since joining Commanders",
+          "url": "https://www.espn.com/nfl/story/_/id/50811924/brandon-aiyuk-misses-1st-practice-joining-commanders",
+          "source": "ESPN"
+        },
+        {
+          "title": "Brandon Aiyuk's Commanders debut remains on hold as Adam Peters addresses WR's status",
+          "url": "https://www.cbssports.com/nfl/news/brandon-aiyuks-commanders-debut-gm-adam-peters/",
+          "source": "CBS Sports"
+        },
+        {
+          "title": "Hilarious Brandon Aiyuk update is just the early Christmas present 49ers fans needed",
+          "url": "https://ninernoise.com/hilarious-brandon-aiyuk-update-early-christmas-present-49ers-fans-needed",
+          "source": "Niner Noise"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Coverage from espn.com — league/studio/label IP very likely."
+      ]
+    },
+    {
+      "title": "bernie sanders",
+      "traffic": 500,
+      "trafficLabel": "500+",
+      "pubDate": "Sun, 20 Dec 2026 07:40:00 -0800",
+      "geo": "US",
+      "newsItems": [
+        {
+          "title": "Washington Readies for Senator A.O.C.",
+          "url": "https://www.newyorker.com/news/the-lede/washington-readies-for-senator-aoc",
+          "source": "The New Yorker"
+        },
+        {
+          "title": "NY Republicans are eager to challenge AOC for Senate seat",
+          "url": "https://www.usatoday.com/story/news/politics/2026/12/12/new-york-republicans-challenge-aoc-senate-seat/93153370007/",
+          "source": "USA Today"
+        },
+        {
+          "title": "Democrats push Jon Ossoff toward a 2028 presidential run",
+          "url": "https://thehill.com/homenews/campaign/6276161-jon-ossoff-ga-senate-reelection/",
+          "source": "The Hill"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights).",
+        "Mainstream news coverage — event-driven, not a durable merch niche.",
+        "Reads as news/current affairs (\"senate\") rather than an aesthetic."
+      ]
+    },
+    {
+      "title": "senator john kennedy",
+      "traffic": 500,
+      "trafficLabel": "500+",
+      "pubDate": "Sun, 20 Dec 2026 07:30:00 -0800",
+      "geo": "US",
+      "newsItems": [
+        {
+          "title": "Southern charm, sharp questions: Senator Kennedy seizes Washington spotlight",
+          "url": "https://www.reuters.com/legal/government/southern-charm-sharp-questions-senator-kennedy-seizes-washington-spotlight-2026-12-19/",
+          "source": "Reuters"
+        },
+        {
+          "title": "One of Congress’ Best Nvidia Interrogators Is a Louisiana Republican",
+          "url": "https://www.bloomberg.com/opinion/articles/2026-12-18/lutnick-s-nvidia-defense-didn-t-survive-six-minutes-with-john-kennedy",
+          "source": "Bloomberg"
+        },
+        {
+          "title": "‘Kennedy, you’re crazy.’ The Louisiana senator is the rare Trump ally willing to cross him.",
+          "url": "https://www.bostonglobe.com/2026/12/18/nation/senator-john-kennedy-louisiana/",
+          "source": "The Boston Globe"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights).",
+        "Mainstream news coverage — event-driven, not a durable merch niche.",
+        "Reads as news/current affairs (\"congress\") rather than an aesthetic."
+      ]
+    },
+    {
+      "title": "harrison armstrong",
+      "traffic": 500,
+      "trafficLabel": "500+",
+      "pubDate": "Sun, 20 Dec 2026 07:30:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "Harrison Armstrong Everton backlash vindicated as January transfer priority named",
+          "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/harrison-armstrong-everton-transfer-moyes-35078503",
+          "source": "Liverpool Echo"
+        },
+        {
+          "title": "Chelsea 'keeping an eye on' one of David Moyes' favourite Everton players, January move possible",
+          "url": "https://theprideoflondon.com/chelsea-keeping-an-eye-on-one-of-david-moyes-favourite-everton-players-january-move-possible",
+          "source": "The Pride of London"
+        },
+        {
+          "title": "Matt Law on what could trigger a Chelsea bid for Everton midfielder in January",
+          "url": "https://www.talkchelsea.net/transfers/law-chelsea-bid-everton-midfielder/",
+          "source": "Talk Chelsea"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "al-nassr vs al kholood",
+      "traffic": 500,
+      "trafficLabel": "500+",
+      "pubDate": "Sun, 20 Dec 2026 07:30:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "Al Nassr vs Al Kholood: How to watch, Live Stream, TV Channel and Time for a Saudi Super Cup game on Decemb...",
+          "url": "https://bolavip.com/en/soccer/al-nassr-vs-al-kholood-how-to-watch-live-stream-tv-channel-and-time-for-a-saudi-super-cup-game-on-december-20-2026",
+          "source": "Bolavip US"
+        },
+        {
+          "title": "Bento: Super Cup title just two wins away",
+          "url": "https://www.ysscores.com/en/news/14127894/bento-super-cup-title-just-two-wins-away",
+          "source": "YSscores"
+        },
+        {
+          "title": "Ange Postecoglou hopes Cristiano Ronaldo keeps scoring in Saudi Super Cup semifinal after ‘brilliant’ run",
+          "url": "https://worldsoccertalk.com/news/ange-postecoglou-hopes-cristiano-ronaldo-keeps-scoring-in-saudi-super-cup-semifinal-after-brilliant-run/",
+          "source": "World Soccer Talk"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Contains \"vs\" — commonly a protected mark or event name."
+      ]
+    },
+    {
+      "title": "brad marchand",
+      "traffic": 500,
+      "trafficLabel": "500+",
+      "pubDate": "Sun, 20 Dec 2026 07:30:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "Panthers’ Marchand given game misconduct after catching Flames’ Nemec up high",
+          "url": "https://www.sportsnet.ca/nhl/video/panthers-marchand-given-game-misconduct-after-catching-flames-nemec-up-high/",
+          "source": "Sportsnet.ca"
+        },
+        {
+          "title": "Panthers Eject Brad Marchand During Win Over Flames",
+          "url": "https://cwibc.co.id/en/panthers-eject-brad-marchand-flames",
+          "source": "cwibc.co.id"
+        },
+        {
+          "title": "\"Florida is by far the dirtiest team\": NHL fans rip Brad Marchand for sucker punching Simon Nemec",
+          "url": "https://www.sportskeeda.com/us/nhl/news-florida-far-dirtiest-team-nhl-fans-rip-brad-marchand-sucker-punching-simon-nemec",
+          "source": "Sportskeeda"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Contains \"game\" — commonly a protected mark or event name."
+      ]
+    },
+    {
+      "title": "brighton vs ipswich town",
+      "traffic": 500,
+      "trafficLabel": "500+",
+      "pubDate": "Sun, 20 Dec 2026 05:40:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "Brighton vs Ipswich LIVE: Premier League score, updates and commentary",
+          "url": "https://www.espn.com.au/football/story/_/id/50836729/brighton-hove-albion-ipswich-town-live-premier-league-updates",
+          "source": "ESPN"
+        },
+        {
+          "title": "Brighton vs Ipswich Town Predictions, Lineups, Odds & Tips: Troubled Tractor Boys lose again",
+          "url": "https://www.goal.com/en/betting/tips/brighton-vs-ipswich-town-predictions-20-12-2026/A%3Ablt92936eace75d31a7",
+          "source": "Goal.com"
+        },
+        {
+          "title": "📉 Ipswich Town set unwanted Premier League record against Brighton",
+          "url": "https://onefootball.com/en/news/ipswich-town-set-unwanted-premier-league-record-against-brighton-43997000",
+          "source": "OneFootball"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Contains \"vs\" — commonly a protected mark or event name."
+      ]
+    },
+    {
+      "title": "paris fc vs sochaux",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Sun, 20 Dec 2026 07:40:00 -0800",
+      "geo": "US",
+      "newsItems": [
+        {
+          "title": "Paris FC vs Sochaux: Coupe de France stats & head-to-head",
+          "url": "https://www.bbc.com/sport/football/live/c6ly5kzwg4q3t",
+          "source": "BBC"
+        },
+        {
+          "title": "Paris FC vs Sochaux prediction and betting tips 20 December 2026",
+          "url": "https://dailysports.net/predictions/can-fc-paris-return-to-winning-ways-against-sochaux-prediction-december-20-2026/",
+          "source": "Dailysports"
+        },
+        {
+          "title": "Paris vs Sochaux: match statistics and data",
+          "url": "https://betmines.com/matches/predictions-paris-sochaux_19912741",
+          "source": "BetMines"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Contains \"vs\" — commonly a protected mark or event name.",
+        "Mainstream news coverage — event-driven, not a durable merch niche."
+      ]
+    },
+    {
+      "title": "bigg boss telugu season 10 winner",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Sun, 20 Dec 2026 07:40:00 -0800",
+      "geo": "US",
+      "newsItems": [
+        {
+          "title": "Bigg Boss Telugu 10 Winner is Thrigun, reveals SCREEN poll",
+          "url": "https://indianexpress.com/article/entertainment/telugu/bigg-boss-telugu-10-winner-is-thrigun-reveals-screen-poll-11012835/",
+          "source": "The Indian Express"
+        },
+        {
+          "title": "Bigg Boss Telugu 10: Mukesh’s Emotional AV Strikes a Chord",
+          "url": "https://www.telugu360.com/bigg-boss-telugu-10-mukeshs-emotional-av-strikes-a-chord/",
+          "source": "Telugu360"
+        },
+        {
+          "title": "Bigg Boss 10 Telugu voting ends; top 3 and winner finalized",
+          "url": "https://flipit.money/flips/bigg-boss-10-telugu-voting-ends-top-3-and-winner-finalized",
+          "source": "FlipItMoney"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Contains \"season\" — commonly a protected mark or event name."
+      ]
+    },
+    {
+      "title": "beşiktaş vs rizespor",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Sun, 20 Dec 2026 07:30:00 -0800",
+      "geo": "US",
+      "newsItems": [
+        {
+          "title": "İtaliano: Çocuklar ellerinden geleni yapacaktır",
+          "url": "https://www.fotospor.com.tr/besiktas/italiano-cocuklar-ellerinden-geleni-yapacaktir-719716",
+          "source": "Fotospor"
+        },
+        {
+          "title": "Beşiktaş Milano’yu zorladı, Fenerbahçe Şutları Tutmadı, Anadolu Efes Evinde Güldü - Erçe Aktaş - Köşe Yazıları",
+          "url": "https://www.tv100.com/besiktas-milanoyu-zorladi-fenerbahce-sutlari-tutmadi-anadolu-efes-evinde-guldu-makale-883772",
+          "source": "tv100 Haber"
+        },
+        {
+          "title": "Beşiktaş Fuzul EuroLeague’de Olimpia Milan İle Karşılaşıyor",
+          "url": "https://www.bolgegundemi.com/spor/besiktas/besiktas-fuzul-euroleaguede-olimpia-milan-ile-karsilasiyor-260866.html",
+          "source": "Bölge Gündemi"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Contains \"vs\" — commonly a protected mark or event name."
+      ]
+    },
+    {
+      "title": "paris fc",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Sun, 20 Dec 2026 07:30:00 -0800",
+      "geo": "US",
+      "newsItems": [
+        {
+          "title": "Olympique Lyonnais vs. AS Nancy-Lorraine",
+          "url": "https://decrypt.co/predict/olympique-lyonnais-vs-as-nancy-lorraine--pwjla",
+          "source": "Decrypt"
+        },
+        {
+          "title": "Hoek vs Alkmaar Preview: KNVB Beker Prediction and Tips",
+          "url": "https://www.football.com/gh/news/177326",
+          "source": "Football.com"
+        },
+        {
+          "title": "Wouter Goes: 'This is not normal'",
+          "url": "https://www.goal.com/en/news/wouter-goes-this-is-not-normal/blt4dc3d826d54319b4",
+          "source": "Goal.com"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Contains \"vs\" — commonly a protected mark or event name."
+      ]
+    },
+    {
+      "title": "brennan johnson",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Sun, 20 Dec 2026 07:40:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "Brennan Johnson transfer is now inevitable, he's blown his last Everton chance",
+          "url": "https://www.footballinsider247.com/everton/brennan-johnson-transfer-is-now-inevitable-hes-blown-his-last-everton-chance",
+          "source": "Football Insider"
+        },
+        {
+          "title": "Everton Team News For Nottingham Forest Trip",
+          "url": "https://www.evertonfc.com/news/2026/december/18/everton-team-news-for-nottingham-forest-trip/",
+          "source": "Everton FC"
+        },
+        {
+          "title": "What David Moyes is sick of saying to his Everton players as he shares Brennan Johnson talks",
+          "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/david-moyes-everton-nottingham-forest-35078710",
+          "source": "Liverpool Echo"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "paris fc",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Sun, 20 Dec 2026 07:40:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "Paris FC vs Sochaux: Coupe de France stats & head-to-head",
+          "url": "https://www.bbc.co.uk/sport/football/live/c6ly5kzwg4q3t",
+          "source": "BBC"
+        },
+        {
+          "title": "Paris vs Sochaux Predictions, Picks & Odds – 20/12/2026",
+          "url": "https://www.toffeeweb.com/int/paris-vs-sochaux-predictions-picks-odds-20-12-2026/",
+          "source": "ToffeeWeb"
+        },
+        {
+          "title": "Paris FC vs Sochaux: where to watch today (Sun 20 Dec, 13:45)",
+          "url": "https://www.tufutbolero.com/en/match/paris-fc-sochaux-coupe-de-france-2026-27-round-1",
+          "source": "Tu Futbolero"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.1,
+      "printable": false,
+      "reasons": [
+        "Contains \"vs\" — commonly a protected mark or event name.",
+        "Mainstream news coverage — event-driven, not a durable merch niche."
+      ]
+    },
+    {
+      "title": "beşiktaş vs rizespor",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Sun, 20 Dec 2026 07:30:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "İtaliano: Çocuklar ellerinden geleni yapacaktır",
+          "url": "https://www.fotospor.com.tr/besiktas/italiano-cocuklar-ellerinden-geleni-yapacaktir-719716",
+          "source": "Fotospor"
+        },
+        {
+          "title": "Beşiktaş Milano’yu zorladı, Fenerbahçe Şutları Tutmadı, Anadolu Efes Evinde Güldü - Erçe Aktaş - Köşe Yazıları",
+          "url": "https://www.tv100.com/besiktas-milanoyu-zorladi-fenerbahce-sutlari-tutmadi-anadolu-efes-evinde-guldu-makale-883772",
+          "source": "tv100 Haber"
+        },
+        {
+          "title": "Beşiktaş Fuzul EuroLeague’de Olimpia Milan İle Karşılaşıyor",
+          "url": "https://www.bolgegundemi.com/spor/besiktas/besiktas-fuzul-euroleaguede-olimpia-milan-ile-karsilasiyor-260866.html",
+          "source": "Bölge Gündemi"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Contains \"vs\" — commonly a protected mark or event name."
+      ]
+    },
+    {
+      "title": "go ahead eagles vs ajax",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Sun, 20 Dec 2026 07:30:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "Go Ahead Eagles vs Ajax: Dutch Eredivisie stats & head-to-head",
+          "url": "https://www.bbc.co.uk/sport/football/live/ck0jx0ez5n99t",
+          "source": "BBC"
+        },
+        {
+          "title": "Preview: Go Ahead Eagles vs. Ajax - prediction, team news, lineups",
+          "url": "https://www.sportsmole.co.uk/football/go-ahead-eagles/preview/go-ahead-eagles-vs-ajax-prediction-team-news-lineups_611449.html",
+          "source": "Sports Mole"
+        },
+        {
+          "title": "Go Ahead Eagles vs Ajax Prediction, Betting Tips, Lineups & Odds | 20 Dec 2026",
+          "url": "https://www.sportsgambler.com/betting-tips/football/go-ahead-eagles-vs-ajax-prediction-lineups-odds-2026-12-20/",
+          "source": "Sportsgambler"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Contains \"vs\" — commonly a protected mark or event name.",
+        "Mainstream news coverage — event-driven, not a durable merch niche."
+      ]
+    },
+    {
+      "title": "economy",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Sun, 20 Dec 2026 07:30:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "Will Burnham’s 10-year plan really change Britain? This family’s story shows the scale of the challenge | John Harris",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/20/andy-burnham-10-year-plan-britain-family-challenge",
+          "source": "The Guardian"
+        },
+        {
+          "title": "The ten-year plan is not just waffle, it’s practically feudal",
+          "url": "https://www.thetimes.com/comment/columnists/article/ten-year-plan-medieval-feudalism-andy-burnham-dts2qbw9z",
+          "source": "The Times"
+        },
+        {
+          "title": "Andy Burnham: ‘My wife and I agreed that going for the No 10 job had to be all or nothing’",
+          "url": "https://observer.co.uk/news/politics/article/andy-burnham-my-wife-and-i-agreed-that-going-for-the-no-10-job-had-to-be-all-or-nothing",
+          "source": "The Observer"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.1,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights).",
+        "Mainstream news coverage — event-driven, not a durable merch niche."
+      ]
+    },
+    {
+      "title": "vince vaughn",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Sun, 20 Dec 2026 07:30:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "Apple TV Has Plenty of Buzzy Shows. But I Find Myself Reaching For One Underrated Gem.",
+          "url": "https://slate.com/culture/2026/12/bad-monkey-season-2-apple-tv-show-vince-vaughn.html",
+          "source": "Slate"
+        },
+        {
+          "title": "Vince Vaughn Movies and TV Shows: Bad Monkey to Fred Claus",
+          "url": "https://adigitalboom.com/culture/vince-vaughn-movies-and-tv-shows/",
+          "source": "Digital Boom"
+        },
+        {
+          "title": "Vince Vaughn’s Near-Perfect Apple TV Crime Thriller Makes ‘MobLand’ Feel Small",
+          "url": "https://movieweb.com/bad-monkey-mobland-comparison/",
+          "source": "MovieWeb"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "vladimir poutine",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Sun, 20 Dec 2026 07:30:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "Guerre en Ukraine : « L’objectif de Vladimir Poutine est de faire entériner le principe qu’un Etat peut obtenir, par la seule force, une modification officielle des frontières »",
+          "url": "https://www.lemonde.fr/idees/article/2026/12/20/guerre-en-ukraine-l-objectif-de-vladimir-poutine-est-de-faire-enteriner-le-principe-qu-un-etat-peut-obtenir-par-la-seule-force-une-modification-officielle-des-frontieres_6823742_3232.html",
+          "source": "Le Monde.fr"
+        },
+        {
+          "title": "Le Kremlin durcit la répression contre les civils dans les territoires ukrainiens occupés",
+          "url": "https://www.ukrinform.fr/rubric-society/4195744-le-kremlin-durcit-la-repression-contre-les-civils-dans-les-territoires-ukrainiens-occupes.html",
+          "source": "Actualités Ukrinform"
+        },
+        {
+          "title": "Au G20, face à Trump et Poutine, l’honneur des mots de l’Europe pour l’Ukraine",
+          "url": "https://www.liberation.fr/idees-et-debats/editorial/au-g20-face-a-trump-et-poutine-lhonneur-des-mots-de-leurope-pour-lukraine-20261215_5KVTZG3MNJGD5LC6JGRCVGTZAM/",
+          "source": "Libération"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "protect college sports act",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Sun, 20 Dec 2026 07:30:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "So, what does the Protect College Sports Act actually do?",
+          "url": "https://www.espn.com/college-sports/story/_/id/50820581/protect-college-sports-act-explained",
+          "source": "ESPN"
+        },
+        {
+          "title": "It actually happened: Congress has stepped in to ‘save college sports.’ But now comes the hard part",
+          "url": "https://www.nytimes.com/athletic/7875739/2026/12/20/protect-college-sports-act-passes/",
+          "source": "The New York Times"
+        },
+        {
+          "title": "Senate passes Protect College Sports Act, a blow to college hockey's talent pool",
+          "url": "https://www.grandforksherald.com/sports/und-hockey/senate-passes-protect-college-sports-act-a-blow-to-college-hockeys-talent-pool",
+          "source": "Grand Forks Herald"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Coverage from espn.com — league/studio/label IP very likely.",
+        "Mainstream news coverage — event-driven, not a durable merch niche.",
+        "Reads as news/current affairs (\"senate\") rather than an aesthetic."
+      ]
+    },
+    {
+      "title": "drake batherson",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Sun, 20 Dec 2026 07:20:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "OTT@CHI: Batherson scores goal against Drew Commesso",
+          "url": "https://www.nhl.com/video/topic/highlights/ott-chi-batherson-scores-goal-against-drew-commesso-6409956408112",
+          "source": "NHL.com"
+        },
+        {
+          "title": "OTT@CHI: Batherson scores PPG against Drew Commesso",
+          "url": "https://www.nhl.com/senators/video/ott-chi-batherson-scores-ppg-against-drew-commesso-6409955690112",
+          "source": "NHL.com"
+        },
+        {
+          "title": "Senators’ Batherson charges in for sick wraparound goal",
+          "url": "https://www.sportsnet.ca/nhl/video/senators-batherson-charges-in-for-sick-wraparound-goal/",
+          "source": "Sportsnet.ca"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Coverage from nhl.com — league/studio/label IP very likely."
+      ]
+    },
+    {
+      "title": "solstice 2026",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Sun, 20 Dec 2026 07:20:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "When is the Winter Solstice, the shortest day and longest night of 2026?",
+          "url": "https://www.theweathernetwork.com/en/news/science/explainers/when-is-the-winter-solstice-the-shortest-day-longest-night-of-2026",
+          "source": "The Weather Network"
+        },
+        {
+          "title": "Wayback Wednesday: The Longest Night on the Prairies",
+          "url": "https://discovermoosejaw.com/articles/wayback-wednesday-the-longest-night-on-the-prairies",
+          "source": "DiscoverMooseJaw"
+        },
+        {
+          "title": "Short Story",
+          "url": "https://www.nytimes.com/2026/12/19/briefing/short-story.html",
+          "source": "The New York Times"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.1,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights).",
+        "Mainstream news coverage — event-driven, not a durable merch niche."
+      ]
+    },
+    {
+      "title": "al-nassr vs al kholood",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Sun, 20 Dec 2026 07:40:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "Al Nassr vs Al Kholood: How to watch, Live Stream, TV Channel and Time for a Saudi Super Cup game on Decemb...",
+          "url": "https://bolavip.com/en/soccer/al-nassr-vs-al-kholood-how-to-watch-live-stream-tv-channel-and-time-for-a-saudi-super-cup-game-on-december-20-2026",
+          "source": "Bolavip US"
+        },
+        {
+          "title": "Bento: Super Cup title just two wins away",
+          "url": "https://www.ysscores.com/en/news/14127894/bento-super-cup-title-just-two-wins-away",
+          "source": "YSscores"
+        },
+        {
+          "title": "Ange Postecoglou hopes Cristiano Ronaldo keeps scoring in Saudi Super Cup semifinal after ‘brilliant’ run",
+          "url": "https://worldsoccertalk.com/news/ange-postecoglou-hopes-cristiano-ronaldo-keeps-scoring-in-saudi-super-cup-semifinal-after-brilliant-run/",
+          "source": "World Soccer Talk"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Contains \"vs\" — commonly a protected mark or event name."
+      ]
+    },
+    {
+      "title": "celta vs atlético",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Sun, 20 Dec 2026 07:10:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "Preview: Celta Vigo vs Atletico Madrid - prediction, team news, lineups",
+          "url": "https://www.sportsmole.co.uk/football/atletico-madrid/preview/celta-vigo-vs-atletico-prediction-team-news-lineups_611495.html",
+          "source": "Sports Mole"
+        },
+        {
+          "title": "Celta - Atletico LIVE. LALIGA EA Sports latest updates",
+          "url": "https://www.marca.com/en/soccer/laliga-ea-sports/celta-atletico/2026/12/20/01_0101_20261220_176_175-live.html",
+          "source": "MARCA"
+        },
+        {
+          "title": "Simeone: My new year's wish is good health and to win titles for Atletico",
+          "url": "https://m.allfootballapp.com/news/La-Liga/Simeone-My-new-years-wish-is-good-health-and-to-win-titles-for-Atletico/6254009",
+          "source": "AllFootball"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Contains \"vs\" — commonly a protected mark or event name."
+      ]
+    },
+    {
+      "title": "rangers vs hearts",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Sun, 20 Dec 2026 06:50:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "Why McInnes was frustrated at his own players in 1st half vs Hearts",
+          "url": "https://www.rangersnews.uk/match/ryan-mcgowan-spots-derek-mcinnes-frustration-with-rangers-defence-against-hearts/",
+          "source": "Rangers News"
+        },
+        {
+          "title": "Hearts have free hit at Ibrox as future Blooms and short-termism saps Old Firm",
+          "url": "https://www.theguardian.com/football/2026/dec/19/hearts-free-hit-rangers-tony-bloom",
+          "source": "The Guardian"
+        },
+        {
+          "title": "Watch Rangers vs Heart of Midlothian live today: Who is broadcasting the match on TV and via live stream?",
+          "url": "https://www.goal.com/en-au/news/live-stream-online-tv-where-to-watch-rangers-v-heart-of-midlothian/bltb24ba4ca83e94c46",
+          "source": "Goal.com"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Contains \"vs\" — commonly a protected mark or event name.",
+        "Mainstream news coverage — event-driven, not a durable merch niche."
+      ]
+    },
+    {
+      "title": "bigg boss 20 winner",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Sun, 20 Dec 2026 05:10:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "Bigg Boss 20 Winner LIVE Updates: Salman Khan interacts with finalists; Qazi Touqeer, Scout OP, Yung DSA, Gullu and Arishfa Khan fight for trophy",
+          "url": "https://indianexpress.com/article/entertainment/television/bigg-boss-20-finale-winner-live-updates-vote-results-salman-khan-11011677/",
+          "source": "The Indian Express"
+        },
+        {
+          "title": "Bigg Boss 20 Awards: Qazi Touqeer the entertainer, Love Gill the villain, a look at titles contestants didn't know they needed | Hindustan Times",
+          "url": "https://www.hindustantimes.com/entertainment/tv/bigg-boss-20-awards-qazi-touqeer-the-entertainer-love-gill-the-villain-a-look-at-titles-contestants-didnt-know-they-needed-101797758958938.html",
+          "source": "Hindustan Times"
+        },
+        {
+          "title": "Bigg Boss 20 Highlights: Qazi-Manish's 'Professor' moment to Scout-Love's bond, here's a controversial recap",
+          "url": "https://www.indiatvnews.com/photos/entertainment-bigg-boss-20-highlights-qazi-manish-professor-moment-to-scoutop-love-gill-s-bond-here-s-a-controversial-recap-2026-12-20-1062305",
+          "source": "India TV News"
+        }
+      ],
+      "trademarkRisk": "low",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": []
+    },
+    {
+      "title": "내일 날씨",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Sun, 20 Dec 2026 04:50:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "눈 드문 영남에 대설특보…출근길 눈길 주의",
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8743583",
+          "source": "KBS 뉴스"
+        },
+        {
+          "title": "전국 올겨울 최강 추위…동해안 곳곳 눈비",
+          "url": "https://www.yonhapnewstv.co.kr/news/MYH20261220181432xu5",
+          "source": "연합뉴스TV"
+        },
+        {
+          "title": "서울은 맑은데 강원엔 함박눈…남쪽 저기압이 몰고 온 추위",
+          "url": "https://news.jtbc.co.kr/article/NB12333910",
+          "source": "JTBC"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "charlton vs arsenal",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Sun, 20 Dec 2026 04:30:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "Charlton Athletic 0-3 Arsenal: Charlton score two own goals in WSL defeat",
+          "url": "https://www.bbc.com/sport/football/live/cj20qvgxlz34t",
+          "source": "BBC"
+        },
+        {
+          "title": "Team news: Two changes at The Valley",
+          "url": "https://www.arsenal.com/news/team-news-two-changes-at-the-valley-aHQiG2W3abif",
+          "source": "Arsenal.com"
+        },
+        {
+          "title": "Mariona back in the squad for Arsenal against Charlton, Baum starts",
+          "url": "https://arseblog.news/2026/12/mariona-back-in-the-squad-for-arsenal-against-charlton-baum-starts/",
+          "source": "Arseblog News"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Contains \"vs\" — commonly a protected mark or event name.",
+        "Mainstream news coverage — event-driven, not a durable merch niche."
+      ]
+    },
+    {
+      "title": "uta arad - „u” cluj",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Sun, 20 Dec 2026 07:40:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "UTA Arad - ”U” Cluj 0-0, ACUM, pe Digi Sport 1. ”Șepcile Roșii” au avut prima ocazie a meciului",
+          "url": "https://www.digisport.ro/fotbal/liga-1/uta-arad-u-cluj-live-video-1700-la-digi-sport-1-oaspetii-au-trei-victorii-la-rand-4672191",
+          "source": "Digi Sport"
+        },
+        {
+          "title": "Cum vede Chipciu lupta pentru play-off: „Acestea cinci clar, iar noi suntem la nivel cu Rapid și cu Dinamo”",
+          "url": "https://www.gsp.ro/fotbal/liga-1/cum-vede-chipciu-lupta-pentru-play-off-acestea-cinci-clar-iar-noi-suntem-la-nivel-cu-rapid-si-cu-dinamo-1010585.html",
+          "source": "GSP"
+        },
+        {
+          "title": "Mihalcea mizează și pe presiunea pusă de public",
+          "url": "https://www.aradon.ro/ut-arad/mihalcea-mizeaza-si-pe-presiunea-pusa-de-public-2287047/",
+          "source": "aradon"
+        }
+      ],
+      "trademarkRisk": "low",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": []
+    },
+    {
+      "title": "crystal palace f.c. standings",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Sun, 20 Dec 2026 07:40:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "Premier League: Crystal Palace 2-1 Manchester United - Thomas Frank post-match interview",
+          "url": "https://www.bbc.co.uk/sport/football/videos/c9y7r128ge00o",
+          "source": "BBC"
+        },
+        {
+          "title": "Mateta double deepens Pochettino’s relegation fears as Crystal Palace beat Manchester United",
+          "url": "https://www.theguardian.com/football/2026/dec/13/crystal-palace-manchester-united-premier-league-match-report",
+          "source": "The Guardian"
+        },
+        {
+          "title": "Crystal Palace 2-1 Man Utd: Jean-Philippe Mateta double condemns Mauricio Pochettino's side to defeat as Palace claim vital win",
+          "url": "https://www.skysports.com/football/news/13622350/crystal-palace-2-1-man-utd-jean-philippe-mateta-double-condemns-pochettinos-side-to-defeat-as-palace-claim-vital-win",
+          "source": "Sky Sports"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Coverage from skysports.com — league/studio/label IP very likely.",
+        "Mainstream news coverage — event-driven, not a durable merch niche."
+      ]
+    },
+    {
+      "title": "castanet vs marseille",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Sun, 20 Dec 2026 07:40:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "Castanet vs Marseille: Coupe de France stats & head-to-head",
+          "url": "https://www.bbc.com/sport/football/live/cj1dvwzrkdx1t",
+          "source": "BBC"
+        },
+        {
+          "title": "Castanet US vs Marseille: Where to Watch, TV Channel, Live Stream and Kick-off Time",
+          "url": "https://www.goal.com/en/news/live-stream-online-tv-where-to-watch-castanet-us-v-marseille/blte448a09405389f83",
+          "source": "Goal.com"
+        },
+        {
+          "title": "Castanet US vs Marseille prediction and betting tips 20 December 2026",
+          "url": "https://dailysports.net/predictions/a-stroll-for-the-storied-club-france-cup-prediction-castanet-vs-marseille/",
+          "source": "Dailysports"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Contains \"vs\" — commonly a protected mark or event name.",
+        "Mainstream news coverage — event-driven, not a durable merch niche."
+      ]
+    },
+    {
+      "title": "darío osorio",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Sun, 20 Dec 2026 07:30:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "📸 Crystal Palace star at the centre of extraordinary first-half drama",
+          "url": "https://sports.yahoo.com/soccer/articles/crystal-palace-star-centre-extraordinary-150800804.html",
+          "source": "Yahoo Sports"
+        },
+        {
+          "title": "Dario Osorio makes English football history for Crystal Palace after completing never-before-seen feat",
+          "url": "https://www.sportbible.com/football/dario-osorio-english-football-history-crystal-palace-321890-20261220",
+          "source": "SPORTbible"
+        },
+        {
+          "title": "Crystal Palace’s Dario Osorio has second yellow rescinded before scoring against Sunderland",
+          "url": "https://www.independent.co.uk/sport/football/dario-osorio-crystal-palace-sunderland-second-yellow-goal-premier-league-b3105933.html",
+          "source": "The Independent"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "21 décembre",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Sun, 20 Dec 2026 07:30:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "Prévisions météo pour le 21 décembre 2026 | Hô Chi Minh-Ville : Ciel partiellement nuageux la nuit, pas de pluie ; ensoleillé la journée.",
+          "url": "https://www.vietnam.vn/fr/du-bao-thoi-tiet-ngay-21-12-2026-tp-ho-chi-minh-dem-it-may-khong-mua-ban-ngay-troi-nang",
+          "source": "Vietnam.vn"
+        },
+        {
+          "title": "Prévisions météo pour le 21 décembre : Hanoï bénéficiera d'un temps ensoleillé l'après-midi, mais la température chutera brutalement à 10 degrés Celsius.",
+          "url": "https://www.vietnam.vn/fr/du-bao-thoi-tiet-ngay-21-12-ha-noi-hung-nang-trua-chieu-troi-ret-dam-10-do",
+          "source": "Vietnam.vn"
+        },
+        {
+          "title": "Les éboueurs travaillent par un froid glacial : leur service n'est pas terminé tant que tous les déchets n'ont pas été ramassés.",
+          "url": "https://www.vietnam.vn/fr/cong-nhan-ve-sinh-moi-truong-trong-nhung-ngay-gia-ret-het-rac-moi-het-gio",
+          "source": "Vietnam.vn"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.1,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights).",
+        "Reads as news/current affairs (\"météo\") rather than an aesthetic."
+      ]
+    },
+    {
+      "title": "clippers",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Sun, 20 Dec 2026 07:30:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "Pacers vs Clippers Player Prop Bets Tonight – NBA, Dec. 20",
+          "url": "https://sports.betmgm.com/en/blog/nba/pacers-clippers-player-prop-bets-picks-nba-dec-20-jaa/",
+          "source": "BetMGM US"
+        },
+        {
+          "title": "Los Angeles plays Indiana, aims to break home losing streak",
+          "url": "https://www.foxsports.com/articles/nba/los-angeles-plays-indiana-aims-to-break-home-losing-streak",
+          "source": "FOX Sports"
+        },
+        {
+          "title": "IND Pacers @ LA Clippers Prediction & Odds - Pro Basketball (M)",
+          "url": "https://og.com/markets/ind-pacers-at-la-clippers-2026-12-20-nhkvoe",
+          "source": "OG Prediction Markets"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Contains \"vs\" — commonly a protected mark or event name."
+      ]
+    },
+    {
+      "title": "pike",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Sun, 20 Dec 2026 06:40:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "Christa Pike’s sister shares horror details on death row survivor’s recovery",
+          "url": "https://www.the-sun.com/news/17465900/christa-pike-sister-botched-execution-injuries/",
+          "source": "The Sun"
+        },
+        {
+          "title": "Christa Pike's sister speaks out for the first time as she shares update on her condition",
+          "url": "https://www.unilad.com/news/crime/christa-pike-sister-speaks-out-first-time-993963-20261219",
+          "source": "UNILAD"
+        },
+        {
+          "title": "Christa Pike's TERRIFYING Ordeal After Failed Execution, Sister Reveals Murder Convict's Plight",
+          "url": "https://timesofindia.indiatimes.com/videos/international/christa-pikes-terrifying-ordeal-after-failed-execution-sister-reveals-murder-convicts-plight/videoshow/136876243.cms",
+          "source": "The Times of India"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.1,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights).",
+        "Reads as news/current affairs (\"death\") rather than an aesthetic."
+      ]
+    }
+  ],
+  "youtube": [],
+  "printfulBestsellers": [],
+  "etsyNiches": [],
+  "drawBrief": {
+    "generatedFor": "2026-12-20",
+    "basis": "model-inferred",
+    "disclaimer": "Model-inferred design direction, not demand data. Evergreen niches lead; trending searches only modulate them, because daily trending topics are mostly news and sport and rarely make sellable (or legally safe) merch.",
+    "lead": {
+      "niche": "Seasonal spooky",
+      "motifs": [
+        "friendly ghost",
+        "vintage pumpkin label",
+        "black cat crescent"
+      ],
+      "suggestedProducts": [
+        "graphic tee",
+        "sticker",
+        "mug"
+      ],
+      "why": "Evergreen rotation.",
+      "market": null
+    },
+    "support": {
+      "niche": "Dark academia",
+      "motifs": [
+        "etched owl",
+        "stacked antique books",
+        "marginalia typography"
+      ],
+      "market": null
+    },
+    "blankSuggestion": null,
+    "timelyHooks": [],
+    "timelyHookNote": "No trending search today passed both the printability and trademark-safety filters. That is a normal result — most days, evergreen is the better bet."
+  }
+}
