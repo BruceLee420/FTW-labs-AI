@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-26",
-  "generatedAt": "2026-12-26T16:46:20.465Z",
+  "date": "2026-12-27",
+  "generatedAt": "2026-12-27T17:16:25.878Z",
   "sources": [
     {
       "id": "google_trends_rss:US",
@@ -49,33 +49,96 @@
   "errors": [],
   "counts": {
     "trends": 40,
-    "trendsPrintable": 1,
+    "trendsPrintable": 0,
     "youtube": 0,
     "printfulBestsellers": 0,
     "etsyNiches": 0
   },
   "trends": [
     {
-      "title": "bill parcells",
-      "traffic": 20000,
-      "trafficLabel": "20000+",
-      "pubDate": "Sat, 26 Dec 2026 06:50:00 -0800",
+      "title": "man utd vs nottm forest",
+      "traffic": 10000,
+      "trafficLabel": "10000+",
+      "pubDate": "Sun, 27 Dec 2026 07:40:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "Premier League: Bottom side Man Utd have goal disallowed against Nottm Forest",
+          "url": "https://www.bbc.com/sport/football/live/cmzx919g7xz3t",
+          "source": "BBC"
+        },
+        {
+          "title": "Pochettino names team to face Forest",
+          "url": "https://www.manutd.com/en/news/mauricio-pochettino-names-team-to-face-forest",
+          "source": "Manchester United"
+        },
+        {
+          "title": "Man Utd vs Nottingham Forest LIVE! Premier League score updates, news, prediction, line-ups and how to watch or stream",
+          "url": "https://www.skysports.com/football/live-blog/13626779/man-utd-vs-nottingham-forest-live-premier-league-score-updates-news-prediction-line-ups-and-how-to-watch-or-stream",
+          "source": "Sky Sports"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0.35,
+      "printable": false,
+      "reasons": [
+        "Coverage from skysports.com — league/studio/label IP very likely.",
+        "Mainstream news coverage — event-driven, not a durable merch niche.",
+        "Matches print-on-demand vocabulary (\"forest\")."
+      ]
+    },
+    {
+      "title": "coventry vs chelsea",
+      "traffic": 5000,
+      "trafficLabel": "5000+",
+      "pubDate": "Sun, 27 Dec 2026 05:10:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "Coventry 1-3 Chelsea: Premier League – as it happened",
+          "url": "https://www.theguardian.com/football/live/2026/dec/27/coventry-city-v-chelsea-premier-league-live",
+          "source": "The Guardian"
+        },
+        {
+          "title": "Joao Pedro injury news, latest update on Chelsea superstar who came off after scoring hat trick at Coventry",
+          "url": "https://www.nbcsports.com/soccer/news/joao-pedro-injury-news-latest-update-on-chelsea-superstar-who-came-off-after-scoring-hat-trick-at-coventry",
+          "source": "NBC Sports"
+        },
+        {
+          "title": "Coventry 1-3 Chelsea highlights",
+          "url": "https://www.skysports.com/football/live-blog/13626782/coventry-vs-chelsea-live-premier-league-score-updates-news-prediction-line-ups-and-how-to-watch-or-stream",
+          "source": "Sky Sports"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Coverage from skysports.com — league/studio/label IP very likely.",
+        "Mainstream news coverage — event-driven, not a durable merch niche."
+      ]
+    },
+    {
+      "title": "chicago bears football",
+      "traffic": 2000,
+      "trafficLabel": "2000+",
+      "pubDate": "Sun, 27 Dec 2026 08:40:00 -0800",
       "geo": "US",
       "newsItems": [
         {
-          "title": "The True Story Behind Mr. Irrelevant , and the Last NFL Draft Pick Who Became a Giant",
-          "url": "https://time.com/article/2026/12/25/mr-irrelevant-john-tuggle-true-story/",
-          "source": "Time Magazine"
-        },
-        {
-          "title": "'Mr. Irrelevant': John Tuggle's story delivers as a Giants tear-jerker",
-          "url": "https://www.espn.com/nfl/story/_/id/50869839/mr-irrelevant-new-york-giants-movie",
+          "title": "Sources: Bears' Kyle Monangai avoided major injury on Zaire Franklin leg grab",
+          "url": "https://www.espn.com/nfl/story/_/id/50891303/sources-bears-kyle-monangai-avoids-major-knee-injury",
           "source": "ESPN"
         },
         {
-          "title": "‘Mr. Irrelevant’ Review: The Last One Picked",
-          "url": "https://www.nytimes.com/2026/12/24/movies/mr-irrelevant-review.html",
-          "source": "The New York Times"
+          "title": "Bears Hope Kyle Monangai Returns For Playoff Push After MCL Sprain",
+          "url": "https://sports.yahoo.com/nfl/articles/bears-hope-kyle-monangai-returns-165225249.html",
+          "source": "Yahoo Sports"
+        },
+        {
+          "title": "Packers LB Zaire Franklin says his family was threatened after play with Bears RB Kyle Monangai",
+          "url": "https://www.nbcnews.com/sports/nfl/packers-zaire-franklin-family-threatened-play-bears-monangai-rcna616506",
+          "source": "NBC News"
         }
       ],
       "trademarkRisk": "high",
@@ -87,26 +150,173 @@
       ]
     },
     {
-      "title": "melbourne stars vs perth scorchers standings",
-      "traffic": 20000,
-      "trafficLabel": "20000+",
-      "pubDate": "Sat, 26 Dec 2026 06:00:00 -0800",
+      "title": "michael buble",
+      "traffic": 2000,
+      "trafficLabel": "2000+",
+      "pubDate": "Sun, 27 Dec 2026 09:00:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "Michael Bublé Celebrates Being Most Streamed Artist This Christmas with Childhood Photo",
+          "url": "https://www.yahoo.com/entertainment/music/articles/michael-bubl-celebrates-being-most-031230362.html",
+          "source": "Yahoo"
+        },
+        {
+          "title": "Michael Buble Holiday Classics Gain Streaming Attention",
+          "url": "https://cwibc.co.id/en/buble-holiday-classics-streaming",
+          "source": "cwibc.co.id"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "neige quebec",
+      "traffic": 2000,
+      "trafficLabel": "2000+",
+      "pubDate": "Sun, 27 Dec 2026 08:00:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "Après un Noël sans neige | Une bordée pourrait frapper le sud du Québec lundi",
+          "url": "https://www.lapresse.ca/actualites/environnement/2026-12-26/apres-un-noel-sans-neige/une-bordee-pourrait-frapper-le-sud-du-quebec-lundi.php",
+          "source": "La Presse"
+        },
+        {
+          "title": "Plusieurs régions du Québec pourraient recevront de la neige et du grésil",
+          "url": "https://www.lenouvelliste.ca/actualites/2026/12/27/plusieurs-regions-du-quebec-pourraient-recevront-de-la-neige-et-du-gresil-FBJREE74RNHNBBQ6FOZSNIWFD4/",
+          "source": "Le Nouvelliste"
+        },
+        {
+          "title": "Des quantités importantes de neige pourraient tomber sur le Québec",
+          "url": "https://www.ledevoir.com/actualites/environnement/1034921/quantites-neige-significatives-pourraient-tomber-quebec",
+          "source": "Le Devoir"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "man utd vs nottm forest",
+      "traffic": 2000,
+      "trafficLabel": "2000+",
+      "pubDate": "Sun, 27 Dec 2026 07:40:00 -0800",
       "geo": "AU",
       "newsItems": [
         {
-          "title": "Big Bash League 2026-27 LIVE: Perth Scorchers vs Melbourne Stars - cricket score & commentary",
-          "url": "https://www.bbc.com/sport/cricket/live/cqevr2w8xydjt",
-          "source": "BBC"
+          "title": "Man United vs. Nottingham Forest LIVE: Premier League score, updates and commentary",
+          "url": "https://www.espn.com.au/football/story/_/id/50891415/man-united-nottingham-forest-live-premier-league-updates",
+          "source": "ESPN"
         },
         {
-          "title": "New recruits leads Stars to drought-breaking win over Scorchers",
-          "url": "https://www.cricket.com.au/news/4628127/match-report-perth-scorchers-v-melbourne-stars-bbl-16-big-bash-league-marsh-connolly-morris-richardson-maxwell-harper-overton",
-          "source": "cricket.com.au"
+          "title": "Manchester United v Nottingham Forest: Premier League – live",
+          "url": "https://www.theguardian.com/football/live/2026/dec/27/manchester-united-v-nottingham-forest-premier-league-live?page=with:block-6b313ee48f0850f334e6661d",
+          "source": "The Guardian"
         },
         {
-          "title": "BBL Squad: Allen named for Boxing Day in Perth",
-          "url": "https://www.melbournestars.com.au/news/4627811/bbl-squad-allen-in-for-boxing-day-debut",
-          "source": "Melbourne Stars"
+          "title": "Manchester United vs Nottingham Forest LIVE: Premier League",
+          "url": "https://www.aljazeera.com/sports/liveblog/2026/12/27/manchester-united-vs-nottingham-forest-live-premier-league",
+          "source": "Al Jazeera"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0.35,
+      "printable": false,
+      "reasons": [
+        "Contains \"vs\" — commonly a protected mark or event name.",
+        "Mainstream news coverage — event-driven, not a durable merch niche.",
+        "Matches print-on-demand vocabulary (\"forest\")."
+      ]
+    },
+    {
+      "title": "chamindu wickramasinghe",
+      "traffic": 2000,
+      "trafficLabel": "2000+",
+      "pubDate": "Sun, 27 Dec 2026 06:00:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "Live Blog - Sooryavanshi's 25-ball 66 sets up mammoth India total",
+          "url": "https://www.cricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-3rd-t20i-1529240/live-match-blog",
+          "source": "Cricinfo"
+        },
+        {
+          "title": "All 7 Sixes by Vaibhav Sooryavanshi in 3rd T20I vs SL",
+          "url": "https://www.bcci.tv/videos/s-all-7-sixes-by-vaibhav-sooryavanshi-in-3rd-t20i-vs-sl-6hez36",
+          "source": "BCCI"
+        },
+        {
+          "title": "Live Cricket Score, Schedule, Latest News, Stats & Videos",
+          "url": "https://www.cricbuzz.com/player-match-performance/match/151668/player/51791/batting",
+          "source": "Cricbuzz"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Contains \"vs\" — commonly a protected mark or event name."
+      ]
+    },
+    {
+      "title": "india national cricket team vs sri lanka national cricket team match scorecard",
+      "traffic": 2000,
+      "trafficLabel": "2000+",
+      "pubDate": "Sun, 27 Dec 2026 05:10:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "IND vs SL 2026, 3rd T20I: Janith Liyanage Wicket",
+          "url": "https://www.bcci.tv/videos/s-ind-vs-sl-2026-3rd-t20i-janith-liyanage-wicket-2j4wl",
+          "source": "BCCI"
+        },
+        {
+          "title": "India vs Sri Lanka LIVE Score, 3rd T20I: Vaibhav Sooryavanshi Shines As India Clean Sweep T20I Series vs Sri Lanka",
+          "url": "https://sports.ndtv.com/india-vs-sri-lanka-2026-27/india-vs-sri-lanka-live-score-3rd-t20i-2026-cricket-match-ind-vs-sl-live-updates-scorecard-pune-vaibhav-sooryavanshi-abhishek-sharma-shreyas-iyer-12518038",
+          "source": "NDTV Sports"
+        },
+        {
+          "title": "India vs Sri Lanka 3rd T20I HIGHLIGHTS: SL gives tough fight but IND wins by 17 runs",
+          "url": "https://sportstar.thehindu.com/cricket/india-vs-sri-lanka-3rd-t20i-live-score-updates-ind-sl-scoreboard-highlights/article71861900.ece",
+          "source": "Sportstar"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Contains \"vs\" — commonly a protected mark or event name."
+      ]
+    },
+    {
+      "title": "cardinals vs saints",
+      "traffic": 1000,
+      "trafficLabel": "1000+",
+      "pubDate": "Sun, 27 Dec 2026 08:40:00 -0800",
+      "geo": "US",
+      "newsItems": [
+        {
+          "title": "Cardinals vs Saints Prediction, Picks & Odds: NFL Week 16 Today",
+          "url": "https://www.covers.com/nfl/cardinals-vs-saints-prediction-picks-odds-best-bets-dec-27-2026",
+          "source": "Covers.com"
+        },
+        {
+          "title": "How to Watch Cardinals vs. Saints: TV Channel, Live Stream, Time",
+          "url": "https://www.foxnews.com/outkick-sports/how-to-watch-cardinals-vs-saints-tv-channel-live-stream-time-dec-27-2026",
+          "source": "Fox News"
+        },
+        {
+          "title": "no.saintscardinals.40.jpg",
+          "url": "https://www.theadvocate.com/no-saintscardinals-40-jpg/image_f262008d-923f-56a3-8937-78517bfacb6e.html",
+          "source": "The Advocate"
         }
       ],
       "trademarkRisk": "high",
@@ -118,26 +328,331 @@
       ]
     },
     {
-      "title": "telstra nsw act data issue",
-      "traffic": 20000,
-      "trafficLabel": "20000+",
-      "pubDate": "Sat, 26 Dec 2026 04:00:00 -0800",
+      "title": "bath vs leicester",
+      "traffic": 1000,
+      "trafficLabel": "1000+",
+      "pubDate": "Sun, 27 Dec 2026 08:40:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "Bath vs Leicester rugby union predictions, team news, betting tips and odds",
+          "url": "https://www.racingpost.com/sport/rugby-union-tips/bath-vs-leicester-rugby-union-predictions-aIgmq1Z579AH/",
+          "source": "Racing Post"
+        },
+        {
+          "title": "Too close to call as two tribes go to war",
+          "url": "https://www.therugbypaper.co.uk/all/columnists/jeremy-guscott/500957/too-close-to-call-as-two-tribes-go-to-war/",
+          "source": "The Rugby Paper"
+        },
+        {
+          "title": "Muir: I’m ready for battle in the skies",
+          "url": "https://sports.yahoo.com/general/articles/muir-m-ready-battle-skies-035937780.html",
+          "source": "Yahoo Sports"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Contains \"vs\" — commonly a protected mark or event name.",
+        "Reads as news/current affairs (\"war\") rather than an aesthetic."
+      ]
+    },
+    {
+      "title": "casper kjølmoen injury",
+      "traffic": 1000,
+      "trafficLabel": "1000+",
+      "pubDate": "Sun, 27 Dec 2026 07:50:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "Norway player stable in hospital with 'serious' neck injury",
+          "url": "https://www.sportsnet.ca/nhl/article/norway-player-stable-in-hospital-with-serious-neck-injury/",
+          "source": "Sportsnet.ca"
+        },
+        {
+          "title": "Lukas Tomka suspended",
+          "url": "https://www.iihf.com/news-press-releases/lukas-tomka-suspended",
+          "source": "IIHF"
+        },
+        {
+          "title": "Slovakia’s Lukas Tomka suspended five World Junior games following pre-tournament hit",
+          "url": "https://www.dailyfaceoff.com/news/iihf-slovakia-lukas-tomka-suspended-five-world-junior-games-following-pre-tournament-hit",
+          "source": "Daily Faceoff"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "al-nassr vs al wasl",
+      "traffic": 1000,
+      "trafficLabel": "1000+",
+      "pubDate": "Sun, 27 Dec 2026 07:20:00 -0800",
       "geo": "AU",
       "newsItems": [
         {
-          "title": "Telstra services being restored after mobile user issue",
-          "url": "https://www.abc.net.au/news/2026-12-26/telstra-investigating-4g-5g-mobile-data-issue-nsw-act/107538190",
-          "source": "ABC News & Headlines – Australian Broadcasting Corporation"
+          "title": "Watch Al Nassr FC vs Al-Wasl live today: Who is broadcasting the match on TV and via live stream?",
+          "url": "https://www.goal.com/en-au/news/live-stream-online-tv-where-to-watch-al-nassr-fc-v-al-wasl/blt0292df815fe7594a",
+          "source": "Goal.com"
         },
         {
-          "title": "‘Issues’: Telstra customers hit by outages",
-          "url": "https://www.news.com.au/breaking-news/telstra-investigates-mobile-data-outage-impacting-4g-and-5g-customers/news-story/0080ae08e16d06de8744e9122d7d8027",
-          "source": "News.com.au"
+          "title": "Kingsley Coman leads Al Nassr's reserves against Al Wasl",
+          "url": "https://jadwallive.com/en/news/22048",
+          "source": "jadwallive.com"
         },
         {
-          "title": "Telstra customers report issues in NSW and ACT",
-          "url": "https://www.nine.com.au/australia-news/telstra-outage-boxing-day-evening-nsw-and-act-20261226-p61oui.html",
-          "source": "Nine.com.au"
+          "title": "Cristiano Ronaldo's 1,000-Goal Pursuit Faces Pause as Ange Postecoglou Weighs Squad Rotation for Al Wasl Clash",
+          "url": "https://www.soyfutbol.com/en/news/cristiano-ronaldos-1000-goal-pursuit-faces-pause-as-ange-postecoglou-weighs-squad-rotation-for-al-wasl-clash-20261225-0028.html",
+          "source": "Soy Futbol"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Contains \"vs\" — commonly a protected mark or event name."
+      ]
+    },
+    {
+      "title": "dominic mclaughlin",
+      "traffic": 1000,
+      "trafficLabel": "1000+",
+      "pubDate": "Sun, 27 Dec 2026 05:20:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "Harry Potter and the Philosopher’s Stone review – the most magical TV imaginable",
+          "url": "https://www.theguardian.com/tv-and-radio/2026/dec/25/harry-potter-and-philosophers-stone-hbo-series-review",
+          "source": "The Guardian"
+        },
+        {
+          "title": "Harry Potter fans and critics give their verdicts on new TV show",
+          "url": "https://www.bbc.com/news/articles/c6dj1vp210eeo",
+          "source": "BBC"
+        },
+        {
+          "title": "JK Rowling loves the new Harry Potter. Should fans, and HBO, be worried?",
+          "url": "https://www.theage.com.au/culture/tv-and-radio/jk-rowling-loves-the-new-harry-potter-should-fans-and-hbo-be-worried-20261227-p61ow9.html",
+          "source": "The Age"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.1,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights).",
+        "Mainstream news coverage — event-driven, not a durable merch niche."
+      ]
+    },
+    {
+      "title": "harry potter series voldemort actor",
+      "traffic": 500,
+      "trafficLabel": "500+",
+      "pubDate": "Sun, 27 Dec 2026 08:50:00 -0800",
+      "geo": "US",
+      "newsItems": [
+        {
+          "title": "‘Harry Potter’ Voldemort Hand Actor Teases Makeup Process In Behind-The-Scenes Post",
+          "url": "https://deadline.com/2026/12/harry-potter-voldemort-hand-actor-makeup-process-1237258940/",
+          "source": "Deadline"
+        },
+        {
+          "title": "Voldemort’s Book-Changing Harry Potter Season 1 Introduction Explained By HBO Director",
+          "url": "https://screenrant.com/harry-potter-philosopher-stone-opening-book-change-voldemort-explained-mark-mylod/",
+          "source": "ScreenRant"
+        },
+        {
+          "title": "HBO's Harry Potter Voldemort Hand Actor Praises 'Dream Project' With BTS Photos",
+          "url": "https://www.cbr.com/hbo-harry-potter-voldemort-hand-actor-bts-photos/",
+          "source": "Comic Book Resources"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Contains \"season\" — commonly a protected mark or event name."
+      ]
+    },
+    {
+      "title": "mark ingram",
+      "traffic": 500,
+      "trafficLabel": "500+",
+      "pubDate": "Sun, 27 Dec 2026 08:30:00 -0800",
+      "geo": "US",
+      "newsItems": [
+        {
+          "title": "Paul Finebaum gives caller blunt answer when asked to apologize for Big Ten prediction",
+          "url": "https://sports.yahoo.com/college-football/articles/paul-finebaum-gives-caller-blunt-154102437.html",
+          "source": "Yahoo Sports"
+        },
+        {
+          "title": "Alabama Legend Hurls Accusations at Paul Finebaum Following Curt Cignetti Controversy",
+          "url": "https://www.si.com/fannation/college/cfb-hq/news/alabama-legend-hurls-accusations-at-paul-finebaum-following-curt-cignetti-controversy",
+          "source": "Sports Illustrated"
+        },
+        {
+          "title": "Joel Klatt torches Paul Finebaum’s Big Ten rant with brutal SEC playoff stat",
+          "url": "https://awfulannouncing.com/college-football/joel-klatt-paul-finebaum-big-ten-sec-playoff-iowa-indiana.html",
+          "source": "Awful Announcing"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Contains \"playoff\" — commonly a protected mark or event name."
+      ]
+    },
+    {
+      "title": "ulster vs connacht",
+      "traffic": 500,
+      "trafficLabel": "500+",
+      "pubDate": "Sun, 27 Dec 2026 08:40:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "Ulster side named for festive interpro derby against Connacht",
+          "url": "https://ulster.rugby/news/ulster-side-named-festive-interpro-derby-against-connacht",
+          "source": "Ulster Rugby"
+        },
+        {
+          "title": "Ulster v Connacht: Nathan Doak keen to savour first festive home interpro",
+          "url": "https://www.bbc.co.uk/sport/rugby-union/articles/ck9qqvn2dle8o",
+          "source": "BBC"
+        },
+        {
+          "title": "‘What it means to be an Ulsterman’: Michael Lowry energised by legendary figure’s words of inspiration ahead of crunch Connacht clash",
+          "url": "https://www.belfasttelegraph.co.uk/sport/rugby/ulster-rugby/what-it-means-to-be-an-ulsterman-michael-lowry-energised-by-legendary-figures-words-of-inspiration-ahead-of-crunch-connacht-clash/a/166718873.html",
+          "source": "Belfast Telegraph"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Contains \"vs\" — commonly a protected mark or event name.",
+        "Mainstream news coverage — event-driven, not a durable merch niche."
+      ]
+    },
+    {
+      "title": "hearts vs hibernian",
+      "traffic": 500,
+      "trafficLabel": "500+",
+      "pubDate": "Sun, 27 Dec 2026 04:10:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "Heart of Midlothian vs Hibernian LIVE: Scottish Premiership radio commentary, text updates & report",
+          "url": "https://www.bbc.com/sport/football/live/cm4ggl2d58z0t",
+          "source": "BBC"
+        },
+        {
+          "title": "Scottish roundup: Altena free-kick takes Edinburgh derby spoils as Hearts beat Hibs",
+          "url": "https://www.theguardian.com/football/2026/dec/26/scottish-roundup-celtic-motherwell-rangers-aberdeen",
+          "source": "The Guardian"
+        },
+        {
+          "title": "Hearts 1-0 Hibernian: As it happened",
+          "url": "https://www.skysports.com/football/live-blog/13627111/hearts-vs-hibernian-live-scottish-premiership-score-updates-news-prediction-line-ups-and-how-to-watch-or-stream",
+          "source": "Sky Sports"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Coverage from skysports.com — league/studio/label IP very likely.",
+        "Mainstream news coverage — event-driven, not a durable merch niche."
+      ]
+    },
+    {
+      "title": "bruno fernandes",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Sun, 27 Dec 2026 08:50:00 -0800",
+      "geo": "US",
+      "newsItems": [
+        {
+          "title": "Ex-Chelsea defender: Chelsea should sign Bruno Fernandes if Man Utd are relegated",
+          "url": "https://m.dongqiudi.com/en/article/100107580",
+          "source": "懂球帝"
+        },
+        {
+          "title": "Bruno Fernandes to Chelsea if Man Utd are relegated, says Sinclair",
+          "url": "https://www.tufutbolero.com/en/news/bruno-fernandes-to-chelsea-if-man-utd-are-relegated-says-68bdd7",
+          "source": "Tu Futbolero"
+        },
+        {
+          "title": "Chelsea get approval to sign Bruno Fernandes if Man Utd relegated",
+          "url": "https://www.mirror.co.uk/sport/football/news/fernandes-manchester-united-transfer-chelsea-38016278",
+          "source": "The Mirror"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "titans vs raiders",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Sun, 27 Dec 2026 08:50:00 -0800",
+      "geo": "US",
+      "newsItems": [
+        {
+          "title": "Why Tony Pollard is a must-start in Week 16",
+          "url": "https://sports.yahoo.com/video/why-tony-pollard-is-a-must-start-in-week-16-164423461.html",
+          "source": "Yahoo Sports"
+        },
+        {
+          "title": "How to Watch Titans vs. Raiders: TV Channel, Live Stream, Time",
+          "url": "https://www.foxnews.com/outkick-sports/how-to-watch-titans-vs-raiders-tv-channel-live-stream-time-dec-27-2026",
+          "source": "Fox News"
+        },
+        {
+          "title": "Keys to the Game: Eliminating errors, controlling pace essential for Raiders to top Titans",
+          "url": "https://www.raiders.com/news/keys-to-the-game-eliminating-errors-controlling-pace-essential-for-raiders-to-top-titans",
+          "source": "Raiders.com"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Contains \"vs\" — commonly a protected mark or event name.",
+        "Mainstream news coverage — event-driven, not a durable merch niche."
+      ]
+    },
+    {
+      "title": "palantir ceo alex karp",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Sun, 27 Dec 2026 08:40:00 -0800",
+      "geo": "US",
+      "newsItems": [
+        {
+          "title": "Palantir CEO Alex Karp sends strong warning to wealthy Americans",
+          "url": "https://finance.yahoo.com/technology/ai/articles/palantir-ceo-alex-karp-sends-230700431.html",
+          "source": "Yahoo Finance"
+        },
+        {
+          "title": "Billionaire Alex Karp Says Americans Are 'Not Into Five Trillionaires' While They Make No Money",
+          "url": "https://www.benzinga.com/markets/large-cap/26/12/64441211/billionaire-alex-karp-says-americans-are-not-into-five-trillionaires-while-they-make-no-money",
+          "source": "Benzinga"
+        },
+        {
+          "title": "Palantir's Karp Warns AI Wealth Is a Ticking Time Bomb for the U.S.",
+          "url": "https://finance.biggo.com/news/f0e6fd1d-0380-44ed-824e-dcdc8a77bbe1",
+          "source": "BigGo Finance"
         }
       ],
       "trademarkRisk": "low",
@@ -146,267 +661,40 @@
       "reasons": []
     },
     {
-      "title": "virginia vs northwestern",
-      "traffic": 10000,
-      "trafficLabel": "10000+",
-      "pubDate": "Sat, 26 Dec 2026 08:00:00 -0800",
+      "title": "vbl codes",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Sun, 27 Dec 2026 08:40:00 -0800",
+      "geo": "US",
+      "newsItems": [],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "chambersburg",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Sun, 27 Dec 2026 08:40:00 -0800",
       "geo": "US",
       "newsItems": [
         {
-          "title": "2026-27 College football bowl schedule, odds, betting, picks: Best bets for Virginia-Northwestern",
-          "url": "https://sports.yahoo.com/college-football/betting/article/2026-27-college-football-bowl-schedule-odds-betting-picks-best-bets-for-virginia-northwestern-024556733.html",
-          "source": "Yahoo Sports"
+          "title": "One dead following police pursuit crash in Chambersburg",
+          "url": "https://www.abc27.com/local-news/one-dead-following-police-pursuit-crash-in-chambersburg/",
+          "source": "ABC27"
         },
         {
-          "title": "Northwestern vs. Virginia picks, odds, prediction, start time: 2026 Pinstripe Bowl betting preview for Dec. 26",
-          "url": "https://www.cbssports.com/betting/news/northwestern-vs-virginia-picks-odds-prediction-start-time-2026-pinstripe-bowl-betting-preview-dec-26/",
-          "source": "CBS Sports"
+          "title": "Driver dies after fleeing state police in Chambersburg",
+          "url": "https://www.pennlive.com/crime/2026/12/driver-dies-after-fleeing-state-police-in-chambersburg.html",
+          "source": "PennLive.com"
         },
         {
-          "title": "‘Cats Wrap Up 2026 Season at Pinstripe Bowl Against Virginia",
-          "url": "https://nusports.com/news/2026/12/25/cats-wrap-up-2026-season-at-pinstripe-bowl-against-virginia",
-          "source": "Northwestern Wildcats"
-        }
-      ],
-      "trademarkRisk": "high",
-      "podRelevance": 0,
-      "printable": false,
-      "reasons": [
-        "Contains \"vs\" — commonly a protected mark or event name."
-      ]
-    },
-    {
-      "title": "prince harry meghan christmas us",
-      "traffic": 5000,
-      "trafficLabel": "5000+",
-      "pubDate": "Sat, 26 Dec 2026 08:10:00 -0800",
-      "geo": "GB",
-      "newsItems": [
-        {
-          "title": "Meghan posts festive message as she visits family in US with Prince Harry",
-          "url": "https://www.independent.co.uk/news/uk/home-news/meghan-harry-royals-christmas-message-instagram-b3108605.html",
-          "source": "The Independent"
-        },
-        {
-          "title": "Meghan and Harry just got slapped in the face with reality - they’ll be fuming",
-          "url": "https://www.express.co.uk/news/royal/2277111/meghan-markle-prince-harry-king-charles-christmas",
-          "source": "Daily Express"
-        },
-        {
-          "title": "Meghan and Lilibet choose Christmas decorations in Sussex family video",
-          "url": "https://www.telegraph.co.uk/royal-family/2026/12/24/meghan-lilibet-sussex-family-as-ever-video/",
-          "source": "The Telegraph"
-        }
-      ],
-      "trademarkRisk": "low",
-      "podRelevance": 0.75,
-      "printable": true,
-      "reasons": [
-        "Matches print-on-demand vocabulary (\"christmas\")."
-      ]
-    },
-    {
-      "title": "sa-w vs indw",
-      "traffic": 2000,
-      "trafficLabel": "2000+",
-      "pubDate": "Sat, 26 Dec 2026 07:30:00 -0800",
-      "geo": "US",
-      "newsItems": [
-        {
-          "title": "South Africa bank on T20I pedigree to challenge strong India",
-          "url": "https://www.cricinfo.com/series/india-women-in-south-africa-2026-27-1543874/south-africa-women-vs-india-women-1st-t20i-1548868/match-preview",
-          "source": "Cricinfo"
-        },
-        {
-          "title": "SA-W vs IND-W T20 2026: India set for another South Africa test after April setback - schedule, where to watch live",
-          "url": "https://www.olympics.com/en/news/south-africa-vs-india-women-t20-2026-cricket-schedule-live-streaming-telecast",
-          "source": "Olympics"
-        },
-        {
-          "title": "‘ODI bowling was fantastic, want to take it forward’: Aavishkar Salvi",
-          "url": "https://www.mid-day.com/sports/cricket/article/odi-bowling-was-fantastic-want-to-take-it-forward-aavishkar-salvi-23665602",
-          "source": "Mid-Day"
-        }
-      ],
-      "trademarkRisk": "high",
-      "podRelevance": 0,
-      "printable": false,
-      "reasons": [
-        "Coverage from olympics.com — league/studio/label IP very likely."
-      ]
-    },
-    {
-      "title": "anthropic ai biology hypotheses criticism",
-      "traffic": 2000,
-      "trafficLabel": "2000+",
-      "pubDate": "Sat, 26 Dec 2026 07:10:00 -0800",
-      "geo": "US",
-      "newsItems": [
-        {
-          "title": "Harvard Researcher Says Anthropic's AI-Generated Biological Hypotheses Contain \"Obvious Biological and Chemical Constraints That Claude Has Overlooked\"",
-          "url": "https://futurism.com/science-energy/harvard-stanford-scientists-claude-anthropic-biological-findings",
-          "source": "Futurism"
-        },
-        {
-          "title": "Introducing Claude Conjectures",
-          "url": "https://www.anthropic.com/conjectures",
-          "source": "Anthropic"
-        },
-        {
-          "title": "Anthropic Releases a Trove of Hypotheses in Biology, Generated by A.I.",
-          "url": "https://www.nytimes.com/2026/12/17/science/anthropic-conjectures-biology-ai.html",
-          "source": "The New York Times"
-        }
-      ],
-      "trademarkRisk": "low",
-      "podRelevance": 0.1,
-      "printable": false,
-      "reasons": [
-        "Mainstream news coverage — event-driven, not a durable merch niche."
-      ]
-    },
-    {
-      "title": "south africa vs india",
-      "traffic": 2000,
-      "trafficLabel": "2000+",
-      "pubDate": "Sat, 26 Dec 2026 08:00:00 -0800",
-      "geo": "GB",
-      "newsItems": [
-        {
-          "title": "South Africa bank on T20I pedigree to challenge strong India",
-          "url": "https://www.cricinfo.com/series/india-women-in-south-africa-2026-27-1543874/south-africa-women-vs-india-women-1st-t20i-1548868/match-preview",
-          "source": "Cricinfo"
-        },
-        {
-          "title": "Wolvaardt wants Proteas to throw first punch against India",
-          "url": "https://www.icc-cricket.com/news/wolvaardt-wants-proteas-to-throw-first-punch-against-india",
-          "source": "ICC"
-        },
-        {
-          "title": "IND W vs RSA W 1st T20I Live Score: Double run-out blow rocks South Africa, India take early control",
-          "url": "https://timesofindia.indiatimes.com/sports/cricket/india-women-vs-south-africa-women-1st-t20i-live-score-ind-w-sa-w-scorecard-when-and-where-to-watch-live-streaming-smriti-mandhana-willowmoore-park-benoni/liveblog/137064410.cms",
-          "source": "The Times of India"
-        }
-      ],
-      "trademarkRisk": "high",
-      "podRelevance": 0,
-      "printable": false,
-      "reasons": [
-        "Contains \"vs\" — commonly a protected mark or event name."
-      ]
-    },
-    {
-      "title": "spurs vs bournemouth",
-      "traffic": 2000,
-      "trafficLabel": "2000+",
-      "pubDate": "Sat, 26 Dec 2026 06:10:00 -0800",
-      "geo": "AU",
-      "newsItems": [
-        {
-          "title": "Ipswich Town vs Brentford: Premier League preview, team news, stats & head-to-head",
-          "url": "https://www.bbc.com/sport/football/live/c62kkdjw0232t",
-          "source": "BBC"
-        },
-        {
-          "title": "Tottenham vs Bournemouth LIVE: Premier League score, updates and commentary",
-          "url": "https://www.espn.com.au/football/story/_/id/50883617/tottenham-hotspur-bournemouth-live-premier-league-updates",
-          "source": "ESPN"
-        },
-        {
-          "title": "Tottenham confirmed team vs Bournemouth - Omar Marmoush absence explained",
-          "url": "https://www.football.london/tottenham-hotspur-fc/news/tottenham-confirmed-team-vs-bournemouth-35106545",
-          "source": "Football London"
-        }
-      ],
-      "trademarkRisk": "high",
-      "podRelevance": 0,
-      "printable": false,
-      "reasons": [
-        "Contains \"vs\" — commonly a protected mark or event name.",
-        "Mainstream news coverage — event-driven, not a durable merch niche."
-      ]
-    },
-    {
-      "title": "sports today",
-      "traffic": 1000,
-      "trafficLabel": "1000+",
-      "pubDate": "Sat, 26 Dec 2026 07:30:00 -0800",
-      "geo": "US",
-      "newsItems": [
-        {
-          "title": "Zach Ertz gets no targets, denied shot at Eagles record in likely home finale",
-          "url": "https://www.espn.com/nfl/story/_/id/50877228/zach-ertz-gets-no-targets-stays-one-catch-shy-eagles-mark",
-          "source": "ESPN"
-        },
-        {
-          "title": "Zach Ertz surprisingly snubbed during Eagles' loss to Texans on Christmas Eve",
-          "url": "https://sports.yahoo.com/nfl/articles/zach-ertz-surprisingly-snubbed-during-155835621.html",
-          "source": "Yahoo Sports"
-        },
-        {
-          "title": "No targets, no club record for Zach Ertz. Nick Sirianni takes 'full responsibility' for all-time Eagle's snub.",
-          "url": "https://www.nfl.com/news/no-targets-no-club-record-for-zach-ertz-nick-sirianni-takes-full-responsibility-for-all-time-eagle-s-snub",
-          "source": "NFL.com"
-        }
-      ],
-      "trademarkRisk": "high",
-      "podRelevance": 0,
-      "printable": false,
-      "reasons": [
-        "Coverage from espn.com — league/studio/label IP very likely."
-      ]
-    },
-    {
-      "title": "south africa vs india",
-      "traffic": 1000,
-      "trafficLabel": "1000+",
-      "pubDate": "Sat, 26 Dec 2026 08:10:00 -0800",
-      "geo": "CA",
-      "newsItems": [
-        {
-          "title": "South Africa bank on T20I pedigree to challenge strong India",
-          "url": "https://www.cricinfo.com/series/india-women-in-south-africa-2026-27-1543874/south-africa-women-vs-india-women-1st-t20i-1548868/match-preview",
-          "source": "Cricinfo"
-        },
-        {
-          "title": "Smriti Mandhana wins toss, India Women elect to bowl in T20I series opener against South Africa",
-          "url": "https://www.tribuneindia.com/news/sports/smriti-mandhana-wins-toss-india-women-elect-to-bowl-in-t20i-series-opener-against-south-africa/",
-          "source": "The Tribune"
-        },
-        {
-          "title": "‘ODI bowling was fantastic, want to take it forward’: Aavishkar Salvi",
-          "url": "https://www.mid-day.com/sports/cricket/article/odi-bowling-was-fantastic-want-to-take-it-forward-aavishkar-salvi-23665602",
-          "source": "Mid-Day"
-        }
-      ],
-      "trademarkRisk": "high",
-      "podRelevance": 0,
-      "printable": false,
-      "reasons": [
-        "Contains \"vs\" — commonly a protected mark or event name."
-      ]
-    },
-    {
-      "title": "jon gruden",
-      "traffic": 500,
-      "trafficLabel": "500+",
-      "pubDate": "Sat, 26 Dec 2026 08:20:00 -0800",
-      "geo": "US",
-      "newsItems": [
-        {
-          "title": "Forever No. 1: Frankie Valli, ‘Grease’",
-          "url": "https://www.billboard.com/music/chart-beat/frankie-valli-grease-forever-number-one-1236413446/",
-          "source": "Billboard"
-        },
-        {
-          "title": "How a chance meeting in Maryland with Frankie Valli sparked a music career of 6 decades",
-          "url": "https://www.baltimoresun.com/2026/12/22/bob-goldstein-recalls-frankie-valli/",
-          "source": "Baltimore Sun"
-        },
-        {
-          "title": "Frankie Valli’s Granddaughter, Who Played Her Own ‘Nana’ In ‘Jersey Boys,’ Shares Tribute After His Death at 92",
-          "url": "https://www.today.com/popculture/music/frankie-valli-granddaughter-olivia-tribute-musical-theater-legacy-rcna615860",
-          "source": "TODAY.com"
+          "title": "Man killed in fiery crash after fleeing from traffic stop: state police",
+          "url": "https://local21news.com/news/local/man-killed-in-fiery-crash-after-fleeing-from-state-police-chambersburg-pa-pennsylvania-franklin-county-car-accident",
+          "source": "WHP Harrisburg"
         }
       ],
       "trademarkRisk": "medium",
@@ -414,441 +702,60 @@
       "printable": false,
       "reasons": [
         "Short proper-noun query — likely a person or brand (likeness/name rights).",
-        "Reads as news/current affairs (\"death\") rather than an aesthetic."
+        "Reads as news/current affairs (\"crash\") rather than an aesthetic."
       ]
     },
     {
-      "title": "ludwig",
-      "traffic": 500,
-      "trafficLabel": "500+",
-      "pubDate": "Sat, 26 Dec 2026 08:20:00 -0800",
-      "geo": "GB",
-      "newsItems": [
-        {
-          "title": "Boxing Day TV: David Suchet stars in the fun Ludwig Christmas special",
-          "url": "https://www.theguardian.com/tv-and-radio/2026/dec/26/boxing-day-tv-david-suchet-stars-in-the-fun-ludwig-christmas-special",
-          "source": "The Guardian"
-        },
-        {
-          "title": "‘Ludwig Christmas Special’ Review: BritBox’s Yuletide Sleuthing",
-          "url": "https://www.wsj.com/arts-culture/television/ludwig-christmas-special-review-britboxs-yuletide-sleuthing-e0c3fdb6",
-          "source": "WSJ"
-        },
-        {
-          "title": "BritBox’s Brilliant Detective Series Delivers a Cozy Christmas Whodunit | Review",
-          "url": "https://collider.com/ludwig-christmas-special-review-david-mitchell-sir-david-suchet/",
-          "source": "Collider"
-        }
-      ],
-      "trademarkRisk": "medium",
-      "podRelevance": 0.1,
-      "printable": false,
-      "reasons": [
-        "Short proper-noun query — likely a person or brand (likeness/name rights).",
-        "Mainstream news coverage — event-driven, not a durable merch niche."
-      ]
-    },
-    {
-      "title": "fulham vs brighton",
-      "traffic": 500,
-      "trafficLabel": "500+",
-      "pubDate": "Sat, 26 Dec 2026 06:50:00 -0800",
-      "geo": "AU",
-      "newsItems": [
-        {
-          "title": "'We cannot make any mistakes!' - Fulham boss Alvaro Arbeloa puts Christmas on hold ahead of daunting Brighton test",
-          "url": "https://www.goal.com/en-au/news/fulham-alvaro-arbeloa-christmas-on-hold-brighton-test/blt3f506ca9f6bd145f",
-          "source": "Goal.com"
-        },
-        {
-          "title": "Fulham vs Brighton - Prediction, where to watch, kick-off time and line-ups 26-12-2026",
-          "url": "https://onefootball.com/en/betting/predictions/fulham-vs-brighton-26-12-2026",
-          "source": "OneFootball"
-        },
-        {
-          "title": "TV)™ Ipswich Town vs Brentford Live stream updates, TV Channel, Time, EPL Premier League game",
-          "url": "https://steady.page/en/live-stream-free/posts/3b1e0afb-0bbe-4698-a478-2224c2095808",
-          "source": "Steady"
-        }
-      ],
-      "trademarkRisk": "high",
-      "podRelevance": 0,
-      "printable": false,
-      "reasons": [
-        "Contains \"vs\" — commonly a protected mark or event name."
-      ]
-    },
-    {
-      "title": "everton vs sunderland",
-      "traffic": 500,
-      "trafficLabel": "500+",
-      "pubDate": "Sat, 26 Dec 2026 06:40:00 -0800",
-      "geo": "AU",
-      "newsItems": [
-        {
-          "title": "Watch Everton vs Sunderland live today: Who is broadcasting the match on TV and via live stream?",
-          "url": "https://www.goal.com/en-au/news/live-stream-online-tv-where-to-watch-everton-v-sunderland/bltb8844057eacb4575",
-          "source": "Goal.com"
-        },
-        {
-          "title": "Everton vs Sunderland - Prediction, where to watch, kick-off time and line-ups 26-12-2026",
-          "url": "https://onefootball.com/en/betting/predictions/everton-vs-sunderland-26-12-2026",
-          "source": "OneFootball"
-        },
-        {
-          "title": "Everton vs Sunderland Team News and Confirmed Lineups for December 26",
-          "url": "https://lastwordonsports.com/football/2026/12/26/everton-vs-sunderland-team-news-and-confirmed-lineups-for-december-26/",
-          "source": "Last Word On Sports"
-        }
-      ],
-      "trademarkRisk": "high",
-      "podRelevance": 0,
-      "printable": false,
-      "reasons": [
-        "Contains \"vs\" — commonly a protected mark or event name."
-      ]
-    },
-    {
-      "title": "mitch marsh",
-      "traffic": 500,
-      "trafficLabel": "500+",
-      "pubDate": "Sat, 26 Dec 2026 04:20:00 -0800",
-      "geo": "AU",
-      "newsItems": [
-        {
-          "title": "Cricket Australia poised to clear Marsh's PSL move",
-          "url": "https://www.canberratimes.com.au/story/9414140/cricket-australia-poised-to-clear-marshs-psl-move/",
-          "source": "The Canberra Times"
-        },
-        {
-          "title": "'I'll start by being honest...': Marsh breaks silence on $13m move as Aussie legend signs new deal",
-          "url": "https://www.foxsports.com.au/en-AU/news/cricket/david-warner-to-return-to-pakistan-super-league-psl-with-rival-pindiz/jog47k1o5mey1055zsjbe4tro",
-          "source": "Fox Sports"
-        },
-        {
-          "title": "Mitchell Marsh explains why he chose the PSL over the IPL",
-          "url": "https://www.cricbuzz.com/cricket-news/141428/mitchell-marsh-explains-why-he-chose-the-psl-over-the-ipl-cricbuzzcom",
-          "source": "Cricbuzz"
-        }
-      ],
-      "trademarkRisk": "medium",
-      "podRelevance": 0.25,
-      "printable": false,
-      "reasons": [
-        "Short proper-noun query — likely a person or brand (likeness/name rights)."
-      ]
-    },
-    {
-      "title": "kaley cuoco",
+      "title": "princess",
       "traffic": 200,
       "trafficLabel": "200+",
-      "pubDate": "Sat, 26 Dec 2026 08:20:00 -0800",
+      "pubDate": "Sun, 27 Dec 2026 08:30:00 -0800",
       "geo": "US",
       "newsItems": [
         {
-          "title": "Kaley Cuoco, Tom Pelphrey Celebrate Daughter Philomena’s First Christmas: Photos",
-          "url": "https://people.com/kaley-cuoco-tom-pelphrey-celebrate-daughter-philomena-first-christmas-matching-pajamas-photos-12416897",
-          "source": "People.com"
-        },
-        {
-          "title": "Kaley Cuoco Jokes 10-Week-Old Baby Philomena Isn’t ‘Feeling the Magic of Christmas Yet’",
-          "url": "https://people.com/kaley-cuoco-jokes-10-week-old-baby-philomena-isnt-feeling-magic-christmas-12415783",
-          "source": "People.com"
-        }
-      ],
-      "trademarkRisk": "medium",
-      "podRelevance": 0.25,
-      "printable": false,
-      "reasons": [
-        "Short proper-noun query — likely a person or brand (likeness/name rights)."
-      ]
-    },
-    {
-      "title": "shooting",
-      "traffic": 200,
-      "trafficLabel": "200+",
-      "pubDate": "Sat, 26 Dec 2026 08:00:00 -0800",
-      "geo": "US",
-      "newsItems": [
-        {
-          "title": "1 dead in Christmas morning Waffle House shootout",
-          "url": "https://dailymemphian.com/article/69777/one-dead-in-christmas-waffle-house-shootout-olive-branch",
-          "source": "Daily Memphian"
-        },
-        {
-          "title": "1 dead, 1 injured in Waffle House shooting on Christmas Day",
-          "url": "https://wreg.com/news/mid-south/argument-leads-to-deadly-shooting-at-ms-waffle-house/",
-          "source": "WREG.com"
-        },
-        {
-          "title": "One dead, one injured after Christmas Day shooting at a Mississippi Waffle House",
-          "url": "https://www.actionnews5.com/2026/12/25/one-dead-one-injured-after-waffle-house-christmas-day-shooting/",
-          "source": "Action News 5"
-        }
-      ],
-      "trademarkRisk": "medium",
-      "podRelevance": 0.1,
-      "printable": false,
-      "reasons": [
-        "Short proper-noun query — likely a person or brand (likeness/name rights).",
-        "Reads as news/current affairs (\"shooting\") rather than an aesthetic."
-      ]
-    },
-    {
-      "title": "xrp ledger",
-      "traffic": 200,
-      "trafficLabel": "200+",
-      "pubDate": "Sat, 26 Dec 2026 07:50:00 -0800",
-      "geo": "US",
-      "newsItems": [
-        {
-          "title": "XRP’s brutal year ends with a proposal to destroy $25 billion of Ripple’s holdings",
-          "url": "https://cryptoslate.com/xrps-brutal-year-ends-with-a-proposal-to-destroy-25-billion-of-ripples-holdings/",
-          "source": "CryptoSlate"
-        },
-        {
-          "title": "XRP Ledger proposal would burn $25 billion of Ripple’s own escrowed XRP",
-          "url": "https://cryptonews.com/news/xrp-ledger-escrowburn-proposal/",
-          "source": "Cryptonews"
-        },
-        {
-          "title": "Ripple re-locked 8.4 billion of 12 billion XRP ...",
-          "url": "https://pluang.com/en/news-feed/arus-xrp-bulanan-dan-aliran-escrow",
-          "source": "Pluang"
-        }
-      ],
-      "trademarkRisk": "medium",
-      "podRelevance": 0.25,
-      "printable": false,
-      "reasons": [
-        "Short proper-noun query — likely a person or brand (likeness/name rights)."
-      ]
-    },
-    {
-      "title": "indonesia",
-      "traffic": 200,
-      "trafficLabel": "200+",
-      "pubDate": "Sat, 26 Dec 2026 07:00:00 -0800",
-      "geo": "US",
-      "newsItems": [
-        {
-          "title": "Indonesia denies planning to buy S-400 air defence from Turkey",
-          "url": "https://www.reuters.com/world/asia-pacific/indonesia-denies-planning-buy-s-400-air-defence-turkey-2026-12-26/",
-          "source": "Reuters"
-        },
-        {
-          "title": "Turkiye drops S-400s for F-35s: Is Russia losing the global arms market?",
-          "url": "https://www.aljazeera.com/news/2026/12/24/turkiye-drops-s-400s-for-f-35s-is-russia-losing-the-global-arms-market",
-          "source": "Al Jazeera"
-        },
-        {
-          "title": "Indonesia Denies Reports of Turkey’s S-400 Missile System Delivery",
-          "url": "https://jakartaglobe.id/news/indonesia-denies-reports-of-turkeys-s400-missile-system-delivery",
-          "source": "Jakarta Globe"
-        }
-      ],
-      "trademarkRisk": "medium",
-      "podRelevance": 0.1,
-      "printable": false,
-      "reasons": [
-        "Short proper-noun query — likely a person or brand (likeness/name rights).",
-        "Mainstream news coverage — event-driven, not a durable merch niche."
-      ]
-    },
-    {
-      "title": "barcola",
-      "traffic": 200,
-      "trafficLabel": "200+",
-      "pubDate": "Sat, 26 Dec 2026 08:20:00 -0800",
-      "geo": "GB",
-      "newsItems": [
-        {
-          "title": "Barcola aurait-il mieux fait de rester au PSG ?",
-          "url": "https://www.eurosport.fr/football/premier-league/2026-2027/premier-league-i-hull-city-liverpool-i-arrive-chez-les-reds-en-provenance-du-psg-bradley-barcola-aurait-il-fait-une-erreur-en-quittant-la-ligue-1_sto23367226/story.shtml",
-          "source": "Eurosport"
-        },
-        {
-          "title": "Finition, création, défense: que disent les statistiques du début de saison de Bradley Barcola avec Liverpool ?",
-          "url": "https://www.lequipe.fr/Football/Article/Finition-creation-defense-que-disent-les-statistiques-du-debut-de-saison-de-bradley-barcola-avec-liverpool/1753057",
-          "source": "L'Équipe"
-        },
-        {
-          "title": "La stat qui va faire du bien à Bradley Barcola",
-          "url": "https://www.sofoot.com/breves/liverpool-passeur-decisif-face-a-tottenham-bradley-barcola-soigne-ses-stats",
-          "source": "SO FOOT.com"
-        }
-      ],
-      "trademarkRisk": "medium",
-      "podRelevance": 0.25,
-      "printable": false,
-      "reasons": [
-        "Short proper-noun query — likely a person or brand (likeness/name rights)."
-      ]
-    },
-    {
-      "title": "football league one",
-      "traffic": 200,
-      "trafficLabel": "200+",
-      "pubDate": "Sat, 26 Dec 2026 08:20:00 -0800",
-      "geo": "GB",
-      "newsItems": [
-        {
-          "title": "League One Tips: 18/1 Boxing Day Accumulator",
-          "url": "https://news.bet365.com/en-gb/article/football-league-one-accumulator-tips/2026122316290389571",
-          "source": "news.bet365.com"
-        },
-        {
-          "title": "Leicester City v AFC Wimbledon: League One stats & head-to-head",
-          "url": "https://www.bbc.co.uk/sport/football/live/cqgllk27kle6t",
-          "source": "BBC"
-        },
-        {
-          "title": "Leicester vs AFC Wimbledon Prediction, Betting Tips, Lineups & Odds | 26 Dec 2026",
-          "url": "https://www.sportsgambler.com/betting-tips/football/leicester-vs-afc-wimbledon-prediction-lineups-odds-2026-12-26/",
-          "source": "Sportsgambler"
-        }
-      ],
-      "trademarkRisk": "medium",
-      "podRelevance": 0.1,
-      "printable": false,
-      "reasons": [
-        "Contains \"vs\" — commonly a protected mark or event name.",
-        "Mainstream news coverage — event-driven, not a durable merch niche."
-      ]
-    },
-    {
-      "title": "national league",
-      "traffic": 200,
-      "trafficLabel": "200+",
-      "pubDate": "Sat, 26 Dec 2026 08:10:00 -0800",
-      "geo": "GB",
-      "newsItems": [
-        {
-          "title": "National League, National League North & National League South LIVE: scores & radio commentaries",
-          "url": "https://www.bbc.co.uk/sport/football/live/c8kgk56vw5y2t",
-          "source": "BBC"
-        },
-        {
-          "title": "Match Preview: Eastleigh vs Worthing FC",
-          "url": "https://worthingfc.com/2026/12/match-preview-eastleigh-vs-worthing-fc/",
-          "source": "Worthing FC"
-        },
-        {
-          "title": "Eastleigh hold on for win over Worthing",
-          "url": "https://www.cravenherald.co.uk/sport/national/26847956.eastleigh-hold-win-worthing/",
-          "source": "Craven Herald"
-        }
-      ],
-      "trademarkRisk": "medium",
-      "podRelevance": 0.1,
-      "printable": false,
-      "reasons": [
-        "Contains \"vs\" — commonly a protected mark or event name.",
-        "Mainstream news coverage — event-driven, not a durable merch niche."
-      ]
-    },
-    {
-      "title": "anthony musaba",
-      "traffic": 200,
-      "trafficLabel": "200+",
-      "pubDate": "Sat, 26 Dec 2026 08:10:00 -0800",
-      "geo": "GB",
-      "newsItems": [
-        {
-          "title": "Norwich City have to act quickly as interest arises in their star loanee",
-          "url": "https://the72.co.uk/2026/12/26/norwich-city-must-sign-anthony-musaba-permantantly-opinion/",
-          "source": "The72"
-        }
-      ],
-      "trademarkRisk": "medium",
-      "podRelevance": 0.25,
-      "printable": false,
-      "reasons": [
-        "Contains \"city\" — commonly a protected mark or event name."
-      ]
-    },
-    {
-      "title": "mansfield town",
-      "traffic": 200,
-      "trafficLabel": "200+",
-      "pubDate": "Sat, 26 Dec 2026 08:00:00 -0800",
-      "geo": "GB",
-      "newsItems": [
-        {
-          "title": "Mansfield Town v Barnsley: League One stats & head-to-head",
-          "url": "https://www.bbc.co.uk/sport/football/live/cqwyy95zgx64t",
-          "source": "BBC"
-        },
-        {
-          "title": "Preview: Mansfield Town vs Barnsley - prediction, team news, lineups",
-          "url": "https://www.sportsmole.co.uk/football/mansfield-town/preview/mansfield-vs-barnsley-prediction-team-news-lineups_611790.html",
-          "source": "Sports Mole"
-        },
-        {
-          "title": "Boxing Day allocation sold out for Mansfield Town v Barnsley",
-          "url": "https://www.barnsleyfc.co.uk/news/2026/december/23/boxing-day-allocation-sold-out-for-mansfield-town-v-barnsley/",
-          "source": "Barnsley FC"
-        }
-      ],
-      "trademarkRisk": "medium",
-      "podRelevance": 0.1,
-      "printable": false,
-      "reasons": [
-        "Contains \"vs\" — commonly a protected mark or event name.",
-        "Mainstream news coverage — event-driven, not a durable merch niche."
-      ]
-    },
-    {
-      "title": "martin st-louis",
-      "traffic": 200,
-      "trafficLabel": "200+",
-      "pubDate": "Sat, 26 Dec 2026 08:10:00 -0800",
-      "geo": "CA",
-      "newsItems": [
-        {
-          "title": "Verra-t-on davantage Zachary Bolduc?",
-          "url": "https://www.tvasports.ca/article/verra-t-on-davantage-zachary-bolduc-481406991",
-          "source": "TVA Sports"
-        },
-        {
-          "title": "Le rôle de Bolduc, les Leafs ont l’air fous (encore) et le sentiment d’urgence chez le CH",
-          "url": "https://www.danslescoulisses.com/le-role-de-bolduc-les-leafs-ont-lair-fous-encore-et-le-sentiment-durgence-chez-le-ch/",
-          "source": "DansLesCoulisses.com"
-        },
-        {
-          "title": "Vol Montréal-Colorado: Martin St-Louis fait une grave erreur avec Zachary Bolduc",
-          "url": "https://hockey30.com/nouvelles/vol-montreal-colorado-martin-st-louis-fait-une-grave-erreur-avec-zachary-bolduc/",
-          "source": "Hockey30"
-        }
-      ],
-      "trademarkRisk": "medium",
-      "podRelevance": 0.25,
-      "printable": false,
-      "reasons": [
-        "Short proper-noun query — likely a person or brand (likeness/name rights)."
-      ]
-    },
-    {
-      "title": "celtic vs motherwell",
-      "traffic": 200,
-      "trafficLabel": "200+",
-      "pubDate": "Sat, 26 Dec 2026 07:40:00 -0800",
-      "geo": "CA",
-      "newsItems": [
-        {
-          "title": "Celtic vs Motherwell LIVE! Scottish Premiership score updates, news, prediction and line-ups",
-          "url": "https://www.skysports.com/football/live-blog/13627063/celtic-vs-motherwell-live-scottish-premiership-score-updates-news-prediction-and-line-ups",
-          "source": "Sky Sports"
-        },
-        {
-          "title": "Celtic v Motherwell: Team news",
-          "url": "https://ca.sports.yahoo.com/news/celtic-v-motherwell-team-news-124838662.html",
+          "title": "Princess Cruises Sweeps 2026 With Major Awards and New AI Tools",
+          "url": "https://travel.yahoo.com/cruises/articles/princess-cruises-sweeps-2026-major-213700399.html",
           "source": "Yahoo"
         },
         {
-          "title": "Preview: Celtic vs Motherwell - prediction, team news, lineups",
-          "url": "https://www.sportsmole.co.uk/football/celtic/preview/celtic-vs-motherwell-prediction-team-news-lineups_611759.html",
-          "source": "Sports Mole"
+          "title": "Princess Cruises wins multiple 2026 global awards for premium cruising",
+          "url": "https://dataportuaria.com/en/internacional/cruises/princess-cruises-wins-multiple-2026-global-awards-for-premium-cruising-536e14",
+          "source": "Data Portuaria"
+        },
+        {
+          "title": "Princess Charlotte Wore a Burgundy Coat and Bow to the 2026 Royal Family Christmas Service",
+          "url": "https://www.elle.com/culture/celebrities/a74655885/princess-charlotte-outfit-photos-royal-family-christmas-service-2026/",
+          "source": "ELLE"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "manu",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Sun, 27 Dec 2026 09:00:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "January transfer needs for all 20 Premier League teams",
+          "url": "https://www.espn.co.uk/football/story/_/id/50816749/january-transfer-needs-premier-league-teams",
+          "source": "ESPN"
+        },
+        {
+          "title": "Arsenal transfer news: Real Madrid forward Vinicius Jr could be targeted again in January window",
+          "url": "https://www.skysports.com/football/news/13627209/arsenal-transfer-news-real-madrid-forward-vinicius-jr-could-be-targeted-again-in-january",
+          "source": "Sky Sports"
+        },
+        {
+          "title": "Man Utd, Liverpool and Chelsea targets among 10 players we expect to move in January",
+          "url": "https://www.teamtalk.com/news/players-expected-move-january-transfer-window-10-expected-deals",
+          "source": "TEAMtalk"
         }
       ],
       "trademarkRisk": "high",
@@ -859,57 +766,26 @@
       ]
     },
     {
-      "title": "ipswich town vs brentford",
+      "title": "chris wood",
       "traffic": 200,
       "trafficLabel": "200+",
-      "pubDate": "Sat, 26 Dec 2026 07:20:00 -0800",
-      "geo": "CA",
+      "pubDate": "Sun, 27 Dec 2026 09:00:00 -0800",
+      "geo": "GB",
       "newsItems": [
         {
-          "title": "Hull City vs Liverpool: Premier League preview, team news, stats & head-to-head",
-          "url": "https://www.bbc.com/sport/football/live/cmqjjrlk0p87t",
-          "source": "BBC"
+          "title": "Everton could be about to pull off brilliant Chris Wood deal",
+          "url": "https://www.footballinsider247.com/everton/everton-could-be-about-to-pull-off-brilliant-chris-wood-deal",
+          "source": "Football Insider"
         },
         {
-          "title": "Ipswich vs Brentford LIVE! Premier League match updates, team news and score",
-          "url": "https://www.skysports.com/football/live-blog/13626718/ipswich-vs-brentford-live-premier-league-match-updates-team-news-and-score",
-          "source": "Sky Sports"
+          "title": "What David Moyes has previously said on Tammy Abraham as Everton deal possible",
+          "url": "https://www.goodisonnews.com/transfers/what-david-moyes-has-previously-said-on-tammy-abraham-as-everton-deal-possible",
+          "source": "Goodison News"
         },
         {
-          "title": "Ex-Super Eagles star Aluko makes history as first Nigerian to manage EPL team",
-          "url": "https://www.vanguardngr.com/2026/12/ex-super-eagles-star-aluko-makes-history-as-first-nigerian-to-manage-epl-team/",
-          "source": "Vanguard News"
-        }
-      ],
-      "trademarkRisk": "high",
-      "podRelevance": 0,
-      "printable": false,
-      "reasons": [
-        "Coverage from skysports.com — league/studio/label IP very likely.",
-        "Mainstream news coverage — event-driven, not a durable merch niche."
-      ]
-    },
-    {
-      "title": "arrest",
-      "traffic": 200,
-      "trafficLabel": "200+",
-      "pubDate": "Sat, 26 Dec 2026 07:20:00 -0800",
-      "geo": "CA",
-      "newsItems": [
-        {
-          "title": "Saskatchewan RCMP SERT Makes 64 Arrests, Executes 67 Warrants and Lays 46 Charges in November",
-          "url": "https://www.discoverhumboldt.com/articles/saskatchewan-rcmp-sert-makes-64-arrests-executes-67-warrants-and-lays-46-charges-in-november",
-          "source": "DiscoverHumboldt"
-        },
-        {
-          "title": "Saskatchewan RCMP specialized teams make 64 arrests, seize nearly a kilogram of drugs in November",
-          "url": "https://www.westcentralonline.com/articles/saskatchewan-rcmp-specialized-teams-make-64-arrests-seize-nearly-a-kilogram-of-drugs-in-november",
-          "source": "WestCentralOnline"
-        },
-        {
-          "title": "Sask Enforcement Response Teams seize more than 700 grams of cocaine in November",
-          "url": "https://www.cjwwradio.com/2026/12/22/sask-enforcement-response-teams-seize-more-than-700-grams-of-cocaine-in-november/",
-          "source": "Country 600 CJWW"
+          "title": "Everton Transfer Rumour: Chris Wood and Tammy Abraham Emerge as Loan Striker Targets",
+          "url": "https://dave.sport/news/everton-transfer-rumour-chris-wood-tammy-abraham/",
+          "source": "Dave.Sport"
         }
       ],
       "trademarkRisk": "medium",
@@ -920,88 +796,207 @@
       ]
     },
     {
-      "title": "west ham vs norwich city",
+      "title": "mazraoui",
       "traffic": 200,
       "trafficLabel": "200+",
-      "pubDate": "Sat, 26 Dec 2026 07:20:00 -0800",
-      "geo": "AU",
+      "pubDate": "Sun, 27 Dec 2026 09:00:00 -0800",
+      "geo": "GB",
       "newsItems": [
         {
-          "title": "West Ham vs Norwich - Prediction, where to watch, kick-off time and line-ups 26-12-2026",
-          "url": "https://onefootball.com/en/betting/predictions/west-ham-vs-norwich-26-12-2026",
-          "source": "OneFootball"
+          "title": "Turkish giants step in to rescue Mazraoui from Manchester United hell",
+          "url": "https://www.goal.com/en/news/turkish-giants-step-in-to-rescue-mazraoui-from-manchester-united-hell/blt423aecb535a6a023",
+          "source": "Goal.com"
         },
         {
-          "title": "Scott Parker: West Ham United boss sees a team, not individuals",
-          "url": "https://www.bbc.com/sport/football/articles/cqn442lekkv3o?xtor=AL-72-%5Bpartner%5D-%5Baol.com%5D-%5Bheadline%5D-%5Bsport%5D-%5Bbizdev%5D-%5Bisapi%5D",
-          "source": "BBC"
+          "title": "Man Utd green light exit for starter v Arsenal with eye-catching swap deal ON",
+          "url": "https://www.teamtalk.com/manchester-united/man-utd-green-light-noussair-mazraou-archie-brown-swap-deal",
+          "source": "TEAMtalk"
         },
         {
-          "title": "West Ham United vs Norwich City – Confirmed XI | All Football",
-          "url": "https://m.dongqiudi.com/en/live/4563776",
-          "source": "懂球帝"
+          "title": "Manchester United Consider Mazraoui Swap Deal for Fenerbahce’s Archie Brown",
+          "url": "https://www.moroccoworldnews.com/2026/12/352242/manchester-united-consider-mazraoui-swap-deal-for-fenerbahces-archie-brown/",
+          "source": "Morocco World News"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Contains \"united\" — commonly a protected mark or event name."
+      ]
+    },
+    {
+      "title": "swansea",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Sun, 27 Dec 2026 09:00:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "Police cordon in place in Swansea after serious incident",
+          "url": "https://www.hellorayo.co.uk/hits-radio/south-wales/news/swansea-wind-street-police-cordon-avoid-area",
+          "source": "Rayo"
+        },
+        {
+          "title": "Man in 'serious condition' and two arrested after reports of stabbing in Swansea | ITV News Wales",
+          "url": "https://www.itv.com/news/wales/2026-12-27/man-in-serious-condition-and-two-arrested-after-reports-of-stabbing-in-swansea",
+          "source": "ITVX"
+        },
+        {
+          "title": "WIND STREET: Two arrested after man stabbed in Swansea city centre",
+          "url": "https://swanseabaynews.com/wind-street-two-arrested-after-man-stabbed-in-swansea-city-centre/",
+          "source": "Swansea Bay News"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.1,
+      "printable": false,
+      "reasons": [
+        "Contains \"city\" — commonly a protected mark or event name.",
+        "Reads as news/current affairs (\"arrested\") rather than an aesthetic."
+      ]
+    },
+    {
+      "title": "dorgu",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Sun, 27 Dec 2026 09:00:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "Juve-Roma, sfida di mercato per Dorgu: le trattative con lo United, i dettagli",
+          "url": "https://www.gazzetta.it/Calcio/Calciomercato/Juventus/26-12-2026/dorgu-juve-roma-duello-mercato-trattativa-united.shtml",
+          "source": "La Gazzetta dello Sport"
+        },
+        {
+          "title": "Serie A. Juventus, occhi su un giocatore dello United come esterno",
+          "url": "https://www.tuttocampo.it/Italia/News/1892701/serie-a-juventus-occhi-su-un-giocatore-dello-united-come-esterno",
+          "source": "Tuttocampo"
+        },
+        {
+          "title": "Riparte il calciomercato. La Juve su Sorloth e Dorgu. Toro, sirene russe per Vlasic",
+          "url": "https://www.rainews.it/tgr/piemonte/articoli/2026/12/riparte-il-calciomercato-la-juve-su-sorloth-e-dorgu-toro-sirene-russe-per-vlasic-3d1e3c9e-8ebd-4f0c-a19d-90ab76bea6f4.html",
+          "source": "RaiNews"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Contains \"united\" — commonly a protected mark or event name."
+      ]
+    },
+    {
+      "title": "six kings slam 2026",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Sun, 27 Dec 2026 08:00:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "Six Kings Slam 2026 Bracket, Schedule, Prize Money and More for Tennis Exhibition",
+          "url": "https://bleacherreport.com/articles/25548704-six-kings-slam-2026-bracket-schedule-prize-money-and-more-tennis-exhibition",
+          "source": "Bleacher Report"
+        },
+        {
+          "title": "Where to watch Six Kings Slam 2026: Full schedule, TV channel, live stream and prize money",
+          "url": "https://www.sportingnews.com/in/tennis/news/watch-six-kings-slam-2026-schedule-tv-channel-stream-prize-money/0d371f8bbb610e9272544ee6",
+          "source": "www.sportingnews.com"
+        },
+        {
+          "title": "Carlos Alcaraz and Novak Djokovic discover their paths to the Six Kings Slam final",
+          "url": "https://www.tennisworldusa.org/tennis/news/Novak_Djokovic/172697/carlos-alcaraz-and-novak-djokovic-discover-their-paths-to-the-six-kings-slam-final/",
+          "source": "Tennis World USA"
         }
       ],
       "trademarkRisk": "high",
       "podRelevance": 0,
       "printable": false,
       "reasons": [
-        "Contains \"vs\" — commonly a protected mark or event name.",
-        "Mainstream news coverage — event-driven, not a durable merch niche."
+        "Coverage from bleacherreport.com — league/studio/label IP very likely."
       ]
     },
     {
-      "title": "sheffield united vs middlesbrough",
+      "title": "circle k classic",
       "traffic": 200,
       "trafficLabel": "200+",
-      "pubDate": "Sat, 26 Dec 2026 04:30:00 -0800",
+      "pubDate": "Sun, 27 Dec 2026 07:40:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "6 Calgary-area teams join teams from across Canada, U.S. as Circle K Classic kicks off Sunday",
+          "url": "https://www.ctvnews.ca/calgary/article/6-calgary-area-teams-join-teams-from-across-canada-us-as-circle-k-classic-kicks-off-sunday/",
+          "source": "CTV News"
+        },
+        {
+          "title": "CIRCLE K CLASSIC: Blue-line leads UPP Flames into Calgary’s annual holiday hockey tournament",
+          "url": "https://calgaryherald.com/sports/circle-k-classic-blue-line-leads-upp-flames-into-calgarys-annual-holiday-hockey-tournament/",
+          "source": "Calgary Herald"
+        },
+        {
+          "title": "Eight Blades prospects participating in 2026 Circle K Classic",
+          "url": "https://chl.ca/whl-blades/article/eight-blades-prospects-participating-in-2026-circle-k-classic/",
+          "source": "Canadian Hockey League"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "joão pedro",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Sun, 27 Dec 2026 07:40:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "Emiliano Martínez é titular do Chelsea contra o Coventry fora",
+          "url": "https://jadwallive.com/pt/news/22061",
+          "source": "jadwallive.com"
+        },
+        {
+          "title": "Jogos de hoje (27/12); saiba onde assistir",
+          "url": "https://www.otempo.com.br/sports/futebol-internacional/2026/12/27/jogos-de-hoje-27-12-saiba-onde-assistir",
+          "source": "O Tempo"
+        },
+        {
+          "title": "Chelsea e Arsenal entram em campo neste domingo (27)",
+          "url": "https://www.spacemoney.com.br/esportes/jogos-futebol-domingo-27-12-horarios/",
+          "source": "SpaceMoney"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "gus atkinson",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Sun, 27 Dec 2026 04:50:00 -0800",
       "geo": "AU",
       "newsItems": [
         {
-          "title": "Championship",
-          "url": "https://www.bbc.com/sport/football/live/cm4gnrnqjdr7t",
-          "source": "BBC"
-        },
-        {
-          "title": "Championship roundup: Brereton Díaz’s Sheffield United winner jolts Middlesbrough",
-          "url": "https://www.theguardian.com/football/2026/dec/26/championship-roundup-middlesbrough-burnley-wolves-west-brom-norwich-west-ham",
+          "title": "Gus Atkinson rescues England with bat in second Test before South Africa dig in",
+          "url": "https://www.theguardian.com/sport/2026/dec/27/south-africa-england-second-test-day-two-match-report-cricket",
           "source": "The Guardian"
         },
         {
-          "title": "Sheff Utd 1-0 Middlesbrough: Ben Brereton Diaz heads Blades to victory",
-          "url": "https://www.skysports.com/football/news/13627217/sheff-utd-1-0-middlesbrough-ben-brereton-diaz-heads-blades-to-victory",
-          "source": "Sky Sports"
-        }
-      ],
-      "trademarkRisk": "high",
-      "podRelevance": 0,
-      "printable": false,
-      "reasons": [
-        "Coverage from skysports.com — league/studio/label IP very likely.",
-        "Mainstream news coverage — event-driven, not a durable merch niche."
-      ]
-    },
-    {
-      "title": "cove rangers",
-      "traffic": 100,
-      "trafficLabel": "100+",
-      "pubDate": "Sat, 26 Dec 2026 08:20:00 -0800",
-      "geo": "GB",
-      "newsItems": [
-        {
-          "title": "Cove Rangers vs Peterhead: Scottish League One stats & head-to-head",
-          "url": "https://www.bbc.co.uk/sport/football/live/cv0llw8rp2yrt",
-          "source": "BBC"
+          "title": "Ball by Ball Commentary & Live Score - SA vs ENG, 2nd Test",
+          "url": "https://www.cricinfo.com/series/england-in-south-africa-2026-27-1525641/south-africa-vs-england-2nd-test-1525672/ball-by-ball-commentary",
+          "source": "Cricinfo"
         },
         {
-          "title": "Cove v Peterhead preview: Greg Stewart tipped to be a future manager while Blue Toon chase second away win in a week",
-          "url": "https://www.pressandjournal.co.uk/fp/sport/football/cove-rangers/7181896/cove-v-peterhead-preview-boxing-day-derby/",
-          "source": "Press and Journal"
-        },
-        {
-          "title": "East Kilbride vs Queen of the South: Scottish League One stats & head-to-head",
-          "url": "https://www.bbc.co.uk/sport/football/live/cr1553g842y1t",
-          "source": "BBC"
+          "title": "South Africa v England - England in South Africa 2026/2027, 2nd Test - Cricket Score Centre - Live Cricket Scores",
+          "url": "https://www.abc.net.au/news/sport/score-centre/cricket/2026-12-27/saf-eng/67186",
+          "source": "ABC News & Headlines – Australian Broadcasting Corporation"
         }
       ],
       "trademarkRisk": "medium",
@@ -1013,148 +1008,26 @@
       ]
     },
     {
-      "title": "cheltenham town fc",
-      "traffic": 100,
-      "trafficLabel": "100+",
-      "pubDate": "Sat, 26 Dec 2026 08:10:00 -0800",
-      "geo": "GB",
+      "title": "elizabeth debicki",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Sun, 27 Dec 2026 02:50:00 -0800",
+      "geo": "AU",
       "newsItems": [
         {
-          "title": "Cheltenham Town v Port Vale: League Two stats & head-to-head",
-          "url": "https://www.bbc.co.uk/sport/football/live/cmdeeny07g85t",
-          "source": "BBC"
+          "title": "Elizabeth Debicki on Slapping Brad Pitt in ‘The Further Mis-Adventures of Cliff Booth,’ the NSFW Moment She Improvised and Bonding With David Fincher Over ’70s Cinema Heroines",
+          "url": "https://variety.com/2026/film/features/elizabeth-debicki-brad-pitt-slap-cliff-booth-romance-ending-1236984605/",
+          "source": "Variety"
         },
         {
-          "title": "Port Vale: matches, results and players",
-          "url": "https://www.tufutbolero.com/en/team/port-vale",
-          "source": "Tu Futbolero"
+          "title": "Elizabeth Debicki on Slapping Brad Pitt and the Romance in the New Cliff Booth Film",
+          "url": "https://karlobag.eu/en/entertainment/elizabeth-debicki-on-slapping-brad-pitt-and-the-romance-in-the-new-cliff-booth-f-3mjg9/",
+          "source": "KarloBag.eu"
         },
         {
-          "title": "Cheltenham vs Port Vale: Lineups, Prediction, Odds & Bet Builder Tip",
-          "url": "https://www.whoscored.com/articles/On8RwYI5_kS5VL93BbbcWw/show/cng111-20261226-cheltenham-vs-port-vale-prediction-1798269436",
-          "source": "WhoScored.com"
-        }
-      ],
-      "trademarkRisk": "medium",
-      "podRelevance": 0.1,
-      "printable": false,
-      "reasons": [
-        "Contains \"vs\" — commonly a protected mark or event name.",
-        "Mainstream news coverage — event-driven, not a durable merch niche."
-      ]
-    },
-    {
-      "title": "disney oswald the lucky rabbit",
-      "traffic": 100,
-      "trafficLabel": "100+",
-      "pubDate": "Sat, 26 Dec 2026 08:30:00 -0800",
-      "geo": "CA",
-      "newsItems": [
-        {
-          "title": "Disney Is Officially Replacing Mickey Mouse With a Rabbit",
-          "url": "https://collider.com/disney-oswald-first-look-trailer/",
-          "source": "Collider"
-        },
-        {
-          "title": "Disney Offers First Look at Upcoming ‘Oswald’ Hybrid Series",
-          "url": "https://www.animationmagazine.net/2026/12/disney-offers-first-look-at-upcoming-oswald-hybrid-series/",
-          "source": "Animation Magazine"
-        },
-        {
-          "title": "Oswald looks like Dinsey's answer to Coyote vs. ACME in first trailer",
-          "url": "https://www.polygon.com/oswald-trailer/",
-          "source": "Polygon.com"
-        }
-      ],
-      "trademarkRisk": "medium",
-      "podRelevance": 0.25,
-      "printable": false,
-      "reasons": [
-        "Contains \"vs\" — commonly a protected mark or event name."
-      ]
-    },
-    {
-      "title": "montreal canadiens news",
-      "traffic": 100,
-      "trafficLabel": "100+",
-      "pubDate": "Sat, 26 Dec 2026 08:10:00 -0800",
-      "geo": "CA",
-      "newsItems": [
-        {
-          "title": "TOR@MTL: What you need to know | Montréal Canadiens",
-          "url": "https://www.nhl.com/canadiens/news/tor-mtl-what-you-need-to-know-dec-26-2026",
-          "source": "NHL.com"
-        },
-        {
-          "title": "The Leafs and Canadiens face off for the final time in 2026",
-          "url": "https://www.siriusxm.ca/blog/the-leafs-and-canadiens-face-off-for-the-final-time-in-2026/?intcmp=TheLeafsandCanadiensfaceoffforthefinaltimein2026MickKernrunsdownthefinalweekofactionintheNHLfor2026_CAblogmusicEN",
-          "source": "SiriusXM Canada"
-        },
-        {
-          "title": "Toronto Maple Leafs vs Montreal Canadiens Prediction, Picks & Odds | 26 Dec 2026",
-          "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/toronto-maple-leafs-vs-montreal-canadiens-prediction-odds-2026-12-26/",
-          "source": "Sportsgambler"
-        }
-      ],
-      "trademarkRisk": "high",
-      "podRelevance": 0,
-      "printable": false,
-      "reasons": [
-        "Coverage from nhl.com — league/studio/label IP very likely."
-      ]
-    },
-    {
-      "title": "west ham vs norwich city",
-      "traffic": 100,
-      "trafficLabel": "100+",
-      "pubDate": "Sat, 26 Dec 2026 07:50:00 -0800",
-      "geo": "CA",
-      "newsItems": [
-        {
-          "title": "West Ham United v Norwich City: Championship stats & head-to-head",
-          "url": "https://www.bbc.com/sport/football/live/cmgeeyd4jnpjt",
-          "source": "BBC"
-        },
-        {
-          "title": "Souček | Our fans are like an extra man on the pitch",
-          "url": "https://www.whufc.com/en/news/soucek-or-our-fans-are-like-an-extra-man-on-the-pitch",
-          "source": "West Ham United"
-        },
-        {
-          "title": "West Ham United v Norwich City Prediction: Hammers 11/5 to catch Canaries short",
-          "url": "https://news.bet365.com/en-gb/article/football-west-ham-united-norwich-city-prediction-and-tips/2026122311590215167",
-          "source": "news.bet365.com"
-        }
-      ],
-      "trademarkRisk": "high",
-      "podRelevance": 0,
-      "printable": false,
-      "reasons": [
-        "Coverage from whufc.com — league/studio/label IP very likely.",
-        "Mainstream news coverage — event-driven, not a durable merch niche."
-      ]
-    },
-    {
-      "title": "regina international airport",
-      "traffic": 100,
-      "trafficLabel": "100+",
-      "pubDate": "Sat, 26 Dec 2026 07:50:00 -0800",
-      "geo": "CA",
-      "newsItems": [
-        {
-          "title": "Regina airport first in Canada to offer this company’s service for travellers to retrieve items seized at security",
-          "url": "https://www.ctvnews.ca/regina/article/regina-airport-first-in-canada-to-offer-this-companys-service-for-travellers-to-retrieve-items-seized-at-security/",
-          "source": "CTV News"
-        },
-        {
-          "title": "Regina Airport is the first in Canada to launch the Flippit service for recovering confiscated items during inspection",
-          "url": "https://arabcanadanews.ca/en/article/regina-airport-is-the-first-in-canada-to-launch-the-flippit-service-for-recovering-confiscated-items-during-inspection",
-          "source": "arabcanadanews.ca"
-        },
-        {
-          "title": "Regina airport introduces service to return items that don't pass security",
-          "url": "https://www.ctvnews.ca/regina/video/2026/12/25/regina-airport-introduces-service-to-return-items-that-dont-pass-security/",
-          "source": "CTV News"
+          "title": "Debicki says her 'Cliff Booth' character is the only grown-up in the room",
+          "url": "https://www.upi.com/Entertainment_News/Movies/2026/12/22/elizabeth-debicki-the-further-misadventures-cliff-booth-netflix-interview/4171797871800/",
+          "source": "upi"
         }
       ],
       "trademarkRisk": "medium",
@@ -1165,93 +1038,211 @@
       ]
     },
     {
-      "title": "julianne moore",
+      "title": "lincolnshire",
       "traffic": 100,
       "trafficLabel": "100+",
-      "pubDate": "Sat, 26 Dec 2026 07:50:00 -0800",
+      "pubDate": "Sun, 27 Dec 2026 08:50:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "Two men die in house fire on Christmas Day in Lincolnshire",
+          "url": "https://news.sky.com/story/two-men-die-in-house-fire-on-christmas-day-in-lincolnshire-13627479",
+          "source": "Sky News"
+        },
+        {
+          "title": "Two men die in Christmas Day house fire",
+          "url": "https://www.bbc.co.uk/news/articles/cq2eex1y23w4o",
+          "source": "BBC"
+        },
+        {
+          "title": "Two men killed in Christmas Day house fire in Gainsborough",
+          "url": "https://www.telegraph.co.uk/news/2026/12/26/two-men-killed-in-christmas-day-house-fire-in-gainsborough/",
+          "source": "The Telegraph"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.1,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights).",
+        "Mainstream news coverage — event-driven, not a durable merch niche."
+      ]
+    },
+    {
+      "title": "xaver schlager",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Sun, 27 Dec 2026 08:50:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "Nottingham Forest very keen on signing £33m star in January, club-to-club talks underway",
+          "url": "https://www.footballfancast.com/nottingham-forest-very-keen-signing-ederson-transfer-talks-underway/",
+          "source": "Football FanCast"
+        },
+        {
+          "title": "Xaver Schlager: ‘We train our body every day but we should also train our mind’",
+          "url": "https://www.theguardian.com/football/2026/dec/19/xaver-schlager-interview-nottingham-forest-football",
+          "source": "The Guardian"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.1,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights).",
+        "Mainstream news coverage — event-driven, not a durable merch niche."
+      ]
+    },
+    {
+      "title": "retirement",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Sun, 27 Dec 2026 09:00:00 -0800",
       "geo": "CA",
       "newsItems": [
         {
-          "title": "How crazy is The Debut? Just ask Julianne Moore",
-          "url": "https://www.cbc.ca/news/entertainment/the-debut-moore-eisenberg-giamatti-9.7467393",
-          "source": "CBC"
+          "title": "Millions faced retirement fund nightmare after cyber incident. Expert shares 7 ways to protect your savings",
+          "url": "https://www.foxnews.com/politics/millions-faced-retirement-fund-nightmare-cyber-incident-expert-shares-7-ways-protect-savings",
+          "source": "Fox News"
         },
         {
-          "title": "Jesse Eisenberg recognises the irony in writing a movie about an overlooked woman",
-          "url": "https://www.abc.net.au/news/2026-12-26/jesse-eisenberg-interview-the-debut-julianne-moore/107529176",
-          "source": "ABC News & Headlines – Australian Broadcasting Corporation"
+          "title": "A major 401(k) provider was down for 12 days after a hack that showed signs of AI",
+          "url": "https://buttondown.com/jaysbrief/archive/a-major-401k-provider-was-down-for-12-days-after-a/",
+          "source": "Buttondown"
         },
         {
-          "title": "How Julianne Moore Plays a Bad Actress",
-          "url": "https://www.newyorker.com/culture/the-new-yorker-interview/how-julianne-moore-plays-a-bad-actress",
-          "source": "The New Yorker"
+          "title": "Pomerantz investigates claims of securities fra...",
+          "url": "https://pluang.com/en/news-feed/pomerantz-selidiki-klaim-investor-principal-financial-usai-insiden-siber",
+          "source": "Pluang"
         }
       ],
       "trademarkRisk": "medium",
-      "podRelevance": 0.25,
+      "podRelevance": 0.1,
       "printable": false,
       "reasons": [
-        "Contains \"movie\" — commonly a protected mark or event name."
+        "Short proper-noun query — likely a person or brand (likeness/name rights).",
+        "Mainstream news coverage — event-driven, not a durable merch niche."
       ]
     },
     {
-      "title": "stoke city vs wrexham",
+      "title": "kiev",
       "traffic": 100,
       "trafficLabel": "100+",
-      "pubDate": "Sat, 26 Dec 2026 07:50:00 -0800",
-      "geo": "AU",
+      "pubDate": "Sun, 27 Dec 2026 08:30:00 -0800",
+      "geo": "CA",
       "newsItems": [
         {
-          "title": "Stoke vs Wrexham prediction and betting tips 26 December 2026",
-          "url": "https://dailysports.net/predictions/will-the-championships-best-home-defence-strengthen-stoke-citys-position-stoke-city-vs-wrexham-prediction/",
-          "source": "Dailysports"
+          "title": "Russian attacks in Ukraine kill 12 as European countries report drone crashes, incursions",
+          "url": "https://www.theglobeandmail.com/world/article-russia-ukraine-attack-european-countries-report-drone-incursions/",
+          "source": "The Globe and Mail"
         },
         {
-          "title": "Stoke City vs Wrexham, Saturday in the Championship: Stoke sit fourth",
-          "url": "https://www.tufutbolero.com/en/news/stoke-city-vs-wrexham-saturday-in-the-championship-stoke-sit-e2ed12",
-          "source": "Tu Futbolero"
+          "title": "Russian attacks kill at least 12 across Ukraine",
+          "url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine",
+          "source": "Al Jazeera"
         },
         {
-          "title": "Stoke City vs Wrexham – Confirmed XI | All Football",
-          "url": "https://m.dongqiudi.com/en/live/4563778",
-          "source": "懂球帝"
+          "title": "Ukraine war briefing: Zelenskyy warns Russia planning ‘massive’ attacks before next ceasefire",
+          "url": "https://www.theguardian.com/world/2026/dec/27/ukraine-war-briefing-zelenskyy-warns-russia-planning-massive-attacks",
+          "source": "The Guardian"
         }
       ],
-      "trademarkRisk": "high",
+      "trademarkRisk": "medium",
       "podRelevance": 0,
       "printable": false,
       "reasons": [
-        "Contains \"vs\" — commonly a protected mark or event name."
+        "Short proper-noun query — likely a person or brand (likeness/name rights).",
+        "Mainstream news coverage — event-driven, not a durable merch niche.",
+        "Reads as news/current affairs (\"war\") rather than an aesthetic."
       ]
     },
     {
-      "title": "championship",
+      "title": "عاهل",
       "traffic": 100,
       "trafficLabel": "100+",
-      "pubDate": "Sat, 26 Dec 2026 07:40:00 -0800",
-      "geo": "AU",
+      "pubDate": "Sun, 27 Dec 2026 08:30:00 -0800",
+      "geo": "CA",
       "newsItems": [
         {
-          "title": "Portsmouth vs Watford - Prediction, where to watch, kick-off time and line-ups 26-12-2026",
-          "url": "https://onefootball.com/en/betting/predictions/portsmouth-vs-watford-26-12-2026",
-          "source": "OneFootball"
+          "title": "الأميرة مشاعل ترحل.. محمد بن سلمان آل سعود يشارك في صلاة جنازتها بالسعودية",
+          "url": "https://turkey-breaking.com/news/2026/12/27/%D9%85%D8%AD%D9%85%D8%AF-%D8%A8%D9%86-%D8%B3%D9%84%D9%85%D8%A7%D9%86-%D8%A2%D9%84-%D8%B3%D8%B9%D9%88%D8%AF/",
+          "source": "تركيا عاجل"
         },
         {
-          "title": "Bolton Wanderers FC vs. Burnley FC",
-          "url": "https://decrypt.co/predict/bolton-wanderers-fc-vs-burnley-fc--pyc2l",
-          "source": "Decrypt"
+          "title": "الرئيس غزواني يعزي العاهل السعودي في وفاة شقيقته",
+          "url": "https://www.tefassil.mr/ar/node/10188",
+          "source": "www.tefassil.mr"
         },
         {
-          "title": "Portsmouth – Watford – live · stream · lineups | EFL Championship | All Football",
-          "url": "https://m.dongqiudi.com/en/live/4563772",
-          "source": "懂球帝"
+          "title": "الملك يعزي العاهل السعودي الملك سلمان بن عبد العزيز في وفاة الأميرة مشاعل",
+          "url": "https://journal24.ma/2026/12/25/%D8%A7%D9%84%D9%85%D9%84%D9%83-%D9%8A%D8%B9%D8%B2%D9%8A-%D8%A7%D9%84%D8%B9%D8%A7%D9%87%D9%84-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A-%D8%A7%D9%84%D9%85%D9%84%D9%83-%D8%B3%D9%84%D9%85%D8%A7%D9%86/",
+          "source": "جورنال 24"
         }
       ],
       "trademarkRisk": "medium",
       "podRelevance": 0.25,
       "printable": false,
       "reasons": [
-        "Contains \"vs\" — commonly a protected mark or event name."
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "india national cricket team",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Sun, 27 Dec 2026 07:50:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "'You're going to harm the team': Kapil Dev's blunt warning amid Gautam Gambhir controversy",
+          "url": "https://timesofindia.indiatimes.com/sports/cricket/news/youre-going-to-harm-the-team-kapil-devs-blunt-warning-amid-gautam-gambhir-controversy/articleshow/137075132.cms",
+          "source": "The Times of India"
+        },
+        {
+          "title": "Ashok Malhotra clarifies Sunil Gavaskar dictator remark, defends Gautam Gambhir",
+          "url": "https://www.indianewsnetwork.com/en/ashok-malhotra-clarifies-sunil-gavaskar-dictator-remark-defends-gautam-gambhir-20261227",
+          "source": "India News Network"
+        },
+        {
+          "title": "Kapil Dev Defends Cricket Commentators Amid Gambhir Dispute",
+          "url": "https://cwibc.co.id/en/kapil-dev-defends-cricket-commentators",
+          "source": "cwibc.co.id"
+        }
+      ],
+      "trademarkRisk": "low",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": []
+    },
+    {
+      "title": "daniel craig",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Sun, 27 Dec 2026 03:00:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "Time Is Running Out to Watch Daniel Craig's Flawed Sci-Fi Western Before It Rides Off Streaming in January",
+          "url": "https://comicbook.com/movies/news/time-is-running-out-to-watch-daniel-craigs-flawed-sci-fi-western-before-it-rides-off-streaming-in-january/",
+          "source": "ComicBook.com"
+        },
+        {
+          "title": "Why Daniel Craig's Sequel To 21-Year-Old Classic Didn't Happen Clarified By Vince Vaughn",
+          "url": "https://www.imdb.com/news/ni66168593/?ref_=tt_nwr_1",
+          "source": "IMDb"
+        },
+        {
+          "title": "Why Daniel Craig's Sequel To 21-Year-Old Classic Didn't Happen Clarified By Vince Vaughn",
+          "url": "https://screenrant.com/wedding-crashers-2-daniel-craig-not-happened-explained-vince-vaughn/",
+          "source": "ScreenRant"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
       ]
     }
   ],
@@ -1259,43 +1250,35 @@
   "printfulBestsellers": [],
   "etsyNiches": [],
   "drawBrief": {
-    "generatedFor": "2026-12-26",
+    "generatedFor": "2026-12-27",
     "basis": "model-inferred",
     "disclaimer": "Model-inferred design direction, not demand data. Evergreen niches lead; trending searches only modulate them, because daily trending topics are mostly news and sport and rarely make sellable (or legally safe) merch.",
     "lead": {
-      "niche": "Plant parent",
+      "niche": "Goblincore / whimsy",
       "motifs": [
-        "single-line monstera",
-        "propagation station",
-        "terracotta row"
+        "frog in a hat",
+        "snail and moss",
+        "toadstool ring"
       ],
       "suggestedProducts": [
-        "mug",
+        "sticker",
         "tote bag",
-        "poster"
+        "graphic tee"
       ],
       "why": "Evergreen rotation.",
       "market": null
     },
     "support": {
-      "niche": "Cosy reading",
+      "niche": "Cottagecore botanical",
       "motifs": [
-        "cat on a book stack",
-        "tea and paperback",
-        "library window light"
+        "pressed flowers",
+        "mushroom clusters",
+        "hand-lettered herbs"
       ],
       "market": null
     },
     "blankSuggestion": null,
-    "timelyHooks": [
-      {
-        "topic": "prince harry meghan christmas us",
-        "geo": "GB",
-        "traffic": "5000+",
-        "trademarkRisk": "low",
-        "caution": "Verify trademark/likeness clearance before printing anything tied to a trending topic."
-      }
-    ],
-    "timelyHookNote": "1 trending topic(s) passed filtering. Still verify clearance yourself."
+    "timelyHooks": [],
+    "timelyHookNote": "No trending search today passed both the printability and trademark-safety filters. That is a normal result — most days, evergreen is the better bet."
   }
 }
