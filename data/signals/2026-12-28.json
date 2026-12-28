@@ -1,0 +1,1286 @@
+{
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-28T21:22:17.211Z",
+  "sources": [
+    {
+      "id": "google_trends_rss:US",
+      "status": "ok",
+      "count": 10,
+      "license": "public_first_party_feed",
+      "confidence": "medium"
+    },
+    {
+      "id": "google_trends_rss:GB",
+      "status": "ok",
+      "count": 10,
+      "license": "public_first_party_feed",
+      "confidence": "medium"
+    },
+    {
+      "id": "google_trends_rss:CA",
+      "status": "ok",
+      "count": 10,
+      "license": "public_first_party_feed",
+      "confidence": "medium"
+    },
+    {
+      "id": "google_trends_rss:AU",
+      "status": "ok",
+      "count": 10,
+      "license": "public_first_party_feed",
+      "confidence": "medium"
+    },
+    {
+      "id": "youtube_data_api",
+      "status": "not_configured",
+      "note": "Set YOUTUBE_API_KEY to enable."
+    },
+    {
+      "id": "printful_catalog_bestsellers",
+      "status": "not_configured",
+      "note": "Set PRINTFUL_TOKEN to enable."
+    },
+    {
+      "id": "etsy_open_api_v3",
+      "status": "not_configured",
+      "note": "Set ETSY_API_KEY as 'keystring:sharedsecret'."
+    }
+  ],
+  "errors": [],
+  "counts": {
+    "trends": 40,
+    "trendsPrintable": 2,
+    "youtube": 0,
+    "printfulBestsellers": 0,
+    "etsyNiches": 0
+  },
+  "trends": [
+    {
+      "title": "gary anderson world darts championship",
+      "traffic": 10000,
+      "trafficLabel": "10000+",
+      "pubDate": "Mon, 28 Dec 2026 12:30:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "PDC World Darts Championship results: Archie Self's dream run over but Gary Anderson advances",
+          "url": "https://www.bbc.co.uk/sport/darts/articles/crwyywd0p0d7o",
+          "source": "BBC"
+        },
+        {
+          "title": "Dream run ends for debutant Self while Anderson progresses in world championship",
+          "url": "https://www.theguardian.com/sport/2026/dec/28/archie-self-andrew-gilding-gary-anderson-justin-hood-luke-humphries-pdc-world-darts-championship-alexandra-palace",
+          "source": "The Guardian"
+        },
+        {
+          "title": "World Darts Championship: Archie Self sees debut ended by Andrew Gilding as Gary Anderson eases into last 16 at Alexandra Palace",
+          "url": "https://www.skysports.com/darts/news/13628042/world-darts-championship-archie-self-sees-debut-ended-by-andrew-gilding-as-gary-anderson-eases-into-last-16-at-alexandra-palace",
+          "source": "Sky Sports"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Coverage from skysports.com — league/studio/label IP very likely.",
+        "Mainstream news coverage — event-driven, not a durable merch niche."
+      ]
+    },
+    {
+      "title": "is amon ra st brown playing tonight",
+      "traffic": 5000,
+      "trafficLabel": "5000+",
+      "pubDate": "Mon, 28 Dec 2026 12:20:00 -0800",
+      "geo": "US",
+      "newsItems": [
+        {
+          "title": "Schefty: St. Brown (ribs) ‘planning to play’",
+          "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-28/schefty-st-brown-ribs-planning-to-play",
+          "source": "NBC Sports"
+        },
+        {
+          "title": "Amon-Ra St. Brown Doing All He Can To Play Monday Night vs. The Giants, Per Jay Glazer",
+          "url": "https://www.foxsports.com/stories/nfl/amon-ra-st-brown-will-out-monday-night-against-giants-per-jay-glazer",
+          "source": "FOX Sports"
+        },
+        {
+          "title": "Is Amon-Ra St. Brown playing today? Latest updates on Lions WR",
+          "url": "https://www.usatoday.com/story/sports/nfl/lions/2026/12/28/amon-ra-st-brown-injury-update-week-16/93394949007/",
+          "source": "USA Today"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.1,
+      "printable": false,
+      "reasons": [
+        "Contains \"vs\" — commonly a protected mark or event name.",
+        "Mainstream news coverage — event-driven, not a durable merch niche."
+      ]
+    },
+    {
+      "title": "a tale of two cities 2026",
+      "traffic": 5000,
+      "trafficLabel": "5000+",
+      "pubDate": "Mon, 28 Dec 2026 13:00:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "A Tale of Two Cities review – there are no best of times in this dire Dickens adaptation",
+          "url": "https://www.theguardian.com/tv-and-radio/2026/dec/27/a-tale-of-two-cities-review-bbc-kit-harrington-dickens-adaptation",
+          "source": "The Guardian"
+        },
+        {
+          "title": "A Tale of Two Cities is everything you hate about BBC period adaptations",
+          "url": "https://www.telegraph.co.uk/tv/0/a-tale-of-two-cities-bbc-one-review/",
+          "source": "The Telegraph"
+        },
+        {
+          "title": "A Tale of Two Cities TV review — Kit Harington stars in winningly gruesome and grown-up Dickens",
+          "url": "https://www.ft.com/content/43b34cd3-8761-4886-82db-328226fe58ec",
+          "source": "Financial Times"
+        }
+      ],
+      "trademarkRisk": "low",
+      "podRelevance": 0.1,
+      "printable": false,
+      "reasons": [
+        "Mainstream news coverage — event-driven, not a durable merch niche."
+      ]
+    },
+    {
+      "title": "bears path to top seed",
+      "traffic": 2000,
+      "trafficLabel": "2000+",
+      "pubDate": "Mon, 28 Dec 2026 12:40:00 -0800",
+      "geo": "US",
+      "newsItems": [
+        {
+          "title": "Chicago Bears playoff update: Clinching scenarios, how they can win the top seed",
+          "url": "https://www.nbcchicago.com/news/local/chicago-bears-playoff-update-clinching-scenarios-how-they-can-win-the-top-seed/4033598/",
+          "source": "NBC 5 Chicago"
+        },
+        {
+          "title": "Bears still have path to the No. 1 seed in the NFC playoffs",
+          "url": "https://bearswire.usatoday.com/story/sports/nfl/bears/2026/12/28/chicago-bears-playoffs-path-number-one-seed-nfc/93396397007/",
+          "source": "Bears Wire"
+        },
+        {
+          "title": "Chicago Bears' No. 1 Seed Chances Get Lifeline Thanks to 49ers' Week 16 Result",
+          "url": "https://sports.yahoo.com/nfl/articles/chicago-bears-no-1-seed-162005551.html",
+          "source": "Yahoo Sports"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.1,
+      "printable": false,
+      "reasons": [
+        "Contains \"playoff\" — commonly a protected mark or event name.",
+        "Mainstream news coverage — event-driven, not a durable merch niche."
+      ]
+    },
+    {
+      "title": "kate middleton red manicure christmas",
+      "traffic": 2000,
+      "trafficLabel": "2000+",
+      "pubDate": "Mon, 28 Dec 2026 12:20:00 -0800",
+      "geo": "US",
+      "newsItems": [
+        {
+          "title": "Did Kate Middleton Break Royal Protocol with Surprise Beauty Move on Christmas?",
+          "url": "https://people.com/did-kate-middleton-break-royal-protocol-surprise-beauty-move-christmas-12424070",
+          "source": "People.com"
+        },
+        {
+          "title": "Princess Kate Goes Viral After Breach of Protol and Remarks During Christmas Day Appearance",
+          "url": "https://www.cheatsheet.com/news/princess-kate-goes-viral-after-breach-of-protol-and-remarks-during-christmas-day-appearance.html/",
+          "source": "Showbiz Cheat Sheet"
+        },
+        {
+          "title": "Princess Kate flouts age-old royal rule in rare rebellious moment",
+          "url": "https://www.hellomagazine.com/healthandbeauty/943164/kate-middleton-breaks-royal-protocol-christmas-day/",
+          "source": "HELLO!"
+        }
+      ],
+      "trademarkRisk": "low",
+      "podRelevance": 0.75,
+      "printable": true,
+      "reasons": [
+        "Matches print-on-demand vocabulary (\"christmas\")."
+      ]
+    },
+    {
+      "title": "gta patch",
+      "traffic": 2000,
+      "trafficLabel": "2000+",
+      "pubDate": "Mon, 28 Dec 2026 12:00:00 -0800",
+      "geo": "US",
+      "newsItems": [
+        {
+          "title": "‘GTA 6’ Is About To Patch A Widespread Player Complaint",
+          "url": "https://www.forbes.com/sites/paultassi/2026/12/28/gta-6-is-about-to-patch-a-widespread-player-complaint/",
+          "source": "Forbes"
+        },
+        {
+          "title": "Rockstar Quietly Adds GTA 6 Vignette Filter Option But There’s a Catch",
+          "url": "https://www.vice.com/en/article/rockstar-quietly-adds-gta-6-vignette-option-but-theres-a-catch/",
+          "source": "VICE"
+        },
+        {
+          "title": "Take-Two Stock (TTWO) Slips amid Reports of a GTA VI Fix",
+          "url": "https://www.tipranks.com/news/take-two-stock-ttwo-slips-amid-reports-of-a-gta-vi-fix",
+          "source": "TipRanks"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.1,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights).",
+        "Reads as news/current affairs (\"stock\") rather than an aesthetic."
+      ]
+    },
+    {
+      "title": "rieger lorenz",
+      "traffic": 1000,
+      "trafficLabel": "1000+",
+      "pubDate": "Mon, 28 Dec 2026 12:10:00 -0800",
+      "geo": "US",
+      "newsItems": [],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "rockstar games gta vi",
+      "traffic": 1000,
+      "trafficLabel": "1000+",
+      "pubDate": "Mon, 28 Dec 2026 13:00:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "'This Is Not a Game' — American College of Emergency Physicians Calls on Rockstar to Remove Violent Hospital Missions From GTA 6 in Public Letter",
+          "url": "https://www.ign.com/articles/emergency-doctors-say-they-want-violent-hospital-missions-removed-from-gta-6-in-letter-to-rockstar",
+          "source": "IGN"
+        },
+        {
+          "title": "Grand Theft Auto VI: Emergency physicians urge Rockstar Games to ban hospital violence",
+          "url": "https://www.fox13news.com/news/grand-theft-auto-vi-emergency-physicians-urge-rockstar-games-ban-hospital-violence",
+          "source": "FOX 13 Tampa Bay"
+        },
+        {
+          "title": "One of GTA 6's Best Missions Is Getting Officially Getting Backlash From Doctors IRL",
+          "url": "https://www.polygon.com/gta-6-hospital-violence-acep-letter/",
+          "source": "Polygon.com"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Contains \"game\" — commonly a protected mark or event name."
+      ]
+    },
+    {
+      "title": "debbie coronation street",
+      "traffic": 1000,
+      "trafficLabel": "1000+",
+      "pubDate": "Mon, 28 Dec 2026 12:40:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "Corrie viewers in tears as Debbie Webster’s dementia takes a devastating turn",
+          "url": "https://www.thesun.co.uk/tv/41534756/coronation-street-viewers-tears-debbie-webster-dementia-devastating-turn/",
+          "source": "The Sun"
+        },
+        {
+          "title": "Exclusive: Coronation Street director shares secrets of Debbie's special episode",
+          "url": "https://www.digitalspy.com/soaps/coronation-street/a74799628/coronation-street-spoilers-debbie-special-episode-secrets/",
+          "source": "Digital Spy"
+        },
+        {
+          "title": "Coronation Street airs special Debbie Webster episode with tragic cognitive setback",
+          "url": "https://www.radiotimes.com/tv/soaps/coronation-street/coronation-street-special-debbie-webster-point-of-view-cognitive-setback-itvx-newsupdate/",
+          "source": "Radio Times"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Contains \"episode\" — commonly a protected mark or event name."
+      ]
+    },
+    {
+      "title": "rockstar games gta vi",
+      "traffic": 1000,
+      "trafficLabel": "1000+",
+      "pubDate": "Mon, 28 Dec 2026 13:10:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "Grand Theft Auto 6 Actor Says He’s Not Gonna Play It: ‘To Me, That’s The Definition Of Wasted Time’",
+          "url": "https://kotaku.com/grand-theft-auto-6-gta6-kordell-voice-actor-michael-jai-white-2001014165",
+          "source": "Kotaku"
+        },
+        {
+          "title": "Michael Jai White Calls Playing Video Games a ‘Waste of Time’ Despite Starring in ‘GTA 6’",
+          "url": "https://www.complex.com/pop-culture/a/bernadette-giacomazzo/michael-jai-white-gta-6",
+          "source": "Complex"
+        },
+        {
+          "title": "GTA 6 star says playing video games as a 'grown man' is 'wasted time' despite involvement",
+          "url": "https://www.gamingbible.com/news/gta-6-star-playing-video-games-grown-man-wasted-time-259203-20261228",
+          "source": "GAMINGbible"
+        }
+      ],
+      "trademarkRisk": "low",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": []
+    },
+    {
+      "title": "zac brown",
+      "traffic": 1000,
+      "trafficLabel": "1000+",
+      "pubDate": "Mon, 28 Dec 2026 12:00:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "Zac Brown and Kendra Scott Split, Months After Greece Ceremony",
+          "url": "https://www.tmz.com/2026/12/28/zac-brown-and-kendra-scott-split/",
+          "source": "TMZ"
+        },
+        {
+          "title": "Zac Brown and Kendra Scott Split 7 Months After Their Wedding Ceremony",
+          "url": "https://people.com/zac-brown-kendra-scott-split-12182085",
+          "source": "People.com"
+        },
+        {
+          "title": "Zac Brown and Kendra Scott split after just 6 months of marriage as reason for breakup is revealed",
+          "url": "https://pagesix.com/2026/12/28/celebrity-news/zac-brown-and-kendra-scott-split-after-just-6-months-of-marriage-as-reason-for-breakup-is-revealed/",
+          "source": "Page Six"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "vancouver international airport",
+      "traffic": 1000,
+      "trafficLabel": "1000+",
+      "pubDate": "Mon, 28 Dec 2026 11:40:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "YVR ranked best among Canada's major airports for flight disruption complaints",
+          "url": "https://dailyhive.com/vancouver/vancouver-international-airport-yvr-flight-disruption-complaints",
+          "source": "Daily Hive"
+        },
+        {
+          "title": "These Canadian airports are notorious for travel disruption complaints, study finds",
+          "url": "https://nationalpost.com/news/canada/canadian-airports-notorious-travel-disruption-complaints-study/",
+          "source": "National Post"
+        },
+        {
+          "title": "No One Likes a Disruption: Airports and Airlines with the Most Complaints in Canada",
+          "url": "https://www.travelpulse.ca/news/airlines-airports/no-one-likes-a-disruption-airports-and-airlines-with-the-most-complaints-in-canada",
+          "source": "TravelPulse Canada"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "roma",
+      "traffic": 1000,
+      "trafficLabel": "1000+",
+      "pubDate": "Mon, 28 Dec 2026 06:40:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "Matías Soulé Needs to Break His Six-Month Curse at Roma",
+          "url": "https://www.chiesaditotti.com/roma-player-analysis/44819/matias-soule-needs-to-break-his-six-month-curse-at-roma",
+          "source": "Chiesa Di Totti"
+        },
+        {
+          "title": "Spurs (DEZZY) v Roma FC (FRANCHISE) Odds",
+          "url": "https://sportsbook.fanduel.com/soccer/esoccer-h2h-gg-league-2x4mins/spurs-(dezzy)-v-roma-fc-(franchise)-36477021",
+          "source": "FanDuel Sportsbook"
+        },
+        {
+          "title": "Spurs (AMBUSH) v Roma FC (DEMOLISHOR) Odds",
+          "url": "https://sportsbook.fanduel.com/soccer/esoccer-h2h-gg-league-2x4mins/spurs-(ambush)-v-roma-fc-(demolishor)-36473977",
+          "source": "FanDuel Sportsbook"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Contains \"fc\" — commonly a protected mark or event name."
+      ]
+    },
+    {
+      "title": "karl-anthony towns victor wembanyama defense",
+      "traffic": 500,
+      "trafficLabel": "500+",
+      "pubDate": "Mon, 28 Dec 2026 12:40:00 -0800",
+      "geo": "US",
+      "newsItems": [
+        {
+          "title": "Ex-Spurs star calls out Knicks' Karl-Anthony Towns for 'incredibly reckless' closeouts on Victor Wembanyama",
+          "url": "https://www.foxnews.com/outkick-sports/ex-spurs-star-calls-out-knicks-karl-anthony-towns-incredibly-reckless-closeouts-victor-wembanyama",
+          "source": "Fox News"
+        },
+        {
+          "title": "Spurs’ Sean Elliott doesn’t hold back in rant on Karl-Anthony Towns’ Wemby closeouts",
+          "url": "https://sports.yahoo.com/nba/articles/spurs-sean-elliott-doesn-t-175625872.html",
+          "source": "Yahoo Sports"
+        },
+        {
+          "title": "‘That’s a dirty play’: Charles Barkley calls out Knicks’ KAT for dangerous play on Wemby",
+          "url": "https://www.nj.com/knicks/2026/12/thats-a-dirty-play-charles-barkley-calls-out-knicks-kat.html",
+          "source": "NJ.com"
+        }
+      ],
+      "trademarkRisk": "low",
+      "podRelevance": 0.1,
+      "printable": false,
+      "reasons": [
+        "Mainstream news coverage — event-driven, not a durable merch niche."
+      ]
+    },
+    {
+      "title": "kent state vs kentucky",
+      "traffic": 500,
+      "trafficLabel": "500+",
+      "pubDate": "Mon, 28 Dec 2026 12:20:00 -0800",
+      "geo": "US",
+      "newsItems": [
+        {
+          "title": "No. 6 LSU Defeats Alcorn State, 125-37, In Final Non-Conference Contest",
+          "url": "https://lsusports.net/news/2026/12/27/no-6-womens-basketball-defeats-alcorn-state-in-last-nonconference-matchup-of-the-season",
+          "source": "LSUsports.net"
+        },
+        {
+          "title": "No. 6 LSU women's basketball beats Alcorn State 125-37",
+          "url": "https://www.wbrz.com/news/no-6-lsu-women-s-basketball-beats-alcorn-state-125-37/",
+          "source": "WBRZ"
+        },
+        {
+          "title": "LSU 125-37 Alcorn State (Dec 27, 2026) Game Recap",
+          "url": "https://www.espn.com/womens-college-basketball/recap/_/gameId/401912976",
+          "source": "ESPN"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Coverage from espn.com — league/studio/label IP very likely."
+      ]
+    },
+    {
+      "title": "porto vs nacional",
+      "traffic": 500,
+      "trafficLabel": "500+",
+      "pubDate": "Mon, 28 Dec 2026 12:20:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "Preview: Porto vs Nacional - prediction, team news, lineups",
+          "url": "https://www.sportsmole.co.uk/football/porto/preview/porto-vs-nacional-prediction-team-news-lineups_611836.html",
+          "source": "Sports Mole"
+        },
+        {
+          "title": "Porto-Nacional on Monday: Porto have won 4 of the last 5 meetings",
+          "url": "https://www.tufutbolero.com/en/news/porto-nacional-on-monday-porto-have-won-4-of-the-last-5-c925c0",
+          "source": "Tu Futbolero"
+        },
+        {
+          "title": "Zaidu's Porto Seek Eighth Straight Home League Win Against Nacional",
+          "url": "https://m.dongqiudi.com/en/news/50006337",
+          "source": "懂球帝"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Contains \"vs\" — commonly a protected mark or event name."
+      ]
+    },
+    {
+      "title": "demar derozan",
+      "traffic": 500,
+      "trafficLabel": "500+",
+      "pubDate": "Mon, 28 Dec 2026 12:00:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "Report: Nuggets to release DeMar DeRozan",
+          "url": "https://www.sportsnet.ca/nba/article/report-nuggets-to-release-demar-derozan/",
+          "source": "Sportsnet.ca"
+        },
+        {
+          "title": "Report: Nuggets, DeRozan part ways via contract release",
+          "url": "https://www.tsn.ca/nba/article/report-nuggets-derozan-part-ways-via-contract-release/",
+          "source": "TSN"
+        },
+        {
+          "title": "Nuggets To Waive DeMar DeRozan",
+          "url": "https://www.hoopsrumors.com/2026/12/nuggets-to-waive-demar-derozan.html",
+          "source": "Hoops Rumors"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "west aussie millionaire medley winner",
+      "traffic": 500,
+      "trafficLabel": "500+",
+      "pubDate": "Mon, 28 Dec 2026 05:40:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "One West Aussie joins millionaire club with epic lotto win",
+          "url": "https://www.perthnow.com.au/lifestyle/lotto/millionaire-medley-draw-4800-one-west-aussie-joins-the-millionaire-club-with-lotto-win-c-23347429",
+          "source": "PerthNow"
+        },
+        {
+          "title": "Boxing Day knockout! Bossley Park man bags $2 million Lotto Strike prize",
+          "url": "https://www.thelott.com/real-winners/lotto-strike/bossley-park-man-bags-2million-lotto-strike-prize",
+          "source": "The Lott"
+        },
+        {
+          "title": "Hobart man wins $2.1 million with TattsLotto numbers he has played for decades",
+          "url": "https://pulsetasmania.com.au/news/hobart-man-wins-2-1-million-with-tattslotto-numbers-he-has-played-for-decades/",
+          "source": "Pulse Tasmania"
+        }
+      ],
+      "trademarkRisk": "low",
+      "podRelevance": 0.1,
+      "printable": false,
+      "reasons": [
+        "Reads as news/current affairs (\"strike\") rather than an aesthetic."
+      ]
+    },
+    {
+      "title": "porto fc",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Mon, 28 Dec 2026 12:50:00 -0800",
+      "geo": "US",
+      "newsItems": [
+        {
+          "title": "Why Premier League teams want Samu Aghehowa, Porto’s chance-magnet striker",
+          "url": "https://www.nytimes.com/athletic/7889708/2026/12/28/samu-aghehowa-premier-league-transfer/",
+          "source": "The New York Times"
+        },
+        {
+          "title": "Tottenham to accelerate move for €100m-rated star as De Zerbi weighs up SEVEN striker targets",
+          "url": "https://www.teamtalk.com/tottenham-hotspur/accelerate-move-100m-rated-striker-decision-between-seven-targets",
+          "source": "TEAMtalk"
+        },
+        {
+          "title": "Tottenham 'accelerate' to sign chosen top striker target in January with verdict reached on joining",
+          "url": "https://www.football365.com/news/tottenham-accelerate-sign-chosen-top-striker-target-january-verdict-reached-joining",
+          "source": "Football365"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Contains \"fc\" — commonly a protected mark or event name.",
+        "Mainstream news coverage — event-driven, not a durable merch niche.",
+        "Reads as news/current affairs (\"verdict\") rather than an aesthetic."
+      ]
+    },
+    {
+      "title": "julia garner",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Mon, 28 Dec 2026 12:50:00 -0800",
+      "geo": "US",
+      "newsItems": [
+        {
+          "title": "Julia Garner and Mark Foster’s Romance Through the Years",
+          "url": "https://www.yahoo.com/entertainment/videos/julia-garner-mark-foster-romance-115500567.html",
+          "source": "Yahoo"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "homelessness",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Mon, 28 Dec 2026 12:40:00 -0800",
+      "geo": "US",
+      "newsItems": [
+        {
+          "title": "Trump Asks Supreme Court to Allow Changes to Homelessness Program",
+          "url": "https://www.nytimes.com/2026/12/28/us/politics/supreme-court-trump-homelessness.html",
+          "source": "The New York Times"
+        },
+        {
+          "title": "Trump administration asks Supreme Court to intervene in homelessness funding dispute",
+          "url": "https://www.scotusblog.com/2026/12/trump-administration-asks-supreme-court-to-intervene-in-homelessness-funding-dispute/",
+          "source": "SCOTUSblog"
+        },
+        {
+          "title": "Trump administration asks Supreme Court to lift block on homelessness program overhaul",
+          "url": "https://thehill.com/regulation/court-battles/6304400-trump-supreme-court-homelessness-program-overhaul/",
+          "source": "The Hill"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights).",
+        "Mainstream news coverage — event-driven, not a durable merch niche.",
+        "Reads as news/current affairs (\"court\") rather than an aesthetic."
+      ]
+    },
+    {
+      "title": "daryl gurney",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Mon, 28 Dec 2026 13:00:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "World Darts Championship: Gian van Veen 'confident' of title run and takes lessons from past near-miss to Luke Littler",
+          "url": "https://www.skysports.com/darts/news/13626875/world-darts-championship-gian-van-veen-confident-of-title-run-and-takes-lessons-from-past-near-miss-to-luke-littler",
+          "source": "Sky Sports"
+        },
+        {
+          "title": "Gian van Veen vs Daryl Gurney Betting Preview, Tips, Predictions & Odds",
+          "url": "https://www.compare.bet/news/gian-van-veen-vs-daryl-gurney",
+          "source": "Compare.bet"
+        },
+        {
+          "title": "Gian van Veen v Daryl Gurney: Crucial last-32 tie on TV",
+          "url": "https://dave.sport/news/gian-van-veen-daryl-gurney-time-tv/",
+          "source": "Dave.Sport"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Coverage from skysports.com — league/studio/label IP very likely."
+      ]
+    },
+    {
+      "title": "rebecca ferguson",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Mon, 28 Dec 2026 12:50:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "Apple TV Is Changing Silo's Genre for Its Final Season",
+          "url": "https://www.cbr.com/apple-tv-changing-silo-genre-final-season/",
+          "source": "Comic Book Resources"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Contains \"season\" — commonly a protected mark or event name."
+      ]
+    },
+    {
+      "title": "porto fc",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Mon, 28 Dec 2026 12:40:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "Why Premier League teams want Samu Aghehowa, Porto’s chance-magnet striker",
+          "url": "https://www.nytimes.com/athletic/7889708/2026/12/28/samu-aghehowa-premier-league-transfer/",
+          "source": "The New York Times"
+        },
+        {
+          "title": "Tottenham to accelerate move for €100m-rated star as De Zerbi weighs up SEVEN striker targets",
+          "url": "https://www.teamtalk.com/tottenham-hotspur/accelerate-move-100m-rated-striker-decision-between-seven-targets",
+          "source": "TEAMtalk"
+        },
+        {
+          "title": "Tottenham 'accelerate' to sign chosen top striker target in January with verdict reached on joining",
+          "url": "https://www.football365.com/news/tottenham-accelerate-sign-chosen-top-striker-target-january-verdict-reached-joining",
+          "source": "Football365"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Contains \"fc\" — commonly a protected mark or event name.",
+        "Mainstream news coverage — event-driven, not a durable merch niche.",
+        "Reads as news/current affairs (\"verdict\") rather than an aesthetic."
+      ]
+    },
+    {
+      "title": "clima para amanhã",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Mon, 28 Dec 2026 12:40:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "Onda de calor extremo atinge 165 municípios do PI e temperaturas ficam 5°C acima da média",
+          "url": "https://g1.globo.com/pi/piaui/videos-bom-dia-piaui/video/onda-de-calor-extremo-atinge-165-municipios-do-pi-e-temperaturas-ficam-5c-acima-da-media-15366929.ghtml",
+          "source": "G1"
+        },
+        {
+          "title": "Clima para amanhã em Teresina: calor intenso deve superar os 36°C",
+          "url": "https://novo2026.portaldoholanda.com.br/teresina/clima-para-amanha-em-teresina-calor-intenso-deve-superar-os-36c",
+          "source": "Portal do Holanda"
+        },
+        {
+          "title": "INMET alerta para baixa umidade e calor de até 35°C em Parnaíba",
+          "url": "https://conectapiaui.com.br/noticia/parnaiba-regiao/inmet-alerta-para-baixa-umidade-e-calor-de-ate-35degc-em-parnaiba-24588.html",
+          "source": "Conecta Piauí"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "michael garron hospital",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Mon, 28 Dec 2026 12:40:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "Heavy police presence at east Toronto hospital, bomb squad on scene",
+          "url": "https://www.cp24.com/local/toronto/2026/12/28/heavy-police-presence-at-east-toronto-hospital-bomb-squad-on-scene/",
+          "source": "CP24"
+        },
+        {
+          "title": "Heavy police presence at east Toronto hospital, bomb squad on scene",
+          "url": "https://www.ctvnews.ca/toronto/article/heavy-police-presence-at-east-toronto-hospital-bomb-squad-on-scene/",
+          "source": "CTV News"
+        },
+        {
+          "title": "‘Christmas miracle’ injuries weren’t worse for firefighter who fell 30 feet while battling 4-alarm blaze on Danforth: Chief",
+          "url": "https://www.cp24.com/local/toronto/2026/12/28/firefighter-taken-to-hospital-after-falling-off-roof-responding-to-4-alarm-fire-on-danforth/",
+          "source": "CP24"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "guy ritchie",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Mon, 28 Dec 2026 11:50:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "Guy Ritchie’s (Very) R-Rated Crime Thriller Officially Surges on Netflix",
+          "url": "https://collider.com/guy-ritchie-the-gentlemen-tv-show-100-million-views-netflix/",
+          "source": "Collider"
+        },
+        {
+          "title": "Film director accused of breaking bird flu rules after secret filming at £30m estate",
+          "url": "https://uk.news.yahoo.com/film-director-accused-breaking-bird-154414770.html",
+          "source": "Yahoo News UK"
+        },
+        {
+          "title": "Guy Ritchie & Theo James' 16-Episode Netflix Series Is One of the Most-Watched Shows of the Year",
+          "url": "https://movieweb.com/the-gentlemen-most-watched-series-netflix-december-2026/",
+          "source": "MovieWeb"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Contains \"episode\" — commonly a protected mark or event name."
+      ]
+    },
+    {
+      "title": "2026",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Mon, 28 Dec 2026 12:50:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "Farewell 2026 – a year in which nothing was what it seemed, and everyone was trying to deceive us | Brigid Delaney",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/29/the-year-of-unease-the-defining-vibe-of-2026",
+          "source": "The Guardian"
+        },
+        {
+          "title": "The Year in Not Knowing",
+          "url": "https://www.newyorker.com/culture/2026-in-review/the-year-in-not-knowing",
+          "source": "The New Yorker"
+        },
+        {
+          "title": "29 Tweets That Perfectly Capture The Hellscape That Was 2026",
+          "url": "https://sg.news.yahoo.com/29-tweets-perfectly-capture-hellscape-120017985.html",
+          "source": "Yahoo News Singapore"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.1,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights).",
+        "Mainstream news coverage — event-driven, not a durable merch niche."
+      ]
+    },
+    {
+      "title": "porto vs nacional",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Mon, 28 Dec 2026 12:40:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "Les compositions officielles de FC Porto – Nacional",
+          "url": "https://www.befoot.net/fc-porto-nacional-compos-officielles/",
+          "source": "BeFoot"
+        },
+        {
+          "title": "Francesco Farioli readies Porto for Nacional: “We need the right mindset”",
+          "url": "https://onefootball.com/en/news/francesco-farioli-readies-porto-for-nacional-we-need-the-right-mindset-44034206",
+          "source": "OneFootball"
+        },
+        {
+          "title": "Porto host Nacional with top spot at stake in final game of 2026",
+          "url": "https://jadwallive.com/en/news/21871",
+          "source": "jadwallive.com"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Contains \"vs\" — commonly a protected mark or event name."
+      ]
+    },
+    {
+      "title": "gta patch",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Mon, 28 Dec 2026 12:30:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "‘GTA 6’ Is About To Patch A Widespread Player Complaint",
+          "url": "https://www.forbes.com/sites/paultassi/2026/12/28/gta-6-is-about-to-patch-a-widespread-player-complaint/",
+          "source": "Forbes"
+        },
+        {
+          "title": "Rockstar Quietly Adds GTA 6 Vignette Filter Option But There’s a Catch",
+          "url": "https://www.vice.com/en/article/rockstar-quietly-adds-gta-6-vignette-option-but-theres-a-catch/",
+          "source": "VICE"
+        },
+        {
+          "title": "GTA 6 Dataminer Finds A Much-Requested Feature In Game Files",
+          "url": "https://screenrant.com/gta-6-latest-update-hidden-feature/",
+          "source": "ScreenRant"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Contains \"game\" — commonly a protected mark or event name."
+      ]
+    },
+    {
+      "title": "ramco camping accident",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Mon, 28 Dec 2026 12:30:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "Family run over while sleeping in their tent during camping trip",
+          "url": "https://www.nine.com.au/australia-news/sa/family-run-over-while-sleeping-in-their-tent-during-camping-trip-20261228-p61p06.html",
+          "source": "Nine.com.au"
+        },
+        {
+          "title": "Holiday horror as family run over by Jeep",
+          "url": "https://www.news.com.au/travel/travel-updates/incidents/three-injured-after-jeep-drives-over-sleeping-family-on-camping-trip-in-south-australias-riverland-region/news-story/b10978a5a5c057f450ef39d8bd030f48",
+          "source": "News.com.au"
+        },
+        {
+          "title": "Family hospitalised after being run over by vehicle while inside camping tent",
+          "url": "https://www.9now.com.au/9news-latest-news/season-2026/clip-cmy6yyobq00290hmhvqpbyoc3",
+          "source": "9Now"
+        }
+      ],
+      "trademarkRisk": "low",
+      "podRelevance": 0.75,
+      "printable": true,
+      "reasons": [
+        "Matches print-on-demand vocabulary (\"camping\")."
+      ]
+    },
+    {
+      "title": "connections hint",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Mon, 28 Dec 2026 12:00:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "NYT Connections Answers for Christmas Day, December 25, 2026: Hints and Solutions as Holiday Emojis Trick Fans",
+          "url": "https://www.ibtimes.com.au/nyt-connections-christmas-puzzle-answers-game-1293-1881825",
+          "source": "International Business Times Australia"
+        },
+        {
+          "title": "NYT Connections hints today: Meanings for each word for Dec. 28, 2026",
+          "url": "https://mashable.com/entertainment/nyt-connections-hints-meanings-december-28-2026",
+          "source": "Mashable"
+        },
+        {
+          "title": "Today’s NYT Connections Hints and Answers for Monday, Dec. 28, #1296",
+          "url": "https://www.cnet.com/tech/gaming/todays-nyt-connections-hints-answers-december-28-puzzle-1296/",
+          "source": "CNET"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "rockstar games gta vi",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Mon, 28 Dec 2026 09:50:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "'This Is Not a Game' — American College of Emergency Physicians Calls on Rockstar to Remove Violent Hospital Missions From GTA 6 in Public Letter",
+          "url": "https://www.ign.com/articles/emergency-doctors-say-they-want-violent-hospital-missions-removed-from-gta-6-in-letter-to-rockstar",
+          "source": "IGN"
+        },
+        {
+          "title": "One of GTA 6's Best Missions Is Getting Officially Getting Backlash From Doctors IRL",
+          "url": "https://www.polygon.com/gta-6-hospital-violence-acep-letter/",
+          "source": "Polygon.com"
+        },
+        {
+          "title": "ER Doctors Ask Rockstar to Ban Hospital Violence in 'GTA 6'",
+          "url": "https://www.forbes.com/sites/brianmazique/2026/12/26/the-group-representing-38000-er-doctors-told-rockstar-this-is-not-a-game-and-wants-violence-out-of-gta-6-hospitals/",
+          "source": "Forbes"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Contains \"game\" — commonly a protected mark or event name."
+      ]
+    },
+    {
+      "title": "baywatch",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Mon, 28 Dec 2026 12:50:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "Carmen Electra Issues 2-Word Warning to New ‘Baywatch’ Cast About the Iconic Red Swimsuits",
+          "url": "https://people.com/carmen-electra-warning-new-baywatch-cast-red-swimsuits-12424332",
+          "source": "People.com"
+        },
+        {
+          "title": "‘Baywatch’ star Carmen Electra gives blunt warning to reboot cast about iconic red swimsuit",
+          "url": "https://www.foxnews.com/entertainment/baywatch-star-carmen-electra-blunt-warning-reboot-cast-iconic-red-swimsuit",
+          "source": "Fox News"
+        },
+        {
+          "title": "Baywatch's Red Swimsuits Look Great, But Carmen Electra Admits There's An, Erm, Intergluteal Issue",
+          "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/baywatchs-red-swimsuits-look-great-163845534.html",
+          "source": "Yahoo"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.1,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights).",
+        "Mainstream news coverage — event-driven, not a durable merch niche."
+      ]
+    },
+    {
+      "title": "ben gannon-doak",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Mon, 28 Dec 2026 12:50:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "'Kuhn among Celtic wing targets' - gossip",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cq144nv5y74ko",
+          "source": "BBC"
+        },
+        {
+          "title": "Celtic target Ben Gannon-Doak as Hoops eye sensational return for Scotland star",
+          "url": "https://www.thescottishsun.co.uk/sport/17241526/celtic-target-ben-gannon-doak-january-swoop-transfer/",
+          "source": "The Scottish Sun"
+        },
+        {
+          "title": "£40m ex-Celtic duo seek career lifeline as blockbuster Glasgow return eyed",
+          "url": "https://www.heraldscotland.com/sport/26849084.40m-ex-celtic-duo-seek-lifeline-blockbuster-return-eyed/",
+          "source": "The Herald"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.1,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights).",
+        "Mainstream news coverage — event-driven, not a durable merch niche."
+      ]
+    },
+    {
+      "title": "mexico",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Mon, 28 Dec 2026 13:10:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "Mexican President Claudia Sheinbaum warns against military action in Cuba as U.S. pressure ramps up",
+          "url": "https://www.cbsnews.com/news/mexico-claudia-sheinbaum-warns-military-intervention-cuba-us-pressure/",
+          "source": "CBS News"
+        },
+        {
+          "title": "Sheinbaum, AMLO Risk Trump Feud by Standing With Cuba",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-28/sheinbaum-amlo-risk-trump-feud-by-standing-with-cuba",
+          "source": "Bloomberg.com"
+        },
+        {
+          "title": "Rosas: The U.S. Attacks Cuba. What Are the Implications for Mexico?",
+          "url": "https://riograndeguardian.com/stories/rosas-the-us-attacks-cuba-what-are-the-implications-for-mexico,94852",
+          "source": "Rio Grande Guardian"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.1,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights).",
+        "Mainstream news coverage — event-driven, not a durable merch niche."
+      ]
+    },
+    {
+      "title": "brennan othmann",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Mon, 28 Dec 2026 13:10:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "Flames waive forward Brennan Othmann",
+          "url": "https://www.sportsnet.ca/nhl/article/flames-waive-forward-brennan-othmann/",
+          "source": "Sportsnet.ca"
+        },
+        {
+          "title": "Three players placed on NHL waivers for Dec. 28",
+          "url": "https://www.dailyfaceoff.com/news/three-players-placed-nhl-waivers-december-28-dallas-stars-calgary-flames-brennan-othmann-cal-petersen-kyle-burroughs",
+          "source": "Daily Faceoff"
+        },
+        {
+          "title": "Flames roster news: Brennan Othmann placed on NHL waivers, Zayne Parekh returns to practice",
+          "url": "https://flamesnation.ca/news/calgary-flames-zayne-parekh-returns-practice-brennan-othmann-waivers-dec-28",
+          "source": "Flames Nation"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Contains \"nhl\" — commonly a protected mark or event name."
+      ]
+    },
+    {
+      "title": "daniel lillford",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Mon, 28 Dec 2026 12:50:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "'Trailer Park Boys' Star Daniel Lillford Dead",
+          "url": "https://www.tmz.com/2026/12/28/daniel-lillford-dead/",
+          "source": "TMZ"
+        },
+        {
+          "title": "Trailer Park Boys star Daniel Lillford dies on Christmas Day",
+          "url": "https://www.themirror.com/entertainment/celebrity-news/breaking-daniel-lillford-dead-trailer-2144655",
+          "source": "The Mirror US - News, Sports, Celebrities and Showbiz"
+        },
+        {
+          "title": "Trailer Park Boys star Daniel Lillford dies on Christmas Day",
+          "url": "https://www.newsbreak.com/the-mirror-us-1900780/5095629138671-trailer-park-boys-star-daniel-lillford-dies-on-christmas-day",
+          "source": "NewsBreak: Local News & Alerts"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Contains \"trailer\" — commonly a protected mark or event name."
+      ]
+    },
+    {
+      "title": "weather adelaide",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Mon, 28 Dec 2026 11:40:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "Weather report for Adelaide",
+          "url": "https://www.adelaidenow.com.au/messenger/city/hyperlocal/heres-what-you-can-expect-with-todays-adelaide-weather/news-story/87d3cc15264c436bc281880b0c201565",
+          "source": "Adelaide Now"
+        },
+        {
+          "title": "Adelaide weather forecast for Monday December 28th and the days ahead",
+          "url": "https://glamadelaide.com.au/adelaide-weather-forecast-for-monday-december-28th-and-the-days-ahead/",
+          "source": "Glam Adelaide"
+        },
+        {
+          "title": "Weather report for Kensington Gardens",
+          "url": "https://www.adelaidenow.com.au/messenger/east-hills/hyperlocal/heres-what-you-can-expect-with-todays-kensington-gardens-weather/news-story/62c49d431257fe9eb958aa51285d9e81",
+          "source": "Adelaide Now"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.1,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights).",
+        "Reads as news/current affairs (\"weather\") rather than an aesthetic."
+      ]
+    },
+    {
+      "title": "news today",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Mon, 28 Dec 2026 09:10:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "Buying a second-hand electric vehicle? Here's what to look for",
+          "url": "https://www.abc.net.au/news/science/2026-12-29/what-to-look-for-when-buying-a-second-hand-ev/107447430",
+          "source": "ABC News & Headlines – Australian Broadcasting Corporation"
+        },
+        {
+          "title": "Australia’s used electric vehicle sales accelerate as more leases end",
+          "url": "https://tradersunion.com/news/business-wealth/show/4889081-australia-used-ev-sales-accelerate/",
+          "source": "Traders Union"
+        },
+        {
+          "title": "These are the used electric cars actually rising in value",
+          "url": "https://www.stuff.tv/features/these-are-the-used-electric-cars-actually-rising-in-value/",
+          "source": "Stuff"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    }
+  ],
+  "youtube": [],
+  "printfulBestsellers": [],
+  "etsyNiches": [],
+  "drawBrief": {
+    "generatedFor": "2026-12-28",
+    "basis": "model-inferred",
+    "disclaimer": "Model-inferred design direction, not demand data. Evergreen niches lead; trending searches only modulate them, because daily trending topics are mostly news and sport and rarely make sellable (or legally safe) merch.",
+    "lead": {
+      "niche": "Seasonal spooky",
+      "motifs": [
+        "friendly ghost",
+        "vintage pumpkin label",
+        "black cat crescent"
+      ],
+      "suggestedProducts": [
+        "graphic tee",
+        "sticker",
+        "mug"
+      ],
+      "why": "Evergreen rotation.",
+      "market": null
+    },
+    "support": {
+      "niche": "Dark academia",
+      "motifs": [
+        "etched owl",
+        "stacked antique books",
+        "marginalia typography"
+      ],
+      "market": null
+    },
+    "blankSuggestion": null,
+    "timelyHooks": [
+      {
+        "topic": "kate middleton red manicure christmas",
+        "geo": "US",
+        "traffic": "2000+",
+        "trademarkRisk": "low",
+        "caution": "Verify trademark/likeness clearance before printing anything tied to a trending topic."
+      },
+      {
+        "topic": "ramco camping accident",
+        "geo": "AU",
+        "traffic": "200+",
+        "trademarkRisk": "low",
+        "caution": "Verify trademark/likeness clearance before printing anything tied to a trending topic."
+      }
+    ],
+    "timelyHookNote": "2 trending topic(s) passed filtering. Still verify clearance yourself."
+  }
+}
