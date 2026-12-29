@@ -1,0 +1,1315 @@
+{
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-29T18:32:10.938Z",
+  "sources": [
+    {
+      "id": "google_trends_rss:US",
+      "status": "ok",
+      "count": 10,
+      "license": "public_first_party_feed",
+      "confidence": "medium"
+    },
+    {
+      "id": "google_trends_rss:GB",
+      "status": "ok",
+      "count": 10,
+      "license": "public_first_party_feed",
+      "confidence": "medium"
+    },
+    {
+      "id": "google_trends_rss:CA",
+      "status": "ok",
+      "count": 10,
+      "license": "public_first_party_feed",
+      "confidence": "medium"
+    },
+    {
+      "id": "google_trends_rss:AU",
+      "status": "ok",
+      "count": 10,
+      "license": "public_first_party_feed",
+      "confidence": "medium"
+    },
+    {
+      "id": "youtube_data_api",
+      "status": "not_configured",
+      "note": "Set YOUTUBE_API_KEY to enable."
+    },
+    {
+      "id": "printful_catalog_bestsellers",
+      "status": "not_configured",
+      "note": "Set PRINTFUL_TOKEN to enable."
+    },
+    {
+      "id": "etsy_open_api_v3",
+      "status": "not_configured",
+      "note": "Set ETSY_API_KEY as 'keystring:sharedsecret'."
+    }
+  ],
+  "errors": [],
+  "counts": {
+    "trends": 40,
+    "trendsPrintable": 0,
+    "youtube": 0,
+    "printfulBestsellers": 0,
+    "etsyNiches": 0
+  },
+  "trends": [
+    {
+      "title": "east carolina vs south carolina",
+      "traffic": 10000,
+      "trafficLabel": "10000+",
+      "pubDate": "Tue, 29 Dec 2026 10:00:00 -0800",
+      "geo": "US",
+      "newsItems": [
+        {
+          "title": "Final Picks, and Bold Predictions, for ECU’s matchup with South Carolina in the Birmingham Bowl",
+          "url": "https://247sports.com/college/east-carolina/article/ecu-football-final-picks-bold-predictions-for-matchup-with-south-carolina-in-the-birmingham-bowl-294949479/",
+          "source": "247Sports"
+        },
+        {
+          "title": "South Carolina-East Carolina odds, picks, start time: Use Polymarket promo code CBSSPORTS for up to $70 bonus",
+          "url": "https://www.cbssports.com/college-football/news/south-carolina-east-carolina-odds-picks-start-time-use-polymarket-promo-code-cbssports-for-up-to-70-bonus/",
+          "source": "CBS Sports"
+        },
+        {
+          "title": "East Carolina-South Carolina Square Off In 2026 JLab Birmingham Bowl",
+          "url": "https://ecupirates.com/news/2026/12/28/football-ecu-to-face-south-carolina-in-2026-jlab-birmingham-bowl",
+          "source": "East Carolina University Athletics"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Contains \"vs\" — commonly a protected mark or event name."
+      ]
+    },
+    {
+      "title": "virginia vs clemson",
+      "traffic": 5000,
+      "trafficLabel": "5000+",
+      "pubDate": "Tue, 29 Dec 2026 09:00:00 -0800",
+      "geo": "US",
+      "newsItems": [
+        {
+          "title": "No. 7 Virginia Opens ACC Play at Clemson",
+          "url": "https://virginiasports.com/news/2026/12/28/no-7-virginia-opens-acc-play-at-clemson",
+          "source": "University of Virginia Athletics"
+        },
+        {
+          "title": "Clemson vs. Virginia: TV info, Vegas odds, ESPN game projection",
+          "url": "https://www.tigernet.com/clemson-basketball/news/clemson-vs.-virginia-tv-info-vegas-odds-espn-game-projection-50426",
+          "source": "TigerNet"
+        },
+        {
+          "title": "Full ACC Basketball Preview: Virginia a Clear Contender",
+          "url": "https://www.si.com/college/virginia/full-acc-basketball-preview-virginia-a-clear-contender-01mapyew4s5k",
+          "source": "Sports Illustrated"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Contains \"vs\" — commonly a protected mark or event name."
+      ]
+    },
+    {
+      "title": "musician",
+      "traffic": 5000,
+      "trafficLabel": "5000+",
+      "pubDate": "Tue, 29 Dec 2026 09:50:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "Hall of Fame country and rock musician dies at 84. Here’s the latest",
+          "url": "https://www.pennlive.com/entertainment/2026/12/hall-of-fame-country-and-rock-musician-dies-at-84-heres-the-latest.html",
+          "source": "PennLive.com"
+        },
+        {
+          "title": "Norbert Putnam Obituary Dec 24, 2026",
+          "url": "https://www.legacy.com/legacy/notable-deaths/norbert-putnam",
+          "source": "Legacy | Obituary"
+        },
+        {
+          "title": "Norbert Putnam 1942 – 2026",
+          "url": "https://countrymusichalloffame.org/norbert-putnam-1942-2026",
+          "source": "Country Music Hall of Fame and Museum"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.1,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights).",
+        "Reads as news/current affairs (\"obituary\") rather than an aesthetic."
+      ]
+    },
+    {
+      "title": "iowa vs illinois",
+      "traffic": 2000,
+      "trafficLabel": "2000+",
+      "pubDate": "Tue, 29 Dec 2026 10:00:00 -0800",
+      "geo": "US",
+      "newsItems": [
+        {
+          "title": "Three Keys And A Pick: Iowa Women Take On Undefeated Illinois",
+          "url": "https://247sports.com/college/iowa/article/three-keys-and-a-pick-iowa-women-take-on-undefeated-illinois-294918952/",
+          "source": "247Sports"
+        },
+        {
+          "title": "Iowa Women's Basketball Tip Time Preview: #19 Illinois Fighting Illini",
+          "url": "https://www.on3.com/teams/iowa-hawkeyes/news/iowa-womens-basketball-tip-time-preview-illinois-fighting-illini-3/",
+          "source": "On3"
+        },
+        {
+          "title": "‘Boom, it’s right into the frying pan:’ Iowa faces unbeaten Illinois",
+          "url": "https://www.thegazette.com/sports/college/iowa-hawkeyes/boom-it-s-right-into-the-frying-pan-iowa-faces-unbeaten-illinois/article_082da618-1463-4c65-bffc-daef49392476.html",
+          "source": "The Gazette"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Contains \"vs\" — commonly a protected mark or event name."
+      ]
+    },
+    {
+      "title": "ken anderson",
+      "traffic": 2000,
+      "trafficLabel": "2000+",
+      "pubDate": "Tue, 29 Dec 2026 09:20:00 -0800",
+      "geo": "US",
+      "newsItems": [
+        {
+          "title": "13 players advance to final stage for Pro Football Hall of Fame Class of 2027",
+          "url": "https://www.profootballhof.com/news/13-players-advance-to-final-stage-for-pro-football-hall-of-fame-class-of-2027",
+          "source": "Pro Football Hall of Fame"
+        },
+        {
+          "title": "Roethlisberger, Gronkowski, Adrian Peterson, Richard Sherman among HOF finalists",
+          "url": "https://www.espn.com/nfl/story/_/id/50910655/roethlisberger-gronkowski-hall-fame-finalists",
+          "source": "ESPN"
+        },
+        {
+          "title": "Ben Roethlisberger, Adrian Peterson among 13 players to advance in voting for Hall of Fame",
+          "url": "https://www.nfl.com/news/ben-roethlisberger-adrian-peterson-among-13-players-to-advance-in-voting-for-hall-of-fame",
+          "source": "NFL.com"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Coverage from espn.com — league/studio/label IP very likely."
+      ]
+    },
+    {
+      "title": "wrexham vs blackburn rovers",
+      "traffic": 2000,
+      "trafficLabel": "2000+",
+      "pubDate": "Tue, 29 Dec 2026 09:10:00 -0800",
+      "geo": "US",
+      "newsItems": [
+        {
+          "title": "Wrexham vs Blackburn Rovers: Championship stats & head-to-head",
+          "url": "https://www.bbc.com/sport/football/live/c9e88dkd1kdgt",
+          "source": "BBC"
+        },
+        {
+          "title": "Wrexham vs Blackburn LIVE! Championship match updates, score, stream and free highlights",
+          "url": "https://www.skysports.com/football/live-blog/13626530/wrexham-vs-blackburn-live-championship-match-updates-score-stream-and-free-highlights",
+          "source": "Sky Sports"
+        },
+        {
+          "title": "Wrexham Association Football Club",
+          "url": "https://www.wrexhamafc.co.uk/news/2026/december/28/Preview--Wrexham-AFC-vs-Blackburn-Rovers/",
+          "source": "Wrexham AFC"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Coverage from skysports.com — league/studio/label IP very likely.",
+        "Mainstream news coverage — event-driven, not a durable merch niche."
+      ]
+    },
+    {
+      "title": "is drew mestemaker playing today",
+      "traffic": 1000,
+      "trafficLabel": "1000+",
+      "pubDate": "Tue, 29 Dec 2026 09:50:00 -0800",
+      "geo": "US",
+      "newsItems": [
+        {
+          "title": "Will Drew Mestemaker play in Pop-Tarts Bowl? What potential top NFL draft pick decided",
+          "url": "https://www.usatoday.com/story/sports/ncaaf/big12/2026/12/29/drew-mestemaker-oklahoma-state-pop-tarts-bowl-status-nfl-draft/93401726007/",
+          "source": "USA Today"
+        },
+        {
+          "title": "Drew Mestemaker embracing coaching role for Oklahoma State football in Pop-Tarts Bowl",
+          "url": "https://sports.yahoo.com/college-football/articles/drew-mestemaker-embracing-coaching-role-112021474.html",
+          "source": "Yahoo Sports"
+        },
+        {
+          "title": "Drew Mestemaker reflects on Oklahoma State career, looks ahead to NFL",
+          "url": "https://www.newson6.com/oklahoma-state-university/drew-mestemaker-oklahoma-state-nfl-draft-pop-tarts-bowl-interview",
+          "source": "News On 6"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.1,
+      "printable": false,
+      "reasons": [
+        "Contains \"nfl\" — commonly a protected mark or event name.",
+        "Mainstream news coverage — event-driven, not a durable merch niche."
+      ]
+    },
+    {
+      "title": "george kittle on kyle shanahan",
+      "traffic": 1000,
+      "trafficLabel": "1000+",
+      "pubDate": "Tue, 29 Dec 2026 09:10:00 -0800",
+      "geo": "US",
+      "newsItems": [
+        {
+          "title": "49ers star's wife critical of officiating in team's loss to Chiefs",
+          "url": "https://www.foxnews.com/outkick-sports/49ers-star-wife-critical-officiating-team-loss-chiefs",
+          "source": "Fox News"
+        },
+        {
+          "title": "Kurtenbach: Kyle Shanahan coached scared against Kansas City — the 49ers might pay for it in the playoffs",
+          "url": "https://www.mercurynews.com/2026/12/27/49ers-chiefs-kyle-shanahan-brock-purdy-steve-spagnuolo-patrick-mahomes-nfl-playoffs-kurtenbach-1227/",
+          "source": "The Mercury News"
+        },
+        {
+          "title": "“NFL is Dying Week By Week With This Rigged Trash”: Fans Have Had Enough of Officials After More Drama in 49ers and Chiefs Game",
+          "url": "https://sports.yahoo.com/nfl/articles/nfl-dying-week-week-rigged-075703384.html",
+          "source": "Yahoo Sports"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.1,
+      "printable": false,
+      "reasons": [
+        "Contains \"game\" — commonly a protected mark or event name.",
+        "Mainstream news coverage — event-driven, not a durable merch niche."
+      ]
+    },
+    {
+      "title": "ftse 250 index",
+      "traffic": 1000,
+      "trafficLabel": "1000+",
+      "pubDate": "Tue, 29 Dec 2026 09:40:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "FTSE 100’s best and worst shares of 2026",
+          "url": "https://www.ii.co.uk/analysis-commentary/ftse-100s-best-and-worst-shares-2026-ii541291",
+          "source": "Interactive Investor"
+        },
+        {
+          "title": "My investment winners and losers of 2026",
+          "url": "https://www.thetimes.com/money/saving-investing/article/investment-winners-losers-2026-xnb52zvgm",
+          "source": "The Times"
+        },
+        {
+          "title": "How high could the FTSE 250 go in 2027?",
+          "url": "https://uk.finance.yahoo.com/news/high-could-ftse-250-2027-070100507.html",
+          "source": "Yahoo Finance UK"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "sydney weather",
+      "traffic": 1000,
+      "trafficLabel": "1000+",
+      "pubDate": "Tue, 29 Dec 2026 09:20:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "Southerly buster set to snuff out Sydney’s heatwave",
+          "url": "https://www.smh.com.au/environment/weather/southerly-buster-set-to-snuff-out-sydney-s-heatwave-20261230-p61p66.html",
+          "source": "SMH.com.au"
+        },
+        {
+          "title": "Southerly buster set to snuff out Sydney’s heatwave",
+          "url": "https://www.watoday.com.au/environment/weather/southerly-buster-set-to-snuff-out-sydney-s-heatwave-20261230-p61p66.html",
+          "source": "WAtoday"
+        },
+        {
+          "title": "Hunter braces for scorching heatwave as temperatures set to soar above 40 degrees",
+          "url": "https://newcastleweekly.com.au/hunter-braces-for-heatwave-set-to-soar-above-40-degrees/",
+          "source": "Newcastle Weekly"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.1,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights).",
+        "Reads as news/current affairs (\"weather\") rather than an aesthetic."
+      ]
+    },
+    {
+      "title": "russian",
+      "traffic": 1000,
+      "trafficLabel": "1000+",
+      "pubDate": "Tue, 29 Dec 2026 05:30:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "A rare near-apology from Putin – but was Finland incursion really an accident?",
+          "url": "https://www.theguardian.com/world/2026/dec/29/putin-apology-finland-missile-incursion-russia",
+          "source": "The Guardian"
+        },
+        {
+          "title": "Putin admits Russian cruise missile entered Finnish airspace",
+          "url": "https://www.bbc.com/news/articles/c9m223jg817po",
+          "source": "BBC"
+        },
+        {
+          "title": "As Russia gets desperate, the grey zone gets nastier",
+          "url": "https://www.economist.com/europe/2026/12/28/as-russia-gets-desperate-the-grey-zone-gets-nastier",
+          "source": "The Economist"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.1,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights).",
+        "Mainstream news coverage — event-driven, not a durable merch niche."
+      ]
+    },
+    {
+      "title": "nba all star voting",
+      "traffic": 500,
+      "trafficLabel": "500+",
+      "pubDate": "Tue, 29 Dec 2026 10:00:00 -0800",
+      "geo": "US",
+      "newsItems": [
+        {
+          "title": "The 24 Players Who Deserve to Be 2027 NBA All-Stars",
+          "url": "https://www.theringer.com/2026/12/29/nba/nba-all-star-picks-voting-2027-starters-cooper-flagg-lebron-james",
+          "source": "The Ringer"
+        },
+        {
+          "title": "NBA All-Star Game: Victor Wembanyama, Giannis Antetokounmpo lead the way in first round of fan voting",
+          "url": "https://sports.yahoo.com/nba/breaking-news/article/nba-all-star-game-victor-wembanyama-giannis-antetokounmpo-lead-the-way-in-first-round-of-fan-voting-181258860.html",
+          "source": "Yahoo Sports"
+        },
+        {
+          "title": "2027 NBA All-Star Game: Picking the full roster for the Eastern Conference",
+          "url": "https://www.cbssports.com/nba/news/2027-nba-all-star-game-eastern-conference-picks/",
+          "source": "CBS Sports"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Contains \"game\" — commonly a protected mark or event name."
+      ]
+    },
+    {
+      "title": "the queen",
+      "traffic": 500,
+      "trafficLabel": "500+",
+      "pubDate": "Tue, 29 Dec 2026 09:10:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "Royals attend Christmas Day church service without Queen Camilla",
+          "url": "https://www.bbc.co.uk/news/videos/c6wyyded9k8vo",
+          "source": "BBC"
+        },
+        {
+          "title": "Meghan Markle and Prince Harry Absent from Royal Family’s Christmas at Sandringham",
+          "url": "https://people.com/meghan-markle-prince-harry-absent-royal-family-christmas-12398096",
+          "source": "People.com"
+        },
+        {
+          "title": "See Prince George, Princess Charlotte, and Prince Louis on Christmas Day 2026",
+          "url": "https://www.townandcountrymag.com/society/tradition/a74791595/prince-george-princess-charlotte-louis-christmas-2026/",
+          "source": "Town & Country Magazine"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.1,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights).",
+        "Mainstream news coverage — event-driven, not a durable merch niche."
+      ]
+    },
+    {
+      "title": "michael sheen",
+      "traffic": 500,
+      "trafficLabel": "500+",
+      "pubDate": "Tue, 29 Dec 2026 09:10:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "Michael Sheen Poses with Longtime Girlfriend Anna Lundberg in Rare Festive Selfie: ‘December Magic’",
+          "url": "https://people.com/michael-sheen-and-girlfriend-anna-lundberg-pose-for-festive-photo-12426848",
+          "source": "People.com"
+        },
+        {
+          "title": "Michael Sheen wins Beard of the Year 2026",
+          "url": "https://uk.news.yahoo.com/michael-sheen-wins-beard-2026-140259909.html",
+          "source": "Yahoo News UK"
+        },
+        {
+          "title": "Michael Sheen Wins Beard of the Year 2026",
+          "url": "https://cwibc.co.id/en/michael-sheen-beard-award-2026",
+          "source": "cwibc.co.id"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "emilie kiser son",
+      "traffic": 500,
+      "trafficLabel": "500+",
+      "pubDate": "Tue, 29 Dec 2026 10:00:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "My Year of Grieving My Son in Front of Millions",
+          "url": "https://www.thecut.com/article/emilie-kiser-grieving-son.html",
+          "source": "The Cut"
+        },
+        {
+          "title": "Emilie Kiser Says She Was ‘Blinded by Rage’ at Husband Brady, Considered Leaving Him After Son’s Fatal Drowning",
+          "url": "https://people.com/emilie-kiser-blinded-by-rage-at-husband-brady-considered-leaving-him-after-sons-fatal-drowning-12427134",
+          "source": "People.com"
+        },
+        {
+          "title": "Influencer Emilie Kiser reveals new details about her grief over her son's death",
+          "url": "https://www.usatoday.com/story/entertainment/internet-culture/creators-influencers/2026/12/29/emilie-kiser-brady-kiser-son-trigg-pool-drowning-tiktok/93409248007/",
+          "source": "USA Today"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights).",
+        "Mainstream news coverage — event-driven, not a durable merch niche.",
+        "Reads as news/current affairs (\"death\") rather than an aesthetic."
+      ]
+    },
+    {
+      "title": "wrexham vs blackburn rovers",
+      "traffic": 500,
+      "trafficLabel": "500+",
+      "pubDate": "Tue, 29 Dec 2026 09:30:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "Wrexham vs Blackburn Rovers: Championship stats & head-to-head",
+          "url": "https://www.bbc.com/sport/football/live/c9e88dkd1kdgt",
+          "source": "BBC"
+        },
+        {
+          "title": "Pick of the stats: Wrexham v Blackburn Rovers",
+          "url": "https://ca.sports.yahoo.com/news/pick-stats-wrexham-v-blackburn-124720520.html",
+          "source": "Yahoo"
+        },
+        {
+          "title": "Licensable picture: Wrexham v Blackburn Rovers, Sky Bet Championship",
+          "url": "https://www.reutersconnect.com/item/wrexham-v-blackburn-rovers-sky-bet-championship/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMUlNR09TUDAwMFZRVURCNA",
+          "source": "Reuters Connect"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Contains \"vs\" — commonly a protected mark or event name.",
+        "Mainstream news coverage — event-driven, not a durable merch niche."
+      ]
+    },
+    {
+      "title": "sherritt international",
+      "traffic": 500,
+      "trafficLabel": "500+",
+      "pubDate": "Tue, 29 Dec 2026 09:10:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "Canadian mine company tied to Cuba sees stock jump 90% after U.S. airstrikes in Havana",
+          "url": "https://www.cbc.ca/news/business/cuba-strike-sherritt-stock-9.7476306",
+          "source": "CBC"
+        },
+        {
+          "title": "Sherritt AGM could give more clarity on fate of suspended Cuban mine",
+          "url": "https://www.theglobeandmail.com/business/article-sherritt-agm-could-give-more-clarity-on-fate-of-suspended-cuban-mine/",
+          "source": "The Globe and Mail"
+        },
+        {
+          "title": "What Cuba Has That Venezuela Doesn’t as Trump Launches Strikes",
+          "url": "https://www.newsweek.com/trump-cuba-attack-cobalt-nickel-reserves-12881657",
+          "source": "Newsweek"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.1,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights).",
+        "Reads as news/current affairs (\"stock\") rather than an aesthetic."
+      ]
+    },
+    {
+      "title": "bom",
+      "traffic": 500,
+      "trafficLabel": "500+",
+      "pubDate": "Tue, 29 Dec 2026 09:20:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "Black Bom no CCBB é amanhã (30): lote extra grátis abre às 9h e baile charme vai das 17h à 0h",
+          "url": "https://abihrj.com.br/noticias/rio-black-bom-ccbb-amanha-30-dezembro-2026-lote-extra-ingresso",
+          "source": "ABIH-RJ"
+        },
+        {
+          "title": "Baile Black Bom no CCBB: pré-Réveillon gratuito dia 30",
+          "url": "https://ofluminense.com.br/baile-black-bom-ccbb-rio-pre-reveillon-30-dezembro/",
+          "source": "O Fluminense"
+        },
+        {
+          "title": "Black Bom no CCBB em 6 dias: o que não pode levar e como pegar o lote extra grátis do baile charme de 30/12",
+          "url": "https://abihrj.com.br/noticias/black-bom-ccbb-faltam-6-dias-o-que-levar-lote-extra-ingresso-30-dezembro-2026",
+          "source": "ABIH-RJ"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "pablo lyle",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Tue, 29 Dec 2026 10:00:00 -0800",
+      "geo": "US",
+      "newsItems": [
+        {
+          "title": "Autoridades confirman que Pablo Lyle salió de prisión en Florida; pasa a custodia migratoria",
+          "url": "https://www.univision.com/local/miami-wltv/autoridades-confirman-pablo-lyle-prision-florida-custodia-migratoria",
+          "source": "Univision"
+        },
+        {
+          "title": "Comienza el proceso de liberación del actor Pablo Lyle de cárcel en Florida",
+          "url": "https://www.telemundo47.com/noticias/eeuu/proceso-liberacion-actor-pablo-lyle-carcel-florida/2674275/",
+          "source": "Telemundo New York"
+        },
+        {
+          "title": "Famosos ARV: Pablo Lyle quedaría bajo custodia de ICE y Arturo Carmona celebra Navidad con su nieta",
+          "url": "https://es-us.vida-estilo.yahoo.com/famosos-arv-pablo-lyle-quedar%C3%ADa-224130096.html",
+          "source": "Yahoo en Español Vida y Estilo"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "bryson dechambeau",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Tue, 29 Dec 2026 09:30:00 -0800",
+      "geo": "US",
+      "newsItems": [
+        {
+          "title": "Bryson DeChambeau reaches bankruptcy settlement with LIV Golf",
+          "url": "https://www.espn.com/golf/story/_/id/50910924/bryson-dechambeau-reaches-bankruptcy-settlement-liv-golf",
+          "source": "ESPN"
+        },
+        {
+          "title": "Bryson DeChambeau expected to give up LIV bankruptcy claim to help vendors",
+          "url": "https://golf.com/news/bryson-dechambeau-expected-give-up-liv-bankruptcy-claim-help-vendors/",
+          "source": "GOLF.com"
+        },
+        {
+          "title": "Report: Bryson DeChambeau among former LIV players forfeiting bankruptcy claims",
+          "url": "https://www.golfchannel.com/news/news/report-bryson-dechambeau-among-former-liv-players-forfeiting-bankruptcy-claims",
+          "source": "Golf Channel"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Coverage from espn.com — league/studio/label IP very likely."
+      ]
+    },
+    {
+      "title": "manchester united sunderland team news",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Tue, 29 Dec 2026 10:10:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "Team news for Man Utd v Sunderland",
+          "url": "https://www.manutd.com/en/news/team-news-for-united-v-sunderland-30-dec-2026",
+          "source": "Manchester United"
+        },
+        {
+          "title": "Man United team news, injury updates vs. Sunderland",
+          "url": "https://www.espn.co.uk/football/story/_/id/50902465/manchester-united-vs-sunderland-team-news-injury-updates",
+          "source": "ESPN"
+        },
+        {
+          "title": "Manchester Utd latest: Lisandro Martinez returns to training ahead of Sunderland clash",
+          "url": "https://www.skysports.com/football/video/13628304/manchester-utd-latest-lisandro-martinez-returns-to-training-ahead-of-sunderland-clash",
+          "source": "Sky Sports"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Coverage from skysports.com — league/studio/label IP very likely."
+      ]
+    },
+    {
+      "title": "wwe hall of fame",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Tue, 29 Dec 2026 10:00:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "70-Year-Old WWE Hall of Famer Hospitalized After Health Scare",
+          "url": "https://www.wrestlezone.com/news/1682063-wwe-hall-of-famer-ricky-morton-hospitalized-health-update",
+          "source": "Wrestlezone"
+        },
+        {
+          "title": "Ricky Morton shares health update from hospital",
+          "url": "https://www.cagesideseats.com/indies-independent-wrestling-indy-promotions/494209/ricky-morton-health-update-hospitalized",
+          "source": "Cageside Seats"
+        },
+        {
+          "title": "Ricky Morton Shares Health Update From Hospital: “It’s My Turn To Listen To That Advice”",
+          "url": "https://www.newsbreak.com/sescoops-388636570/5096029059343-ricky-morton-shares-health-update-from-hospital-it-s-my-turn-to-listen-to-that-advice",
+          "source": "NewsBreak: Local News & Alerts"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Contains \"wwe\" — commonly a protected mark or event name."
+      ]
+    },
+    {
+      "title": "open glasgow",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Tue, 29 Dec 2026 10:00:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "Glasgow cafe and vintage shop left unable to open due to break-in",
+          "url": "https://www.glasgowtimes.co.uk/news/scottish-news/26851371.glasgow-cafe-vintage-shop-unable-open-break-in/",
+          "source": "Glasgow Times"
+        },
+        {
+          "title": "Celtic told to replace Martin O’Neill NOW to save title bid by Hoops-daft pundit as he fears ‘battering’ by Rangers",
+          "url": "https://www.thescottishsun.co.uk/sport/17252019/celtic-star-demands-martin-oneill/",
+          "source": "The Scottish Sun"
+        },
+        {
+          "title": "Open Goal star begs Celtic to bin Martin O'Neill now as he fears Rangers 'battering'",
+          "url": "https://www.glasgowtimes.co.uk/sport/26849315.open-goal-star-begs-celtic-bin-oneill-rangers-battering/",
+          "source": "Glasgow Times"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Contains \"open\" — commonly a protected mark or event name."
+      ]
+    },
+    {
+      "title": "princess diana",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Tue, 29 Dec 2026 09:40:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "Prince George’s uncanny Princess Diana ‘smirk’ goes viral after Christmas Day walkabout",
+          "url": "https://www.hellomagazine.com/royalty/943267/prince-george-uncanny-princess-diana-smile-sandringham/",
+          "source": "HELLO!"
+        },
+        {
+          "title": "Prince George Mirrors Princess Diana’s Trademark Facial Expression in Viral Christmas Photo",
+          "url": "https://sg.news.yahoo.com/prince-george-mirrors-princess-diana-173259319.html",
+          "source": "Yahoo News Singapore"
+        },
+        {
+          "title": "Why this picture of a smirking Prince George is going viral",
+          "url": "https://www.news24.com.au/lifestyle/celebrity-life/just-like-her-prince-georges-striking-resemblance-to-late-grandmother-princess-diana-sends-royal-fans-into-a-frenzy-following-sandringham-christmas-walkabout/news-story/4f64b99cdb090e7ef35f2dde3604d112",
+          "source": "News24"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "alina fernández",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Tue, 29 Dec 2026 10:00:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "Exclusive | Fidel Castro’s exiled daughter sends powerful message to family still in Cuba: ‘Realize you have lost’",
+          "url": "https://nypost.com/2026/12/28/us-news/fidel-castros-exiled-daughter-sends-powerful-message-to-family-still-in-cuba-realize-you-have-lost/",
+          "source": "New York Post"
+        },
+        {
+          "title": "Fidel Castro's daughter, living in US, reacts to Cuba strike with message to family members in power",
+          "url": "https://www.foxnews.com/politics/fidel-castros-daughter-living-us-reacts-cuba-strike-message-family-members-power",
+          "source": "Fox News"
+        },
+        {
+          "title": "Castro's Daughter to Newsmax: Communism Ruined Cuba",
+          "url": "https://www.yahoo.com/news/politics/articles/castros-daughter-newsmax-communism-ruined-010334598.html",
+          "source": "Yahoo"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights).",
+        "Mainstream news coverage — event-driven, not a durable merch niche.",
+        "Reads as news/current affairs (\"strike\") rather than an aesthetic."
+      ]
+    },
+    {
+      "title": "british airways",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Tue, 29 Dec 2026 09:50:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "Airline denies boarding to 50 passengers after health emergency depletes supplies",
+          "url": "https://www.foxnews.com/travel/travelers-blindsided-50-passengers-abruptly-removed-right-before-takeoff",
+          "source": "Fox News"
+        },
+        {
+          "title": "Major airline forced to bump 50 holiday travelers due to strict oxygen safety rules",
+          "url": "https://www.yahoo.com/news/videos/major-airline-forced-bump-50-130428425.html",
+          "source": "Yahoo"
+        },
+        {
+          "title": "Diverted British Airways Flight Strands 50 Passengers 500 Miles From Vancouver After Plane Ran Low On Oxygen",
+          "url": "https://simpleflying.com/diverted-british-airways-strands-50-passengers-500-miles-low-oxygen/",
+          "source": "Simple Flying"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.1,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights).",
+        "Mainstream news coverage — event-driven, not a durable merch niche."
+      ]
+    },
+    {
+      "title": "wrexham vs blackburn rovers",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Tue, 29 Dec 2026 10:10:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "Wrexham vs Blackburn - Prediction, where to watch, kick-off time and line-ups 29-12-2026",
+          "url": "https://onefootball.com/en/betting/predictions/wrexham-vs-blackburn-29-12-2026",
+          "source": "OneFootball"
+        },
+        {
+          "title": "PREVIEW | Wrexham vs Blackburn Rovers: team news, lineups, predictions (EFL Championship 29/12)",
+          "url": "https://www.playmakerstats.com/news/preview-wrexham-vs-blackburn-rovers-team-news-lineups-predictions-efl-championship-29-12/1296854",
+          "source": "playmakerstats.com"
+        },
+        {
+          "title": "Blackburn better than current form shows - Jones",
+          "url": "https://sports.yahoo.com/soccer/articles/blackburn-better-current-form-shows-042316833.html",
+          "source": "Yahoo Sports"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Contains \"vs\" — commonly a protected mark or event name."
+      ]
+    },
+    {
+      "title": "weather today",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Tue, 29 Dec 2026 09:20:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "Rose Bowl organizers say safety top of mind with heavy rain expected for game",
+          "url": "https://www.espn.com/college-football/story/_/id/50905536/rose-bowl-organizers-monitoring-weather-forecasts-confident-preparations-heavy-rainfall-expected",
+          "source": "ESPN"
+        },
+        {
+          "title": "The Earth itself has dealt a serious blow to upcoming Texas Rose Bowl",
+          "url": "https://sports.yahoo.com/college-football/articles/earth-itself-dealt-serious-blow-181155091.html",
+          "source": "Yahoo Sports"
+        },
+        {
+          "title": "Rose Bowl monitoring atmospheric river headed toward Pasadena on Friday",
+          "url": "https://www.nytimes.com/athletic/7894816/2026/12/28/rose-bowl-rain-weather-storm/",
+          "source": "The New York Times"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Coverage from espn.com — league/studio/label IP very likely.",
+        "Mainstream news coverage — event-driven, not a durable merch niche.",
+        "Reads as news/current affairs (\"weather\") rather than an aesthetic."
+      ]
+    },
+    {
+      "title": "spurs vs brighton",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Tue, 29 Dec 2026 10:10:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "Tottenham Hotspur vs Brighton & Hove Albion: Premier League preview, team news, stats & head-to-head",
+          "url": "https://www.bbc.co.uk/sport/football/live/c9144l1lke20t",
+          "source": "BBC"
+        },
+        {
+          "title": "Premier League talking points as Spurs face Brighton test, Man Utd chase back-to-back wins, Aston Villa and Liverpool prepare for shoot-out",
+          "url": "https://www.skysports.com/football/news/13628032/premier-league-talking-points-as-spurs-face-brighton-test-man-utd-chase-back-to-back-wins-aston-villa-and-liverpool-prepare-for-shoot-out",
+          "source": "Sky Sports"
+        },
+        {
+          "title": "Team news | Late decisions for Roberto, latest on Maddison’s fitness",
+          "url": "https://www.tottenhamhotspur.com/news/1272274/team-news-late-decisions-for-roberto-latest-on-maddisons-fitness",
+          "source": "Tottenham Hotspur"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Coverage from skysports.com — league/studio/label IP very likely.",
+        "Mainstream news coverage — event-driven, not a durable merch niche."
+      ]
+    },
+    {
+      "title": "everton vs man city",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Tue, 29 Dec 2026 10:10:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "Everton vs Manchester City: Premier League preview, team news, stats & head-to-head",
+          "url": "https://www.bbc.co.uk/sport/football/live/cm6224946ln6t",
+          "source": "BBC"
+        },
+        {
+          "title": "Training: All set for Toffees test",
+          "url": "https://www.mancity.com/news/mens/man-city-training-gallery-28-december-63934072",
+          "source": "Manchester City FC"
+        },
+        {
+          "title": "Moyes' Programme Notes For Man City Clash",
+          "url": "https://www.evertonfc.com/news/2026/december/29/moyes--programme-notes-for-man-city-clash/",
+          "source": "Everton FC"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Contains \"vs\" — commonly a protected mark or event name.",
+        "Mainstream news coverage — event-driven, not a durable merch niche."
+      ]
+    },
+    {
+      "title": "anthony davis",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Tue, 29 Dec 2026 10:20:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "Plotting out potential Davis deals - including possible Barrett-Poeltl Raptors offer",
+          "url": "https://www.tsn.ca/nba/article/plotting-out-potential-davis-deals-for-wizards-including-a-possible-barrett-poeltl-raptors-offer-n1-50860930/",
+          "source": "TSN"
+        },
+        {
+          "title": "Pistons, Hawks, Cavaliers, Warriors, 76ers and Trail Blazers Headline Anthony Davis Trade Market as Wizards Pivot Around AJ Dybantsa – Brandon Scoop B Robinson Official Website",
+          "url": "https://scoopb.com/2026/12/pistons-hawks-cavaliers-warriors-76ers-and-trail-blazers-headline-anthony-davis-trade-market-as-wizards-pivot-around-aj-dybantsa/",
+          "source": "Scoop B Radio"
+        },
+        {
+          "title": "Celtics Should Skip Sixers And Chase Anthony Davis In Atlanta",
+          "url": "https://sports.yahoo.com/nba/articles/celtics-skip-sixers-chase-anthony-053538760.html",
+          "source": "Yahoo Sports"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "cr témouchent – usm alger",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Tue, 29 Dec 2026 10:00:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "Pronostic CR Temouchent - USM Alger, Ligue 1 Mobilis - 29/12/2026",
+          "url": "https://www.sportytrader.com/pronostics/zr-temouchent-usm-alger-396990/",
+          "source": "SportyTrader"
+        },
+        {
+          "title": "CRT – USMA (aujourd’hui à 17h45) : Le Chabab face à l’obligation du sursaut contre Soustara",
+          "url": "https://elwatan.dz/crt-usma-aujourdhui-a-17h45-le-chabab-face-a-lobligation-du-sursaut-contre-soustara/",
+          "source": "El Watan"
+        },
+        {
+          "title": "Calendrier Ligue 1 algérienne : programme et horaires de la semaine (29-31 décembre 2026)",
+          "url": "https://sportnewsafrica.com/actualites/calendrier-ligue-1-algerienne-programme-et-horaires-de-la-semaine-29-31-decembre-2026/",
+          "source": "Sport News Africa"
+        }
+      ],
+      "trademarkRisk": "low",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": []
+    },
+    {
+      "title": "methane",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Tue, 29 Dec 2026 09:30:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "Global coal mine methane and technological pathways to a 1.5 °C future",
+          "url": "https://www.nature.com/articles/s41558-026-02828-1",
+          "source": "Nature"
+        },
+        {
+          "title": "Experts predict about 8,350 US deaths and $129bn in damages from Trump methane plan",
+          "url": "https://www.theguardian.com/us-news/2026/dec/29/trump-methane-epa-deaths",
+          "source": "The Guardian"
+        },
+        {
+          "title": "NAACP Calls on EPA to Withdraw Proposed Rollback of Federal Methane Standards",
+          "url": "https://naacp.org/articles/naacp-calls-epa-withdraw-proposed-rollback-federal-methane-standards",
+          "source": "NAACP"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.1,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights).",
+        "Mainstream news coverage — event-driven, not a durable merch niche."
+      ]
+    },
+    {
+      "title": "bradley cooper",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Tue, 29 Dec 2026 09:10:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "Gigi Hadid and Boyfriend Bradley Cooper Announce Surprising Joint Business Venture",
+          "url": "https://people.com/gigi-hadid-boyfriend-bradley-cooper-announce-surprising-joint-business-venture-12426803",
+          "source": "People.com"
+        },
+        {
+          "title": "Gigi Hadid, Bradley Cooper Take Their Relationship to a New Level With First-Ever Collaboration",
+          "url": "https://www.eonline.com/ca/videos/2525327427557/gigi-hadid-bradley-cooper-take-their-relationship-to-a-new-level-with-first-ever-collaboration",
+          "source": "E! News"
+        },
+        {
+          "title": "Gigi Hadid and Bradley Cooper take their romance to the next level with unexpected collaboration",
+          "url": "https://www.hellomagazine.com/us/943328/gigi-hadid-and-bradley-cooper-take-their-romance-to-the-next-level-with-unexpected-collaboration/",
+          "source": "HELLO!"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "sondage leger",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Tue, 29 Dec 2026 09:10:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "Des chefs politiques populaires, mais sous surveillance",
+          "url": "https://www.journaldemontreal.com/2026/12/29/des-chefs-politiques-populaires-mais-sous-surveillance",
+          "source": "Le Journal de Montréal"
+        },
+        {
+          "title": "Politiciens préférés des Québécois: Éric Duhaime, de mal-aimé à chouchou",
+          "url": "https://www.journaldequebec.com/2026/12/28/politiciens-preferes-des-quebecois-eric-duhaime-de-mal-aime-a-chouchou",
+          "source": "Journal de Québec"
+        },
+        {
+          "title": "Popularité de Carney au Québec: «La souveraineté n'est pas circonstancielle»",
+          "url": "https://www.985fm.ca/audio/824273/popularite-de-carney-au-quebec-la-souverainete-n-est-pas-circonstancielle",
+          "source": "98.5 Montréal"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "south africa vs india",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Tue, 29 Dec 2026 09:50:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "Shafali Verma sets the tone for 2nd T20I in Potchefstroom",
+          "url": "https://www.bcci.tv/videos/s-shafali-verma-sets-the-tone-for-2nd-t20i-in-potchefstroom-q037o",
+          "source": "BCCI"
+        },
+        {
+          "title": "Focus on Champions Trophy as India look to seal South Africa T20Is",
+          "url": "https://www.icc-cricket.com/tournaments/icc-women-s-champions-trophy-2027/news/focus-on-champions-trophy-as-india-look-to-seal-south-africa-t20is",
+          "source": "ICC"
+        },
+        {
+          "title": "Smriti Mandhana Delivers Big Praise For Shafali Verma After Historic Knock vs South Africa",
+          "url": "https://sports.ndtv.com/cricket/smriti-mandhana-delivers-big-praise-for-shafali-verma-after-historic-knock-vs-south-africa-12516740",
+          "source": "NDTV Sports"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Contains \"vs\" — commonly a protected mark or event name."
+      ]
+    },
+    {
+      "title": "thunderstorm",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Tue, 29 Dec 2026 09:50:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "BOM issues severe thunderstorm warning for damaging winds in Tasmania’s south-west",
+          "url": "https://pulsetasmania.com.au/news/bom-issues-severe-thunderstorm-warning-for-damaging-winds-in-tasmanias-south-west/",
+          "source": "Pulse Tasmania"
+        },
+        {
+          "title": "'I've never driven through anything like it': drivers forced to wait out storm",
+          "url": "https://www.examiner.com.au/story/9414518/heavy-rain-hits-midlands-highway-as-tasmania-faces-fire-ban/",
+          "source": "The Examiner"
+        },
+        {
+          "title": "TAS Severe Thunderstorm Warning: Damaging Winds",
+          "url": "https://ewn.com.au/alerts/alert.aspx?alerturl=tas-severe-thunderstorm-warning-742570",
+          "source": "Early Warning Network"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.1,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights).",
+        "Reads as news/current affairs (\"storm\") rather than an aesthetic."
+      ]
+    },
+    {
+      "title": "football scores",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Tue, 29 Dec 2026 09:20:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "CFP quarters' big spreads, Heisman finalists and more. Here's how they play out",
+          "url": "https://www.espn.com/college-football/story/_/id/50902331/playoff-quarterfinal-megapreview",
+          "source": "ESPN"
+        },
+        {
+          "title": "Tom Fornelli's College Football Playoff betting guide: Quarterfinal picks for Miami-Utah, Georgia-BYU, more",
+          "url": "https://www.cbssports.com/college-football/news/college-football-playoff-2026-picks-predictions-odds-quarterfinal-round-betting-guide/",
+          "source": "CBS Sports"
+        },
+        {
+          "title": "Gio Lopez outduels Arch Manning, Wake advances in oddly specific CFP quarterfinal predictions - The Athletic",
+          "url": "https://www.nytimes.com/athletic/7894908/2026/12/29/college-football-predictions-playoff-wake-forest-texas/",
+          "source": "The New York Times"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Coverage from espn.com — league/studio/label IP very likely.",
+        "Mainstream news coverage — event-driven, not a durable merch niche."
+      ]
+    },
+    {
+      "title": "penrith weather",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Tue, 29 Dec 2026 09:00:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "Weather report for Penrith",
+          "url": "https://www.dailytelegraph.com.au/newslocal/penrith-press/hyperlocal/heres-what-you-can-expect-with-todays-penrith-weather/news-story/0f8ad78dbfe2622f6433dfed519000be",
+          "source": "The Daily Telegraph"
+        },
+        {
+          "title": "Weather report for Penrith",
+          "url": "https://www.dailytelegraph.com.au/newslocal/penrith-press/hyperlocal/heres-what-you-can-expect-with-todays-penrith-weather/news-story/dc634b95aa0e01110c5e587b380e7613",
+          "source": "The Daily Telegraph"
+        },
+        {
+          "title": "Weather report for Penrith",
+          "url": "https://www.dailytelegraph.com.au/newslocal/penrith-press/hyperlocal/heres-what-you-can-expect-with-todays-penrith-weather/news-story/ff6c8a70bf7135eefcf456c0bf8da447",
+          "source": "The Daily Telegraph"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.1,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights).",
+        "Reads as news/current affairs (\"weather\") rather than an aesthetic."
+      ]
+    },
+    {
+      "title": "philly",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Tue, 29 Dec 2026 07:10:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "Drying out Tuesday before a coating of snow overnight",
+          "url": "https://www.abc27.com/weather/drying-out-tuesday-before-a-coating-of-snow-overnight/",
+          "source": "ABC27"
+        },
+        {
+          "title": "Quieter, mostly cloudy day, with a few rain/snow showers late evening",
+          "url": "https://www.wgal.com/article/quieter-mostly-cloudy-day-with-a-few-rainsnow-showers-late-evening/74808202",
+          "source": "WGAL"
+        },
+        {
+          "title": "N.J. weather: Light snow possible for parts of state tonight. Latest New Year’s Eve forecast.",
+          "url": "https://www.nj.com/weather/2026/12/nj-weather-light-snow-possible-for-parts-of-state-tonight-latest-new-years-eve-forecast.html",
+          "source": "NJ.com"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.1,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights).",
+        "Reads as news/current affairs (\"weather\") rather than an aesthetic."
+      ]
+    }
+  ],
+  "youtube": [],
+  "printfulBestsellers": [],
+  "etsyNiches": [],
+  "drawBrief": {
+    "generatedFor": "2026-12-29",
+    "basis": "model-inferred",
+    "disclaimer": "Model-inferred design direction, not demand data. Evergreen niches lead; trending searches only modulate them, because daily trending topics are mostly news and sport and rarely make sellable (or legally safe) merch.",
+    "lead": {
+      "niche": "Cosy reading",
+      "motifs": [
+        "cat on a book stack",
+        "tea and paperback",
+        "library window light"
+      ],
+      "suggestedProducts": [
+        "mug",
+        "tote bag",
+        "graphic tee"
+      ],
+      "why": "Seasonally weighted for 2026-12.",
+      "market": null
+    },
+    "support": {
+      "niche": "Celestial / tarot",
+      "motifs": [
+        "moon phases",
+        "hand-drawn tarot suit",
+        "constellation map"
+      ],
+      "market": null
+    },
+    "blankSuggestion": null,
+    "timelyHooks": [],
+    "timelyHookNote": "No trending search today passed both the printability and trademark-safety filters. That is a normal result — most days, evergreen is the better bet."
+  }
+}
