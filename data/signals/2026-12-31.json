@@ -1,0 +1,1313 @@
+{
+  "date": "2026-12-31",
+  "generatedAt": "2026-12-31T18:26:11.676Z",
+  "sources": [
+    {
+      "id": "google_trends_rss:US",
+      "status": "ok",
+      "count": 10,
+      "license": "public_first_party_feed",
+      "confidence": "medium"
+    },
+    {
+      "id": "google_trends_rss:GB",
+      "status": "ok",
+      "count": 10,
+      "license": "public_first_party_feed",
+      "confidence": "medium"
+    },
+    {
+      "id": "google_trends_rss:CA",
+      "status": "ok",
+      "count": 10,
+      "license": "public_first_party_feed",
+      "confidence": "medium"
+    },
+    {
+      "id": "google_trends_rss:AU",
+      "status": "ok",
+      "count": 10,
+      "license": "public_first_party_feed",
+      "confidence": "medium"
+    },
+    {
+      "id": "youtube_data_api",
+      "status": "not_configured",
+      "note": "Set YOUTUBE_API_KEY to enable."
+    },
+    {
+      "id": "printful_catalog_bestsellers",
+      "status": "not_configured",
+      "note": "Set PRINTFUL_TOKEN to enable."
+    },
+    {
+      "id": "etsy_open_api_v3",
+      "status": "not_configured",
+      "note": "Set ETSY_API_KEY as 'keystring:sharedsecret'."
+    }
+  ],
+  "errors": [],
+  "counts": {
+    "trends": 40,
+    "trendsPrintable": 0,
+    "youtube": 0,
+    "printfulBestsellers": 0,
+    "etsyNiches": 0
+  },
+  "trends": [
+    {
+      "title": "new year's day",
+      "traffic": 100000,
+      "trafficLabel": "100000+",
+      "pubDate": "Thu, 31 Dec 2026 07:50:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "One million brave the rain for Sydney’s New Year celebrations",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/31/one-million-set-to-descend-on-sydney-harbour-for-new-years-eve-fireworks",
+          "source": "The Guardian"
+        },
+        {
+          "title": "World welcomes 2027 with fireworks, music and traditional ceremonies",
+          "url": "https://www.aljazeera.com/news/2026/12/31/world-welcomes-2027-with-fireworks-music-and-traditional-ceremonies",
+          "source": "Al Jazeera"
+        },
+        {
+          "title": "How Australia celebrated New Year's Eve and welcomed 2027",
+          "url": "https://www.abc.net.au/news/2027-01-01/how-australia-celebrated-nye-2027/107527760",
+          "source": "ABC News & Headlines – Australian Broadcasting Corporation"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.1,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights).",
+        "Mainstream news coverage — event-driven, not a durable merch niche."
+      ]
+    },
+    {
+      "title": "smu vs ucla",
+      "traffic": 10000,
+      "trafficLabel": "10000+",
+      "pubDate": "Thu, 31 Dec 2026 10:00:00 -0800",
+      "geo": "US",
+      "newsItems": [
+        {
+          "title": "UCLA, SMU bring historic firsts, QB uncertainty to Sun Bowl. How to watch",
+          "url": "https://www.elpasotimes.com/story/sports/college/sunbowl/2026/12/31/ucla-smu-look-to-end-losing-streaks-in-historic-sun-bowl/93410218007/",
+          "source": "El Paso Times"
+        },
+        {
+          "title": "UCLA vs. SMU: Spread picks and bold predictions for the Sun Bowl",
+          "url": "https://247sports.com/college/ucla/article/ucla-vs-smu-spread-picks-and-bold-predictions-for-the-sun-bowl-295059203/",
+          "source": "247Sports"
+        },
+        {
+          "title": "SMU Gets Injury Update on Record-Setting QB",
+          "url": "https://sports.yahoo.com/college-football/articles/smu-gets-injury-record-setting-020116156.html",
+          "source": "Yahoo Sports"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Contains \"vs\" — commonly a protected mark or event name."
+      ]
+    },
+    {
+      "title": "powerball draw 1598 winners",
+      "traffic": 10000,
+      "trafficLabel": "10000+",
+      "pubDate": "Thu, 31 Dec 2026 05:20:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "Two West Aussies score eye-watering $22m NYE lotto win",
+          "url": "https://www.perthnow.com.au/lifestyle/lotto/powerball-draw-1598-two-west-aussies-score-eye-watering-22m-each-in-epic-lotto-win-c-23356828",
+          "source": "PerthNow"
+        },
+        {
+          "title": "Hurstville couple’s $30 million Oz Lotto wake-up call after sleeping through life-changing news",
+          "url": "https://www.thelott.com/real-winners/oz-lotto/hurstville-couple-30-million-oz-lotto-wake-up-call.html",
+          "source": "The Lott"
+        },
+        {
+          "title": "Two winners split Powerball's $40 million New Year's Eve jackpot",
+          "url": "https://au.news.yahoo.com/two-winners-split-powerballs-40-million-new-years-eve-jackpot-104754588.html",
+          "source": "Yahoo News Australia"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Contains \"score\" — commonly a protected mark or event name."
+      ]
+    },
+    {
+      "title": "nebraska football roster",
+      "traffic": 5000,
+      "trafficLabel": "5000+",
+      "pubDate": "Thu, 31 Dec 2026 09:50:00 -0800",
+      "geo": "US",
+      "newsItems": [
+        {
+          "title": "College basketball rankings: Red-hot Braden Frager on historic scoring streak for Nebraska",
+          "url": "https://www.cbssports.com/college-basketball/news/college-basketball-rankings-top-25-and-1-braden-frager-nebraska-basketball/",
+          "source": "CBS Sports"
+        },
+        {
+          "title": "No. 20 Huskers Sprint Past Chargers, 93-53 - University of Nebraska - Official Athletics Website",
+          "url": "https://huskers.com/news/2026/12/30/huskers-sprint-past-chargers-93-53",
+          "source": "huskers.com"
+        },
+        {
+          "title": "Frager's Heater Continues as No. 20 Nebrasketball Stomps New Haven",
+          "url": "https://www.si.com/college/nebraska/basketball/frager-s-heater-continues-as-no-20-nebrasketball-stomps-new-haven-2026",
+          "source": "Sports Illustrated"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "capitals vs blue jackets",
+      "traffic": 2000,
+      "trafficLabel": "2000+",
+      "pubDate": "Thu, 31 Dec 2026 10:10:00 -0800",
+      "geo": "US",
+      "newsItems": [
+        {
+          "title": "Capitals vs Blue Jackets Prediction, Pick, NHL Odds for Thursday, December 31",
+          "url": "https://sports.yahoo.com/betting/articles/capitals-vs-blue-jackets-prediction-155523110.html",
+          "source": "Yahoo Sports"
+        },
+        {
+          "title": "How to watch Capitals vs. Blue Jackets: TV channel and streaming options for December 31 - The Athletic",
+          "url": "https://www.nytimes.com/athletic/7900519/2026/12/31/capitals-vs-blue-jackets-stream-how-to-watch-dec-31/",
+          "source": "The New York Times"
+        },
+        {
+          "title": "Caps Take on Columbus",
+          "url": "https://www.nhl.com/capitals/news/caps-take-on-columbus",
+          "source": "NHL.com"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Coverage from nhl.com — league/studio/label IP very likely.",
+        "Mainstream news coverage — event-driven, not a durable merch niche."
+      ]
+    },
+    {
+      "title": "canadiens vs lightning",
+      "traffic": 2000,
+      "trafficLabel": "2000+",
+      "pubDate": "Thu, 31 Dec 2026 10:10:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "MTL@TBL: What you need to know | Montréal Canadiens",
+          "url": "https://www.nhl.com/canadiens/news/mtl-tbl-what-you-need-to-know-dec-31-2026",
+          "source": "NHL.com"
+        },
+        {
+          "title": "Canadiens vs. Blue Jackets: Game preview and how to watch",
+          "url": "https://www.habseyesontheprize.com/canadiens-lightning-2026-12-31-game-preview-start-time-tale-of-the-tape-and-how-to-watch-tv-listings/",
+          "source": "Habs Eyes on the Prize"
+        },
+        {
+          "title": "Montreal Canadiens vs Tampa Bay Lightning Prediction, Picks & Odds | 31 Dec 2026",
+          "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/montreal-canadiens-vs-tampa-bay-lightning-prediction-odds-2026-12-31/",
+          "source": "Sportsgambler"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Coverage from nhl.com — league/studio/label IP very likely."
+      ]
+    },
+    {
+      "title": "hurricanes vs red wings",
+      "traffic": 1000,
+      "trafficLabel": "1000+",
+      "pubDate": "Thu, 31 Dec 2026 10:10:00 -0800",
+      "geo": "US",
+      "newsItems": [
+        {
+          "title": "Hurricanes @ Red Wings: Preview and Game Thread",
+          "url": "https://www.canescountry.com/2010-11-carolina-hurricanes-open-game-threads/54979/hurricanes-red-wings-preview-and-game-thread",
+          "source": "Canes Country"
+        },
+        {
+          "title": "Projected Lineup: December 31 at Detroit",
+          "url": "https://www.nhl.com/hurricanes/news/projected-lineup-december-31-at-detroit",
+          "source": "NHL.com"
+        },
+        {
+          "title": "Carolina Hurricanes vs Detroit Red Wings Prediction, Picks & Odds | 31 Dec 2026",
+          "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/carolina-hurricanes-vs-detroit-red-wings-prediction-odds-2026-12-31/",
+          "source": "Sportsgambler"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Coverage from nhl.com — league/studio/label IP very likely."
+      ]
+    },
+    {
+      "title": "hornets vs spurs",
+      "traffic": 1000,
+      "trafficLabel": "1000+",
+      "pubDate": "Thu, 31 Dec 2026 09:10:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "Preview: Charlotte Hornets vs. San Antonio Spurs: Player props, injury report and prediction | NBA",
+          "url": "https://www.sportsmole.co.uk/basketball/charlotte-hornets/preview/charlotte-hornets-vs-san-antonio-spurs-player-props-injury-report-and-prediction--nba_612076.html",
+          "source": "Sports Mole"
+        },
+        {
+          "title": "Game Preview: San Antonio Spurs vs. Charlotte Hornets",
+          "url": "https://www.poundingtherock.com/spurs-game-previews/113013/game-preview-san-antonio-spurs-vs-charlotte-hornets",
+          "source": "Pounding The Rock"
+        },
+        {
+          "title": "Hornets vs Spurs 𝐋𝐢𝐯𝐞 Stream — New Year's Eve Basketball",
+          "url": "https://steady.page/en/san-antonio-spurs-charlotte-hornets/posts/8ed073db-17bd-4f5d-bc45-d3f953d12238",
+          "source": "Steady"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Contains \"vs\" — commonly a protected mark or event name."
+      ]
+    },
+    {
+      "title": "canadiens vs lightning",
+      "traffic": 500,
+      "trafficLabel": "500+",
+      "pubDate": "Thu, 31 Dec 2026 10:10:00 -0800",
+      "geo": "US",
+      "newsItems": [
+        {
+          "title": "Canadiens at Lightning projected lineups",
+          "url": "https://www.nhl.com/news/montreal-canadiens-tampa-bay-lightning-game-preview-december-31-2026",
+          "source": "NHL.com"
+        },
+        {
+          "title": "Montreal Canadiens vs Tampa Bay Lightning Prediction, Picks & Odds | 31 Dec 2026",
+          "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/montreal-canadiens-vs-tampa-bay-lightning-prediction-odds-2026-12-31/",
+          "source": "Sportsgambler"
+        },
+        {
+          "title": "Game 42 – Canadiens vs. Lightning: Oh, We’re Halfway There",
+          "url": "https://sports.yahoo.com/nhl/articles/game-42-canadiens-vs-lightning-163020630.html",
+          "source": "Yahoo Sports"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Coverage from nhl.com — league/studio/label IP very likely."
+      ]
+    },
+    {
+      "title": "penguins vs senators",
+      "traffic": 500,
+      "trafficLabel": "500+",
+      "pubDate": "Thu, 31 Dec 2026 10:10:00 -0800",
+      "geo": "US",
+      "newsItems": [
+        {
+          "title": "Penguins at Senators projected lineups",
+          "url": "https://www.nhl.com/news/pittsburgh-penguins-ottawa-senators-game-preview-december-31-2026",
+          "source": "NHL.com"
+        },
+        {
+          "title": "Game Preview: Pittsburgh Penguins @ Ottawa Senators 12/31/2026",
+          "url": "https://www.pensburgh.com/penguins-lines-game-time-watch/85048/game-preview-pittsburgh-penguins-ottawa-senators-12-31-2026",
+          "source": "PensBurgh"
+        },
+        {
+          "title": "Pittsburgh Penguins vs Ottawa Senators Prediction, Picks & Odds | 31 Dec 2026",
+          "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/pittsburgh-penguins-vs-ottawa-senators-prediction-odds-2026-12-31/",
+          "source": "Sportsgambler"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Coverage from nhl.com — league/studio/label IP very likely."
+      ]
+    },
+    {
+      "title": "sandra bullock",
+      "traffic": 500,
+      "trafficLabel": "500+",
+      "pubDate": "Thu, 31 Dec 2026 09:40:00 -0800",
+      "geo": "US",
+      "newsItems": [
+        {
+          "title": "Sandra Bullock Settles a 31-Year Debate About Her Classic '90s Hit, Says It \"Is a Christmas Movie\"",
+          "url": "https://www.imdb.com/news/ni66166584/?ref_=nmnw_art_perm",
+          "source": "IMDb"
+        },
+        {
+          "title": "\"To Grow Organic is Hard and Expensive\" : In 2007, Sandra Bullock Bought a $2.72 Million Ranch. She Turned It Into an Organic Avocado Farm",
+          "url": "https://graziamagazine.com/us/articles/to-grow-organic-is-hard-and-expensive-in-2007-sandra-bullock-bought-a-2-72-million-ranch-she-turned-it-into-an-organic-avocado-farm-ga1/",
+          "source": "Grazia"
+        },
+        {
+          "title": "Sandra Bullock confirms While You Were Sleeping is a Christmas film and settles the holiday movie debate",
+          "url": "https://karlobag.eu/en/entertainment/sandra-bullock-confirms-while-you-were-sleeping-is-a-christmas-film-and-settles-ltqld/",
+          "source": "KarloBag.eu"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Contains \"movie\" — commonly a protected mark or event name."
+      ]
+    },
+    {
+      "title": "kaitlyn bristowe",
+      "traffic": 500,
+      "trafficLabel": "500+",
+      "pubDate": "Thu, 31 Dec 2026 09:40:00 -0800",
+      "geo": "US",
+      "newsItems": [
+        {
+          "title": "Kaitlyn Bristowe Gets Candid About Her Feelings of Not Having a Family Yet: ‘I Spend So Much Time in the Shoulds’",
+          "url": "https://people.com/kaitlyn-bristowe-gets-candid-about-her-feelings-of-not-having-family-12433970",
+          "source": "People.com"
+        },
+        {
+          "title": "Kaitlyn Bristowe, 41, Is Accepting Where She Is In Life: ‘I Go Through the Shoulds All the Time’",
+          "url": "https://www.yahoo.com/entertainment/celebrity/articles/kaitlyn-bristowe-41-accepting-where-171528547.html",
+          "source": "Yahoo"
+        },
+        {
+          "title": "Kaitlyn Bristowe Embraces Radical Acceptance as 2027 Begins",
+          "url": "https://beritajejaring.co.id/en/kaitlyn-bristowe-radical-acceptance-2027",
+          "source": "BeritaJejaring.co.id"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "tom hanks",
+      "traffic": 500,
+      "trafficLabel": "500+",
+      "pubDate": "Thu, 31 Dec 2026 10:00:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "Quote Of The Day By Tom Hanks: 'I Start Thinking About Mistakes I Made With My Own Kids And...'",
+          "url": "https://www.tvline.com/2343745/quote-of-the-day-tom-hanks-parenting-mistakes/",
+          "source": "TVLine"
+        },
+        {
+          "title": "Quote Of The Day By Tom Hanks: 'I Start Thinking About Mistakes I Made With My Own Kids And...'",
+          "url": "https://www.imdb.com/news/ni66172725/?ref_=tt_nwr_1",
+          "source": "IMDb"
+        },
+        {
+          "title": "Tom Hanks’ (Very) Dystopian Sci-Fi Thriller Is a Massive Hit 5 Years Later",
+          "url": "https://www.imdb.com/news/ni66172518/?ref_=nmnw_art_perm",
+          "source": "IMDb"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "ftse 100 index",
+      "traffic": 500,
+      "trafficLabel": "500+",
+      "pubDate": "Thu, 31 Dec 2026 09:30:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "FTSE 100 ends the year 10% up despite war and rising interest rates",
+          "url": "https://www.theguardian.com/business/2026/dec/31/ftse-100-shares-up-despite-war-rising-interest-rates",
+          "source": "The Guardian"
+        },
+        {
+          "title": "FTSE 100 beats Wall Street as Nvidia scandal rocks tech sector",
+          "url": "https://www.telegraph.co.uk/business/2026/12/31/ftse-100-beats-wall-street-nvidia-scandal-roils-tech-sector/",
+          "source": "The Telegraph"
+        },
+        {
+          "title": "FTSE 100 enjoys best run since the 1980s, despite turbulent year",
+          "url": "https://www.thetimes.com/business/economics/article/ftse-100-enjoys-best-run-since-the-1980s-despite-turbulent-year-rqlhmdg25",
+          "source": "The Times"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights).",
+        "Mainstream news coverage — event-driven, not a durable merch niche.",
+        "Reads as news/current affairs (\"war\") rather than an aesthetic."
+      ]
+    },
+    {
+      "title": "james pearce jr",
+      "traffic": 500,
+      "trafficLabel": "500+",
+      "pubDate": "Thu, 31 Dec 2026 09:40:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "Sources: Falcons to release Pearce after 2 fights with teammate Smith",
+          "url": "https://www.espn.com/nfl/story/_/id/50930690/sources-falcons-release-pearce-fights-teammate",
+          "source": "ESPN"
+        },
+        {
+          "title": "Falcons plan to release James Pearce",
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/falcons-plan-to-release-james-pearce",
+          "source": "NBC Sports"
+        },
+        {
+          "title": "James Pearce cut by Falcons after practice fight with teammate Za’Darius Smith",
+          "url": "https://nypost.com/2026/12/31/sports/james-pearce-cut-by-falcons-after-fight-with-teammate-zadarius-smith/",
+          "source": "New York Post"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Coverage from espn.com — league/studio/label IP very likely."
+      ]
+    },
+    {
+      "title": "quinn hughes kaia gerber",
+      "traffic": 500,
+      "trafficLabel": "500+",
+      "pubDate": "Thu, 31 Dec 2026 09:40:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "Kaia Gerber Is Dating NHL Star Quinn Hughes, His Teammates’ Wives Seemingly Confirm",
+          "url": "https://people.com/kaia-gerber-dating-quinn-hughes-wives-of-nhl-stars-teammates-seemingly-confirm-12386916",
+          "source": "People.com"
+        },
+        {
+          "title": "Kaia Gerber & Quinn Hughes’ Romance Seemingly Confirmed by Minnesota Wild WAGs",
+          "url": "https://www.justjared.com/2026/12/31/kaia-gerber-quinn-hughes-dating-confirmed-wild-wags/",
+          "source": "Just Jared"
+        },
+        {
+          "title": "Major clue about Kaia Gerber’s rumored romance with hockey star Quinn Hughes revealed by Minnesota Wild WAGs",
+          "url": "https://pagesix.com/2026/12/30/celebrity-news/major-clue-about-kaia-gerbers-rumored-romance-with-hockey-star-quinn-hughes-revealed-by-minnesota-wild-wags/",
+          "source": "Page Six"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Contains \"nhl\" — commonly a protected mark or event name."
+      ]
+    },
+    {
+      "title": "hornets vs spurs",
+      "traffic": 500,
+      "trafficLabel": "500+",
+      "pubDate": "Thu, 31 Dec 2026 09:10:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "Game Preview: San Antonio Spurs vs. Charlotte Hornets",
+          "url": "https://www.poundingtherock.com/spurs-game-previews/113013/game-preview-san-antonio-spurs-vs-charlotte-hornets",
+          "source": "Pounding The Rock"
+        },
+        {
+          "title": "NBA's 9-game New Year's Eve slate: Wembanyama back for Spurs, Doncic returns after 40-point night",
+          "url": "https://m.dongqiudi.com/en/news/562114",
+          "source": "懂球帝"
+        },
+        {
+          "title": "Spurs vs Hornets: Prediction, Team News and Charlotte's Best Month of the Season",
+          "url": "https://www.squawka.com/ca/news/nba/spurs-vs-hornets-prediction-team-news/",
+          "source": "Squawka"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Contains \"vs\" — commonly a protected mark or event name."
+      ]
+    },
+    {
+      "title": "theft",
+      "traffic": 500,
+      "trafficLabel": "500+",
+      "pubDate": "Thu, 31 Dec 2026 05:10:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "' I was almost gone': Delivery driver recalls being dragged during van theft",
+          "url": "https://13wham.com/news/local/i-was-almost-gone-delivery-driver-recalls-being-dragged-during-van-theft",
+          "source": "13WHAM-TV"
+        },
+        {
+          "title": "Stolen vehicle pursuit in Greece ends in crash, two arrests; one later accused in jail van theft",
+          "url": "https://www.rochesterfirst.com/greece/stolen-vehicle-pursuit-in-greece-ends-in-crash-two-arrests-one-later-accused-in-jail-van-theft/",
+          "source": "RochesterFirst"
+        },
+        {
+          "title": "Brazen moment newly released female prisoner steals van & drags driver across road just moments after walking free",
+          "url": "https://www.the-sun.com/news/17511147/freed-prisoner-steals-van/",
+          "source": "The Sun"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.1,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights).",
+        "Reads as news/current affairs (\"crash\") rather than an aesthetic."
+      ]
+    },
+    {
+      "title": "countdown to midnight",
+      "traffic": 500,
+      "trafficLabel": "500+",
+      "pubDate": "Thu, 31 Dec 2026 04:50:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "Video: New Year's Eve marks the start of a dry and cool stretch of weather",
+          "url": "https://www.wmur.com/article/wmur-weather-forecast-evening-12302026/74820540",
+          "source": "WMUR"
+        },
+        {
+          "title": "Cold but clear New Year's Eve in NYC with possibility of light snow over weekend",
+          "url": "https://www.cbsnews.com/newyork/video/cold-but-clear-new-years-eve-in-nyc-with-possibility-of-light-snow-over-weekend/",
+          "source": "CBS News"
+        },
+        {
+          "title": "More snow ahead? How much the tri-state could get this weekend",
+          "url": "https://www.nbcnewyork.com/weather/weather-stories/more-snow-how-much-tri-state-could-get-weekend/6590035/",
+          "source": "NBC New York"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.1,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights).",
+        "Reads as news/current affairs (\"weather\") rather than an aesthetic."
+      ]
+    },
+    {
+      "title": "tim walz",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Thu, 31 Dec 2026 10:00:00 -0800",
+      "geo": "US",
+      "newsItems": [
+        {
+          "title": "Cheers & Jeers: The 2026 Minnesota news quiz",
+          "url": "https://www.startribune.com/mn-news-roundup-2026-top-stories/601929314",
+          "source": "Star Tribune"
+        },
+        {
+          "title": "From Operation Metro Surge to a DFL cakewalk – 2026 in state government",
+          "url": "https://www.minnpost.com/state-government/capitol-conversations/2026/12/from-operation-metro-surge-to-a-dfl-cakewalk-2026-in-state-government-trump-administration-focus-on-minnesota/",
+          "source": "MinnPost"
+        },
+        {
+          "title": "MN Governor Walz prepares to exit office",
+          "url": "https://kfgo.com/2026/12/31/1389953/",
+          "source": "The Mighty 790 KFGO"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "aaron philo",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Thu, 31 Dec 2026 09:40:00 -0800",
+      "geo": "US",
+      "newsItems": [
+        {
+          "title": "Aaron Philo looks to cap Florida's turnaround with ReliaQuest Bowl victory",
+          "url": "https://www.on3.com/teams/florida-gators/news/aaron-philo-looks-to-cap-floridas-turnaround-with-reliaquest-bowl-victory/",
+          "source": "On3"
+        },
+        {
+          "title": "Sumrall, Faulkner discuss Florida QB Will Griffin's development: 'Excited about his trajectory'",
+          "url": "https://247sports.com/college/florida/article/florida-gators-football-will-griffin-jon-sumrall-buster-faulkner-trajectory-294933739/",
+          "source": "247Sports"
+        },
+        {
+          "title": "Familiar Turf, Unfamiliar Territory For Gators QB Griffin",
+          "url": "https://floridagators.com/news/2026/12/29/football-familiar-turf-unfamiliar-territory-for-gators-qb-griffin-buster-faulkner-aaron-philo-jon-sumrall-reliaquestbowl",
+          "source": "Florida Gators"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "james pearce jr",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Thu, 31 Dec 2026 10:10:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "Source: Falcons' Pearce misses practice for violating team policies, out Sunday",
+          "url": "https://www.espn.com/nfl/story/_/id/50929617/source-discipline-falcons-pearce-unrelated-pending-case",
+          "source": "ESPN"
+        },
+        {
+          "title": "Falcons edge rusher James Pearce does not practice for ‘disciplinary reasons’ - The Athletic",
+          "url": "https://www.nytimes.com/athletic/7899243/2026/12/30/james-pearce-falcons-practice-disciplinary-reasons/",
+          "source": "The New York Times"
+        },
+        {
+          "title": "Lions Could Emerge as Fit For Troubled 1st-Rounder After Release",
+          "url": "https://heavy.com/sports/nfl/detroit-lions/james-pearce-sign-falcons/",
+          "source": "Heavy.com"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Coverage from espn.com — league/studio/label IP very likely.",
+        "Mainstream news coverage — event-driven, not a durable merch niche."
+      ]
+    },
+    {
+      "title": "sandra bullock",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Thu, 31 Dec 2026 10:10:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "Sandra Bullock Settles a 31-Year Debate About Her Classic '90s Hit, Says It \"Is a Christmas Movie\"",
+          "url": "https://www.imdb.com/news/ni66166584/?ref_=nmnw_art_perm",
+          "source": "IMDb"
+        },
+        {
+          "title": "\"To Grow Organic is Hard and Expensive\" : In 2007, Sandra Bullock Bought a $2.72 Million Ranch. She Turned It Into an Organic Avocado Farm",
+          "url": "https://graziamagazine.com/us/articles/to-grow-organic-is-hard-and-expensive-in-2007-sandra-bullock-bought-a-2-72-million-ranch-she-turned-it-into-an-organic-avocado-farm-ga1/",
+          "source": "Grazia"
+        },
+        {
+          "title": "Sandra Bullock confirms While You Were Sleeping is a Christmas film and settles the holiday movie debate",
+          "url": "https://karlobag.eu/en/entertainment/sandra-bullock-confirms-while-you-were-sleeping-is-a-christmas-film-and-settles-ltqld/",
+          "source": "KarloBag.eu"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Contains \"movie\" — commonly a protected mark or event name."
+      ]
+    },
+    {
+      "title": "al-ittihad vs al-taawoun",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Thu, 31 Dec 2026 09:20:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "Al Ittihad vs Al Taawoun: Saudi Pro League stats & head-to-head",
+          "url": "https://www.bbc.co.uk/sport/football/live/ckvgg922llr4t",
+          "source": "BBC"
+        },
+        {
+          "title": "Preview: Al Ittihad vs Al-Taawoun - prediction, team news, lineups",
+          "url": "https://www.sportsmole.co.uk/football/al-ittihad/preview/al-ittihad-vs-al-taawoun-prediction-team-news-lineups_612050.html",
+          "source": "Sports Mole"
+        },
+        {
+          "title": "Richard Ríos feels ankle discomfort, Al Ittihad to test him",
+          "url": "https://www.tufutbolero.com/en/news/richard-rios-feels-ankle-discomfort-al-ittihad-to-test-him-a7afe7",
+          "source": "Tu Futbolero"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Contains \"vs\" — commonly a protected mark or event name.",
+        "Mainstream news coverage — event-driven, not a durable merch niche."
+      ]
+    },
+    {
+      "title": "thailand",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Thu, 31 Dec 2026 09:00:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "Drone display and fireworks adorn Bangkok skies",
+          "url": "https://www.bbc.co.uk/news/videos/c3dxxgde4ldyo",
+          "source": "BBC"
+        },
+        {
+          "title": "Licensable picture: New Year celebrations in Thailand",
+          "url": "https://www.reutersconnect.com/item/new-year-celebrations-in-thailand/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMjJKUEFYTk1JSQ",
+          "source": "Reuters Connect"
+        },
+        {
+          "title": "TAT announces twin flagship New Year countdowns at Bangkok’s Wat Arun and Ayutthaya Historical Park",
+          "url": "https://www.breakingtravelnews.com/news/article/tat-announces-twin-flagship-new-year-countdowns-at-bangkoks-wat-arun-and-ay/",
+          "source": "Breaking Travel News"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.1,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights).",
+        "Mainstream news coverage — event-driven, not a durable merch niche."
+      ]
+    },
+    {
+      "title": "penguins vs senators",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Thu, 31 Dec 2026 10:10:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "Penguins at Senators projected lineups",
+          "url": "https://www.nhl.com/news/pittsburgh-penguins-ottawa-senators-game-preview-december-31-2026",
+          "source": "NHL.com"
+        },
+        {
+          "title": "Senators Look To Close Out 2026 With A Win As Crosby And Karlsson Come To Town",
+          "url": "https://ca.sports.yahoo.com/news/senators-look-close-2026-win-152210068.html",
+          "source": "Yahoo"
+        },
+        {
+          "title": "Game Preview: Pittsburgh Penguins @ Ottawa Senators 12/31/2026",
+          "url": "https://www.pensburgh.com/penguins-lines-game-time-watch/85048/game-preview-pittsburgh-penguins-ottawa-senators-12-31-2026",
+          "source": "PensBurgh"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Coverage from nhl.com — league/studio/label IP very likely."
+      ]
+    },
+    {
+      "title": "andy cohen",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Thu, 31 Dec 2026 09:30:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "Andy Cohen Is Engaged to Kevin Sobieski After More Than a Year of Dating",
+          "url": "https://people.com/andy-cohen-is-engaged-to-kevin-sobieski-12434317",
+          "source": "People.com"
+        },
+        {
+          "title": "Andy Cohen announces engagement to Kevin Sobieski just hours before New Year’s Eve 2027 show",
+          "url": "https://pagesix.com/2026/12/31/celebrity-news/andy-cohen-announces-engagement-to-kevin-sobieski-just-hours-before-new-years-eve-2027-show/",
+          "source": "Page Six"
+        },
+        {
+          "title": "Andy Cohen Gets Engaged to Boyfriend Kevin Sobieski",
+          "url": "https://www.tmz.com/2026/12/31/andy-cohen-engaged-to-kevin-sobieski/",
+          "source": "TMZ"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "stock market today",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Thu, 31 Dec 2026 10:10:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "Dow tumbles 600 points during final session, S&P 500's 2026 gain cut to less than 6%: Live updates",
+          "url": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html",
+          "source": "CNBC"
+        },
+        {
+          "title": "Oil surge dents stocks and bonds into year-end",
+          "url": "https://www.afr.com/markets/equity-markets/oil-surge-dents-stocks-and-bonds-into-year-end-20270101-p61pl8",
+          "source": "AFR"
+        },
+        {
+          "title": "Wall St set for weakest year since 2022 as AI jitters, rate hikes weigh",
+          "url": "https://www.reuters.com/business/wall-st-set-weakest-year-since-2022-ai-jitters-rate-hikes-dent-appetite-2026-12-31/",
+          "source": "Reuters"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights).",
+        "Mainstream news coverage — event-driven, not a durable merch niche.",
+        "Reads as news/current affairs (\"stock\") rather than an aesthetic."
+      ]
+    },
+    {
+      "title": "m",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Thu, 31 Dec 2026 05:50:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "Child abuse victim-survivors 'appalled' after religious group granted $6m for helpline",
+          "url": "https://www.abc.net.au/news/2026-12-31/jesuit-social-services-helpline/107158608",
+          "source": "ABC News & Headlines – Australian Broadcasting Corporation"
+        },
+        {
+          "title": "Two West Aussies score eye-watering $22m NYE lotto win",
+          "url": "https://www.perthnow.com.au/lifestyle/lotto/powerball-draw-1598-two-west-aussies-score-eye-watering-22m-each-in-epic-lotto-win-c-23356828",
+          "source": "PerthNow"
+        },
+        {
+          "title": "Hurstville couple’s $30 million Oz Lotto wake-up call after sleeping through life-changing news",
+          "url": "https://www.thelott.com/real-winners/oz-lotto/hurstville-couple-30-million-oz-lotto-wake-up-call.html",
+          "source": "The Lott"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Contains \"score\" — commonly a protected mark or event name."
+      ]
+    },
+    {
+      "title": "live new year countdown",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Thu, 31 Dec 2026 04:50:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "Lord Of The Rings Official Sauron Redesign Unveiled For Fortnite Crossover",
+          "url": "https://screenrant.com/lord-of-the-rings-sauron-redesign-fortnite-crossover/",
+          "source": "ScreenRant"
+        },
+        {
+          "title": "The Lord Of The Rings Journeys Into Fortnite's Next Update",
+          "url": "https://www.nintendolife.com/news/2026/12/the-lord-of-the-rings-journeys-into-fortnites-next-update",
+          "source": "Nintendo Life"
+        },
+        {
+          "title": "\"Lord of the Rings journeys into Fortnite\": Gandalf, Aragorn and Legolas appear in new trailer",
+          "url": "https://www.invenglobal.com/articles/30482/lord-of-the-rings-journeys-into-fortnite-gandalf-aragorn-and-legolas-appear-in-new-trailer",
+          "source": "Inven Global"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Contains \"trailer\" — commonly a protected mark or event name."
+      ]
+    },
+    {
+      "title": "best films of 2026",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Thu, 31 Dec 2026 10:10:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "The Best Movies of 2026, According to Times Readers: ‘Club Kid,’ ‘Michael’ and More",
+          "url": "https://www.nytimes.com/2026/12/31/movies/2026-best-movies-readers-you-can-see-everything-michael.html",
+          "source": "The New York Times"
+        },
+        {
+          "title": "2026's most moving films, books, shows and songs",
+          "url": "https://www.bbc.com/culture/article/20261223-2026s-most-moving-films-books-shows-and-songs",
+          "source": "BBC"
+        },
+        {
+          "title": "Best Movies of 2026 Now Streaming: 'Obsession,' 'The Drama' and More",
+          "url": "https://variety.com/lists/best-movies-of-2026-streaming/",
+          "source": "Variety"
+        }
+      ],
+      "trademarkRisk": "low",
+      "podRelevance": 0.1,
+      "printable": false,
+      "reasons": [
+        "Mainstream news coverage — event-driven, not a durable merch niche."
+      ]
+    },
+    {
+      "title": "hogmanay edinburgh",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Thu, 31 Dec 2026 10:00:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "Edinburgh's Hogmanay fireworks set to blast Scotland into 2027",
+          "url": "https://www.bbc.co.uk/news/articles/cqkgg8exx9p4o",
+          "source": "BBC"
+        },
+        {
+          "title": "Scots gear up to bring in the bells at street parties and fireball festival",
+          "url": "https://news.stv.tv/scotland/scots-gear-up-to-bring-in-the-bells-as-thousands-set-to-attend-hogmanay-celebrations",
+          "source": "STV News"
+        },
+        {
+          "title": "Edinburgh Hogmanay 2026: Fireworks, street party times, tickets and travel information",
+          "url": "https://www.scottishnews.com/articles/edinburgh-hogmanay-2026-fireworks-street-party-times-tickets-and-travel-information",
+          "source": "ScottishNews.com"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.1,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights).",
+        "Mainstream news coverage — event-driven, not a durable merch niche."
+      ]
+    },
+    {
+      "title": "california",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Thu, 31 Dec 2026 09:50:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "Powerful storm pummels California, flooding streets and submerging vehicles",
+          "url": "https://www.bbc.co.uk/news/videos/c8wyy7er7zxdo",
+          "source": "BBC"
+        },
+        {
+          "title": "Potentially catastrophic New Year’s storm threatens southern California",
+          "url": "https://www.theguardian.com/us-news/2026/dec/31/southern-california-storm-new-year",
+          "source": "The Guardian"
+        },
+        {
+          "title": "A Month’s Rain in a Few Days: What to Know About California’s Storm",
+          "url": "https://www.nytimes.com/2026/12/31/climate/california-storm-sierra-snow.html",
+          "source": "The New York Times"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights).",
+        "Mainstream news coverage — event-driven, not a durable merch niche.",
+        "Reads as news/current affairs (\"storm\") rather than an aesthetic."
+      ]
+    },
+    {
+      "title": "al-ittihad vs al-taawoun",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Thu, 31 Dec 2026 10:10:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "Preview: Al Ittihad vs Al-Taawoun - prediction, team news, lineups",
+          "url": "https://www.sportsmole.co.uk/football/al-ittihad/preview/al-ittihad-vs-al-taawoun-prediction-team-news-lineups_612050.html",
+          "source": "Sports Mole"
+        },
+        {
+          "title": "Doubts surround Mukhtar Ali's readiness ahead of A… | Yalla Shoot",
+          "url": "https://www.ysscores.com/en/news/14137738/doubts-surround-mukhtar-alis-readiness-ahead-of-al-ittihad-and-al-taawoun-clash",
+          "source": "YSscores"
+        },
+        {
+          "title": "Al Ittihad Seek 10th League Win Against Al Taawoun in Jeddah",
+          "url": "https://gadget.qoo10.co.id/en/news/al-ittihad-vs-al-taawoun-saudi-pro-league-jeddah/",
+          "source": "gadget.qoo10.co.id"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Contains \"vs\" — commonly a protected mark or event name."
+      ]
+    },
+    {
+      "title": "sandra bullock",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Thu, 31 Dec 2026 10:00:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "Sandra Bullock Settles a 31-Year Debate About Her Classic '90s Hit, Says It \"Is a Christmas Movie\"",
+          "url": "https://www.imdb.com/news/ni66166584/?ref_=nmnw_art_perm",
+          "source": "IMDb"
+        },
+        {
+          "title": "\"To Grow Organic is Hard and Expensive\" : In 2007, Sandra Bullock Bought a $2.72 Million Ranch. She Turned It Into an Organic Avocado Farm",
+          "url": "https://graziamagazine.com/us/articles/to-grow-organic-is-hard-and-expensive-in-2007-sandra-bullock-bought-a-2-72-million-ranch-she-turned-it-into-an-organic-avocado-farm-ga1/",
+          "source": "Grazia"
+        },
+        {
+          "title": "Sandra Bullock confirms While You Were Sleeping is a Christmas film and settles the holiday movie debate",
+          "url": "https://karlobag.eu/en/entertainment/sandra-bullock-confirms-while-you-were-sleeping-is-a-christmas-film-and-settles-ltqld/",
+          "source": "KarloBag.eu"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Contains \"movie\" — commonly a protected mark or event name."
+      ]
+    },
+    {
+      "title": "champagne",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Thu, 31 Dec 2026 09:50:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "How to safely open a champagne bottle",
+          "url": "https://www.cnn.com/2026/12/31/health/champagne-bottle-cork-eye-injury-prevention-wellness",
+          "source": "CNN"
+        },
+        {
+          "title": "Eye Doctors Are Begging People To Stop Doing This on New Year’s Eve",
+          "url": "https://parade.com/health/new-years-eve-eye-injury-eye-doctors",
+          "source": "Parade Magazine"
+        },
+        {
+          "title": "New Year’s Eve warning: Docs say party favorite can cause serious injuries — and permanent blindness",
+          "url": "https://nypost.com/2026/12/31/health/docs-warn-new-years-party-fave-can-cause-permanent-blindness/",
+          "source": "New York Post"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.1,
+      "printable": false,
+      "reasons": [
+        "Contains \"open\" — commonly a protected mark or event name.",
+        "Mainstream news coverage — event-driven, not a durable merch niche."
+      ]
+    },
+    {
+      "title": "jj gabriel",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Thu, 31 Dec 2026 09:40:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "JJ Gabriel transfer: Real Madrid agree deal to sign 16-year-old from Manchester United",
+          "url": "https://www.bbc.com/sport/football/articles/cjy566g6ggvro",
+          "source": "BBC"
+        },
+        {
+          "title": "JJ Gabriel transfer news: Real Madrid agree deal with Manchester United to sign 16-year-old starlet",
+          "url": "https://www.skysports.com/transfer/news/13628940/jj-gabriel-transfer-news-real-madrid-agree-deal-with-manchester-united-to-sign-16-year-old-starlet",
+          "source": "Sky Sports"
+        },
+        {
+          "title": "Real Madrid poach Man Utd wonderkid! Los Blancos agree three-year deal for 16-year-old sensation JJ Gabriel after Old Trafford walkout",
+          "url": "https://ca.sports.yahoo.com/news/real-madrid-poach-man-utd-170807575.html",
+          "source": "Yahoo"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Coverage from skysports.com — league/studio/label IP very likely.",
+        "Mainstream news coverage — event-driven, not a durable merch niche."
+      ]
+    },
+    {
+      "title": "hogmanay",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Thu, 31 Dec 2026 09:40:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "Vikings lead thousands in torchlight procession through Edinburgh",
+          "url": "https://www.bbc.com/news/articles/c60rrzk1dlkno",
+          "source": "BBC"
+        },
+        {
+          "title": "Vikings lead traditional torchlight procession in Scotland",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/vikings-lead-traditional-torchlight-procession-in-scotland",
+          "source": "Al Jazeera"
+        },
+        {
+          "title": "Hogmanay - Alan Sturrock",
+          "url": "https://www.whqr.org/podcast/commentaries/2026-12-31/thanksgiving-or-giving-thanks-alan-sturrock",
+          "source": "WHQR"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.1,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights).",
+        "Mainstream news coverage — event-driven, not a durable merch niche."
+      ]
+    },
+    {
+      "title": "will smith",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Thu, 31 Dec 2026 06:40:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "Duane Martin Says Jada Pinkett Smith Never Instructed Him To Threaten Will Smith's Former Pal",
+          "url": "https://www.yahoo.com/entertainment/celebrity/articles/duane-martin-says-jada-pinkett-213036534.html",
+          "source": "Yahoo"
+        },
+        {
+          "title": "Jada Pinkett Smith Makes New Bid to Dismiss $3 Million Lawsuit",
+          "url": "https://www.lawcommentary.com/articles/jada-pinkett-smith-dismiss-3-million-bilaal-salaam-lawsuit",
+          "source": "Law Commentary"
+        },
+        {
+          "title": "Jada Pinkett Smith Hopeful to be Dismissed from Man’s Defamation Suit",
+          "url": "https://mynewsla.com/courts/2026/12/28/jada-pinkett-smith-seeks-dismissal-of-mans-defamation-suit/",
+          "source": "MyNewsLA.com"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.1,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights).",
+        "Reads as news/current affairs (\"lawsuit\") rather than an aesthetic."
+      ]
+    },
+    {
+      "title": "new york time",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Thu, 31 Dec 2026 05:30:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "Fifty Headlines, One Target: Does The New York Times Have an Elon Musk Problem?",
+          "url": "https://vocal.media/journal/fifty-headlines-one-target-does-the-new-york-times-have-an-elon-musk-problem",
+          "source": "Vocal"
+        },
+        {
+          "title": "Musk says he cut off Anthropic at SpaceX, Tesla over 'tainted data' dispute",
+          "url": "https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30/",
+          "source": "Reuters"
+        },
+        {
+          "title": "Elon Musk’s SpaceX Caught Using Rival AI Models to Train Grok, Report Says",
+          "url": "https://www.forbes.com/sites/maryroeloffs/2026/12/30/spacex-engineers-caught-secretly-training-grok-on-anthropics-claude-report-says/",
+          "source": "Forbes"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.1,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights).",
+        "Mainstream news coverage — event-driven, not a durable merch niche."
+      ]
+    }
+  ],
+  "youtube": [],
+  "printfulBestsellers": [],
+  "etsyNiches": [],
+  "drawBrief": {
+    "generatedFor": "2026-12-31",
+    "basis": "model-inferred",
+    "disclaimer": "Model-inferred design direction, not demand data. Evergreen niches lead; trending searches only modulate them, because daily trending topics are mostly news and sport and rarely make sellable (or legally safe) merch.",
+    "lead": {
+      "niche": "Dark academia",
+      "motifs": [
+        "etched owl",
+        "stacked antique books",
+        "marginalia typography"
+      ],
+      "suggestedProducts": [
+        "poster",
+        "hoodie",
+        "mug"
+      ],
+      "why": "Evergreen rotation.",
+      "market": null
+    },
+    "support": {
+      "niche": "Plant parent",
+      "motifs": [
+        "single-line monstera",
+        "propagation station",
+        "terracotta row"
+      ],
+      "market": null
+    },
+    "blankSuggestion": null,
+    "timelyHooks": [],
+    "timelyHookNote": "No trending search today passed both the printability and trademark-safety filters. That is a normal result — most days, evergreen is the better bet."
+  }
+}
