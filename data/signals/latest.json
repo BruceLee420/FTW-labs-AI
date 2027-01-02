@@ -1,6 +1,6 @@
 {
-  "date": "2027-01-01",
-  "generatedAt": "2027-01-01T18:44:39.374Z",
+  "date": "2027-01-02",
+  "generatedAt": "2027-01-02T17:15:38.142Z",
   "sources": [
     {
       "id": "google_trends_rss:US",
@@ -56,179 +56,26 @@
   },
   "trends": [
     {
-      "title": "donald trump cuban",
-      "traffic": 10000,
-      "trafficLabel": "10000+",
-      "pubDate": "Fri, 1 Jan 2027 10:30:00 -0800",
+      "title": "canadiens kucherov dobson trade idea",
+      "traffic": 5000,
+      "trafficLabel": "5000+",
+      "pubDate": "Sat, 2 Jan 2027 08:00:00 -0800",
       "geo": "CA",
       "newsItems": [
         {
-          "title": "Ottawa not offering flights for Canadians in Cuba after U.S. strikes",
-          "url": "https://globalnews.ca/news/12211243/us-strikes-cuba-canada-flights/",
-          "source": "Global News"
-        },
-        {
-          "title": "Canada's Cuba conundrum: Join Havana and call out U.S. aggression — or hold back to avoid 'triggering' Trump?",
-          "url": "https://www.cbc.ca/news/canada/canada-cuba-us-relations-9.7477717",
-          "source": "CBC"
-        },
-        {
-          "title": "Trump declines to rule out sending troops into Cuba",
-          "url": "https://www.cnn.com/2026/12/31/politics/trump-troops-cuba-attack",
-          "source": "CNN"
-        }
-      ],
-      "trademarkRisk": "medium",
-      "podRelevance": 0.1,
-      "printable": false,
-      "reasons": [
-        "Short proper-noun query — likely a person or brand (likeness/name rights).",
-        "Mainstream news coverage — event-driven, not a durable merch niche."
-      ]
-    },
-    {
-      "title": "donald trump canada",
-      "traffic": 10000,
-      "trafficLabel": "10000+",
-      "pubDate": "Fri, 1 Jan 2027 09:30:00 -0800",
-      "geo": "CA",
-      "newsItems": [
-        {
-          "title": "LeBlanc calls U.S. tariff hikes 'not helpful,' with talks expected to continue over weekend",
-          "url": "https://www.cbc.ca/news/politics/leblanc-trump-tariff-hikes-not-helpful-9.7478911",
-          "source": "CBC"
-        },
-        {
-          "title": "Windsor mayor issues statement responding to Trump’s additional tariffs",
-          "url": "https://www.ctvnews.ca/windsor/article/windsor-mayor-issues-statement-responding-to-trumps-additional-tariffs/",
-          "source": "CTV News"
-        },
-        {
-          "title": "Statement by Prime Minister Carney on proposed U.S. auto tariffs",
-          "url": "https://www.pm.gc.ca/en/news/statements/2026/12/31/statement-prime-minister-carney-proposed-us-auto-tariffs",
-          "source": "Prime Minister of Canada"
-        }
-      ],
-      "trademarkRisk": "medium",
-      "podRelevance": 0.1,
-      "printable": false,
-      "reasons": [
-        "Short proper-noun query — likely a person or brand (likeness/name rights).",
-        "Reads as news/current affairs (\"tariff\") rather than an aesthetic."
-      ]
-    },
-    {
-      "title": "panthers vs predators",
-      "traffic": 2000,
-      "trafficLabel": "2000+",
-      "pubDate": "Fri, 1 Jan 2027 10:10:00 -0800",
-      "geo": "US",
-      "newsItems": [
-        {
-          "title": "Panthers at Predators projected lineups",
-          "url": "https://www.nhl.com/news/florida-panthers-nashville-predators-game-preview-january-1-2027",
-          "source": "NHL.com"
-        },
-        {
-          "title": "Panthers vs Predators Prediction, Pick, NHL Odds for Friday, January 1",
-          "url": "https://sports.yahoo.com/betting/articles/panthers-vs-predators-prediction-pick-155330000.html",
-          "source": "Yahoo Sports"
-        },
-        {
-          "title": "Florida Panthers at Nashville Predators: Game Central, How To Watch, Injury Updates",
-          "url": "https://www.si.com/nhl/predators/onsi/news/florida-panthers-nashville-predators-game-central-how-watch-injury-updates",
-          "source": "Sports Illustrated"
-        }
-      ],
-      "trademarkRisk": "high",
-      "podRelevance": 0,
-      "printable": false,
-      "reasons": [
-        "Coverage from nhl.com — league/studio/label IP very likely."
-      ]
-    },
-    {
-      "title": "the take netflix",
-      "traffic": 2000,
-      "trafficLabel": "2000+",
-      "pubDate": "Fri, 1 Jan 2027 09:50:00 -0800",
-      "geo": "US",
-      "newsItems": [
-        {
-          "title": "Robert Pattinson’s Very R-Rated Heist Thriller Sets Netflix Release Date",
-          "url": "https://collider.com/robert-pattinson-thriller-the-take-release-date-netflix-january-2027/",
-          "source": "Collider"
-        },
-        {
-          "title": "Netflix Brings In James Bond for New 2027 Heist Thriller Releasing in 3 Weeks",
-          "url": "https://www.yahoo.com/entertainment/movies/articles/netflix-brings-james-bond-2027-223012009.html",
-          "source": "Yahoo"
-        },
-        {
-          "title": "Netflix Sets January 15 Debut for Robert Pattinson Heist Thriller",
-          "url": "https://beritajejaring.co.id/en/netflix-take-january-2027-release",
-          "source": "BeritaJejaring.co.id"
-        }
-      ],
-      "trademarkRisk": "medium",
-      "podRelevance": 0.25,
-      "printable": false,
-      "reasons": [
-        "Short proper-noun query — likely a person or brand (likeness/name rights)."
-      ]
-    },
-    {
-      "title": "the take movie",
-      "traffic": 2000,
-      "trafficLabel": "2000+",
-      "pubDate": "Fri, 1 Jan 2027 09:50:00 -0800",
-      "geo": "US",
-      "newsItems": [
-        {
-          "title": "Hollywood Minute: January movies bring action, drama and more",
-          "url": "https://www.cnn.com/2027/01/01/entertainment/video/entertainment-showbiz-hollywood-minute-january-movies-artificial-children-blood-beekeeper-lords-war-tangles-iron-boy-air-bud",
-          "source": "CNN"
-        },
-        {
-          "title": "January Movies Preview: ‘Slayground,’ ‘The Take,’ ‘A Long Winter,’ ‘The Beekeeper 2’ & More",
-          "url": "https://theplaylist.net/january-movies-slayground-the-take-a-long-winter-20270101/",
-          "source": "The Playlist"
-        },
-        {
-          "title": "Poll: Vote For Your Most Anticipated Movies Of January",
-          "url": "https://editorial.rottentomatoes.com/article/most-anticipated-movies-of-january-2027/",
-          "source": "Rotten Tomatoes"
-        }
-      ],
-      "trademarkRisk": "high",
-      "podRelevance": 0,
-      "printable": false,
-      "reasons": [
-        "Contains \"movie\" — commonly a protected mark or event name.",
-        "Mainstream news coverage — event-driven, not a durable merch niche."
-      ]
-    },
-    {
-      "title": "hank brown",
-      "traffic": 2000,
-      "trafficLabel": "2000+",
-      "pubDate": "Fri, 1 Jan 2027 09:40:00 -0800",
-      "geo": "US",
-      "newsItems": [
-        {
-          "title": "The long road for Hank Brown and Iowa CFP stardom",
-          "url": "https://www.espn.com/college-football/story/_/id/50923724/cfp-iowa-hank-brown",
+          "title": "Amid trade request, NHLPA files grievance on behalf of Lightning star Kucherov",
+          "url": "https://www.espn.com/nhl/story/_/id/50941911/nhlpa-files-grievance-behalf-lightning-star-kucherov",
           "source": "ESPN"
         },
         {
-          "title": "Everything Hank Brown Said Ahead of Cotton Bowl Matchup with Notre Dame",
-          "url": "https://247sports.com/college/iowa/longformarticle/everything-hank-brown-said-ahead-of-cotton-bowl-matchup-with-notre-dame-295084821/",
-          "source": "247Sports"
+          "title": "Oilers linked to Nikita Kucherov after Lightning suspends NHL star",
+          "url": "https://sports.yahoo.com/nhl/articles/oilers-linked-nikita-kucherov-lightning-155823629.html",
+          "source": "Yahoo Sports"
         },
         {
-          "title": "From a botched screen to delivering in the CFP, Hank Brown’s story is one of redemption",
-          "url": "https://www.ourquadcities.com/sports/hawkeye-headquarters/from-a-botched-screen-to-delivering-in-the-cfp-hank-browns-story-is-one-of-redemption/",
-          "source": "OurQuadCities"
+          "title": "Hey Bruins fans, want GM Don Sweeney to get a snipah? Well, Nikita Kucherov is that and more.",
+          "url": "https://www.bostonglobe.com/2026/12/31/sports/bruins-nikita-kucherov/",
+          "source": "The Boston Globe"
         }
       ],
       "trademarkRisk": "high",
@@ -239,149 +86,26 @@
       ]
     },
     {
-      "title": "live darts tonight",
-      "traffic": 2000,
-      "trafficLabel": "2000+",
-      "pubDate": "Fri, 1 Jan 2027 10:30:00 -0800",
-      "geo": "GB",
-      "newsItems": [
-        {
-          "title": "World Darts Championship LIVE! Latest scores, highlights with Ross Smith, Luke Humphries, Dave Chisnall in action at Alexandra Palace",
-          "url": "https://www.skysports.com/darts/live-blog/13628306/world-darts-championship-latest-scores-highlights-with-martin-schindler-daryl-gurney-and-gary-anderson-in-action-at-alexandra-palace",
-          "source": "Sky Sports"
-        },
-        {
-          "title": "PDC World Darts Championship results: Bunting beats Van Barneveld; Chisnall and Crabtree win",
-          "url": "https://www.bbc.co.uk/sport/darts/articles/c9zrrnp8zl7yo",
-          "source": "BBC"
-        },
-        {
-          "title": "PDC Darts | Darts Live Scores, Darts Results & Darts Tickets",
-          "url": "https://www.pdc.tv/news/2026/december/30/2026-27-paddy-power-world-darts-championship---day-17-latest/",
-          "source": "PDC"
-        }
-      ],
-      "trademarkRisk": "high",
-      "podRelevance": 0,
-      "printable": false,
-      "reasons": [
-        "Coverage from skysports.com — league/studio/label IP very likely.",
-        "Mainstream news coverage — event-driven, not a durable merch niche."
-      ]
-    },
-    {
-      "title": "nfl mock draft 2027",
-      "traffic": 1000,
-      "trafficLabel": "1000+",
-      "pubDate": "Fri, 1 Jan 2027 09:50:00 -0800",
-      "geo": "US",
-      "newsItems": [
-        {
-          "title": "2027 NFL Mock Draft: Drew Mestemaker Or Austin Simmons No. 1? 4 QBs Go In Top 10",
-          "url": "https://www.foxsports.com/stories/nfl/2027-nfl-mock-draft-drew-mestemaker-austin-simmons-no-1-4-qbs-go-top-10",
-          "source": "FOX Sports"
-        },
-        {
-          "title": "2027 NFL Mock Draft: Six QBs Go in Round 1",
-          "url": "https://www.pff.com/news/2027-nfl-mock-draft-drew-mestemaker-jeremiah-smith-december",
-          "source": "PFF"
-        },
-        {
-          "title": "Dolphins Could Strike Gold by Trading No. 1 Pick in 2027 Draft",
-          "url": "https://sports.yahoo.com/nfl/articles/dolphins-could-strike-gold-trading-200048995.html",
-          "source": "Yahoo Sports"
-        }
-      ],
-      "trademarkRisk": "high",
-      "podRelevance": 0,
-      "printable": false,
-      "reasons": [
-        "Contains \"nfl\" — commonly a protected mark or event name.",
-        "Reads as news/current affairs (\"strike\") rather than an aesthetic."
-      ]
-    },
-    {
-      "title": "daily russian troop losses ukraine",
-      "traffic": 1000,
-      "trafficLabel": "1000+",
-      "pubDate": "Fri, 1 Jan 2027 10:10:00 -0800",
-      "geo": "GB",
-      "newsItems": [
-        {
-          "title": "How Russian war losses grew to one regiment a day",
-          "url": "https://www.telegraph.co.uk/world-news/2027/01/01/how-russian-losses-grew-to-one-regiment-a-day/",
-          "source": "The Telegraph"
-        },
-        {
-          "title": "Nearly five years after Russia launched its offensive in Ukraine, Putin's army struggles to recruit",
-          "url": "https://www.lemonde.fr/en/international/article/2026/12/29/war-in-ukraine-nearly-five-years-after-russia-launched-its-offensive-putin-s-army-struggles-to-recruit_6815206_4.html",
-          "source": "Le Monde.fr"
-        },
-        {
-          "title": "52,000 Lost, 42,000 Mobilized: Zelenskyy Reveals Why Russia’s Army Began Shrinking in 2026",
-          "url": "https://united24media.com/war-in-ukraine/52000-lost-42000-mobilized-zelenskyy-reveals-why-russias-army-began-shrinking-in-2026-25745",
-          "source": "UNITED24 Media"
-        }
-      ],
-      "trademarkRisk": "low",
-      "podRelevance": 0.1,
-      "printable": false,
-      "reasons": [
-        "Reads as news/current affairs (\"war\") rather than an aesthetic."
-      ]
-    },
-    {
-      "title": "bedfordshire police",
-      "traffic": 1000,
-      "trafficLabel": "1000+",
-      "pubDate": "Fri, 1 Jan 2027 10:00:00 -0800",
-      "geo": "GB",
-      "newsItems": [
-        {
-          "title": "Police Christmas cards prompt suspects to hand themselves in",
-          "url": "https://www.theguardian.com/uk-news/2027/jan/01/bedfordshire-police-christmas-cards-prompt-wanted-suspects-to-hand-themselves-in",
-          "source": "The Guardian"
-        },
-        {
-          "title": "Magistrates grant three-month closure order on Bedford town centre cafe Maison Le Vôtre",
-          "url": "https://www.bedfordindependent.co.uk/magistrates-grant-three-month-closure-order-on-bedford-town-centre-cafe-maison-le-votre/",
-          "source": "Bedford Independent"
-        },
-        {
-          "title": "Bedford café Maison Le Vôtre closed for THREE MONTHS following request by police",
-          "url": "https://www.bedfordtoday.co.uk/news/courts/bedford-cafe-maison-le-votre-closed-for-three-months-following-request-by-police-9530758",
-          "source": "Bedford Today"
-        }
-      ],
-      "trademarkRisk": "medium",
-      "podRelevance": 0.1,
-      "printable": false,
-      "reasons": [
-        "Short proper-noun query — likely a person or brand (likeness/name rights).",
-        "Mainstream news coverage — event-driven, not a durable merch niche."
-      ]
-    },
-    {
-      "title": "al-nassr vs al-hilal",
-      "traffic": 1000,
-      "trafficLabel": "1000+",
-      "pubDate": "Fri, 1 Jan 2027 07:50:00 -0800",
+      "title": "liverpool vs coventry",
+      "traffic": 5000,
+      "trafficLabel": "5000+",
+      "pubDate": "Sat, 2 Jan 2027 06:10:00 -0800",
       "geo": "AU",
       "newsItems": [
         {
-          "title": "Al-Nassr vs Al-Hilal Saudi FC - Prediction, where to watch, kick-off time and line-ups 01-01-2027",
-          "url": "https://onefootball.com/en/betting/predictions/al-nassr-vs-al-hilal-saudi-fc-01-01-2027",
-          "source": "OneFootball"
+          "title": "LFC injury update: News on Barcola, Gakpo, Munoz, Van Dijk and more",
+          "url": "https://www.liverpoolfc.com/news/lfc-injury-update-barcola-gakpo-munoz-van-dijk-more",
+          "source": "Liverpool FC"
         },
         {
-          "title": "Golden substitute: Sultan Mandash makes Riyadh derby history with number 10",
-          "url": "https://www.goal.com/en/news/golden-substitute-sultan-mandash-makes-riyadh-derby-history-with-number-10/blt50b4d00202297b23",
+          "title": "Liverpool vs. Coventry LIVE: Premier League score, updates and commentary",
+          "url": "https://www.espn.com.au/football/story/_/id/50944770/liverpool-coventry-live-blog-score-updates-commentary",
+          "source": "ESPN"
+        },
+        {
+          "title": "Andoni Iraola sets Liverpool challenge for 2027 as Reds aim to turn dominance into goals",
+          "url": "https://www.goal.com/en-au/news/andoni-iraola-liverpool-challenge-2027-reds/bltbe05191399d290d3",
           "source": "Goal.com"
-        },
-        {
-          "title": "Al Nassr v Al Hilal: Cristiano Ronaldo chases vital win in New Year's Day Riyadh derby",
-          "url": "https://www.thenationalnews.com/sport/football/2026/12/31/al-nassr-v-al-hilal-cristiano-ronaldo-riyadh-derby-team-news-prediction-and-how-to-watch/",
-          "source": "The National"
         }
       ],
       "trademarkRisk": "high",
@@ -392,296 +116,146 @@
       ]
     },
     {
-      "title": "tony diaz",
-      "traffic": 500,
-      "trafficLabel": "500+",
-      "pubDate": "Fri, 1 Jan 2027 10:20:00 -0800",
+      "title": "real sociedad - osasuna",
+      "traffic": 2000,
+      "trafficLabel": "2000+",
+      "pubDate": "Sat, 2 Jan 2027 08:50:00 -0800",
       "geo": "US",
       "newsItems": [
         {
-          "title": "Tony Diaz’s full circle football career lands him back at AT&T Stadium for the Cotton Bowl",
-          "url": "https://www.thegazette.com/sports/college/iowa-football/tony-diaz-s-full-circle-football-career-lands-him-back-at-at-t-stadium-for/article_699b9f01-3fc8-476f-8886-f23b18935046.html",
+          "title": "Real Sociedad vs Osasuna Prediction, Betting Tips, Lineups & Odds | 02 Jan 2027",
+          "url": "https://www.sportsgambler.com/betting-tips/football/real-sociedad-vs-osasuna-prediction-lineups-odds-2027-01-02/",
+          "source": "Sportsgambler"
+        },
+        {
+          "title": "Preview: Real Sociedad vs Osasuna - prediction, team news, lineups",
+          "url": "https://www.sportsmole.co.uk/football/real-sociedad/preview/real-sociedad-vs-osasuna-prediction-team-news-lineups_612219.html",
+          "source": "Sports Mole"
+        },
+        {
+          "title": "Matarazzo: Jon can face Osasuna in mask; Ochieng not ready; Budimir has 10 goals",
+          "url": "https://m.dongqiudi.com/en/news/570291",
+          "source": "懂球帝"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Contains \"vs\" — commonly a protected mark or event name."
+      ]
+    },
+    {
+      "title": "cavaliers vs hornets",
+      "traffic": 1000,
+      "trafficLabel": "1000+",
+      "pubDate": "Sat, 2 Jan 2027 09:00:00 -0800",
+      "geo": "US",
+      "newsItems": [
+        {
+          "title": "Cavs at Hornets: Preview, how to watch, odds, and injury report",
+          "url": "https://www.fearthesword.com/cavs-injury-report/56152/cavs-at-hornets-preview-how-to-watch-odds-and-injury-report",
+          "source": "Fear The Sword"
+        },
+        {
+          "title": "Cleveland Cavaliers Announce Injury Report vs. Charlotte Hornets (Jan. 2)",
+          "url": "https://sports.yahoo.com/nba/articles/cleveland-cavaliers-announce-injury-report-160158892.html",
+          "source": "Yahoo Sports"
+        },
+        {
+          "title": "Cavaliers vs Hornets Prediction, Pick, NBA Odds for Saturday, January 2",
+          "url": "https://www.actionnetwork.com/nba/cleveland-cavaliers-vs-charlotte-hornets-prediction-pick-nba-odds-for-saturday-january-2",
+          "source": "Action Network"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Contains \"vs\" — commonly a protected mark or event name."
+      ]
+    },
+    {
+      "title": "ohio state vs iowa",
+      "traffic": 1000,
+      "trafficLabel": "1000+",
+      "pubDate": "Sat, 2 Jan 2027 09:00:00 -0800",
+      "geo": "US",
+      "newsItems": [
+        {
+          "title": "What To Watch: Ohio State continues Big Ten play with road trip to Iowa",
+          "url": "https://247sports.com/college/ohio-state/longformarticle/ohio-state-basketball-headed-to-face-iowa-hawkeyes-295155585/",
+          "source": "247Sports"
+        },
+        {
+          "title": "Ohio State at Iowa men’s basketball glance: Time, TV, game notes (1/2/27)",
+          "url": "https://www.thegazette.com/sports/college/iowa-basketball/ohio-state-at-iowa-men-s-basketball-glance-time-tv-game-notes-1-2-27/article_678af2c9-d7cc-4457-bf2b-1b0a7e975096.html",
           "source": "The Gazette"
         },
         {
-          "title": "Toughest test yet awaits Iowa's Tony Diaz, Reece Vander Zee | Leistikow",
-          "url": "https://www.hawkcentral.com/story/sports/college/iowa/football/2026/12/28/iowa-football-wide-receivers-reece-vander-zee-tony-diaz-notre-dame/93381866007/",
-          "source": "Hawk Central"
-        },
-        {
-          "title": "Hawkeyes’ dynamic duo at wide receiver gives them an extra edge",
-          "url": "https://www.ourquadcities.com/sports/hawkeye-headquarters/hawkeyes-dynamic-duo-at-wide-receiver-gives-them-an-extra-edge/",
-          "source": "OurQuadCities"
+          "title": "Columbus Dispatch beat writer Adam Jardy previews Ohio State at Iowa",
+          "url": "https://www.yahoo.com/news/videos/columbus-dispatch-beat-writer-adam-160632929.html",
+          "source": "Yahoo"
         }
       ],
-      "trademarkRisk": "medium",
-      "podRelevance": 0.25,
+      "trademarkRisk": "high",
+      "podRelevance": 0,
       "printable": false,
       "reasons": [
-        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+        "Contains \"vs\" — commonly a protected mark or event name."
       ]
     },
     {
-      "title": "historical drama",
-      "traffic": 500,
-      "trafficLabel": "500+",
-      "pubDate": "Fri, 1 Jan 2027 10:10:00 -0800",
+      "title": "purdue basketball",
+      "traffic": 1000,
+      "trafficLabel": "1000+",
+      "pubDate": "Sat, 2 Jan 2027 09:00:00 -0800",
       "geo": "US",
       "newsItems": [
         {
-          "title": "Netflix's 6-Episode Historical Drama Miniseries Is So Good, It Demands A Rewatch",
-          "url": "https://www.yahoo.com/entertainment/tv/articles/netflixs-6-episode-historical-drama-220021198.html",
-          "source": "Yahoo"
-        },
-        {
-          "title": "10 Years Later, Prime Video's 3-Part Historical Romance Series Is Still a Masterpiece",
-          "url": "https://collider.com/victoria-tv-show-prime-video-historical-romance-masterpiece/",
-          "source": "Collider"
-        },
-        {
-          "title": "Amazon Prime now streaming period drama 'just like Downton Abbey'",
-          "url": "https://www.express.co.uk/entertainment/films/2274788/amazon-prime-now-streaming-period-drama-just-like-downton-abbey",
-          "source": "Daily Express"
-        }
-      ],
-      "trademarkRisk": "medium",
-      "podRelevance": 0.25,
-      "printable": false,
-      "reasons": [
-        "Contains \"episode\" — commonly a protected mark or event name."
-      ]
-    },
-    {
-      "title": "eastenders tonight",
-      "traffic": 500,
-      "trafficLabel": "500+",
-      "pubDate": "Fri, 1 Jan 2027 10:10:00 -0800",
-      "geo": "GB",
-      "newsItems": [
-        {
-          "title": "19 EastEnders flashforward questions answered and 10 we need solved as New Year's Day 2027 finally arrives",
-          "url": "https://www.radiotimes.com/tv/soaps/eastenders/eastenders-flashforward-questions-answered-unanswered-explained-list-newsupdate/",
-          "source": "Radio Times"
-        },
-        {
-          "title": "EastEnders' Callum and Elaine announce their futures as exits loom for two other characters",
-          "url": "https://www.digitalspy.com/soaps/eastenders/a74818734/eastenders-callum-elaine-futures-linda-johnny-exits/",
-          "source": "Digital Spy"
-        },
-        {
-          "title": "Max's New Year end sealed in gun showdown as EastEnders spoilers reveal what happens next",
-          "url": "https://metro.co.uk/2026/12/31/maxs-new-year-end-sealed-gun-showdown-eastenders-spoilers-reveal-happens-next-29867609/",
-          "source": "Metro.co.uk"
-        }
-      ],
-      "trademarkRisk": "medium",
-      "podRelevance": 0.25,
-      "printable": false,
-      "reasons": [
-        "Short proper-noun query — likely a person or brand (likeness/name rights)."
-      ]
-    },
-    {
-      "title": "panthers vs predators",
-      "traffic": 500,
-      "trafficLabel": "500+",
-      "pubDate": "Fri, 1 Jan 2027 10:10:00 -0800",
-      "geo": "CA",
-      "newsItems": [
-        {
-          "title": "PREVIEW: Panthers begin 2027 in Nashville",
-          "url": "https://www.nhl.com/panthers/news/preview-panthers-begin-2027-in-nashville",
-          "source": "NHL.com"
-        },
-        {
-          "title": "Nashville Predators vs Florida Panthers, live updates, lineups, how to watch",
-          "url": "https://sports.yahoo.com/nhl/articles/nashville-predators-vs-florida-panthers-110105706.html",
-          "source": "Yahoo Sports"
-        },
-        {
-          "title": "Predators vs Panthers Prediction 1/1/27 NHL Picks Today | Sports Chat Place",
-          "url": "https://sportschatplace.com/nhl-picks/predators-vs-panthers-prediction-1-1-27-nhl-picks-today/",
-          "source": "Sports Chat Place"
-        }
-      ],
-      "trademarkRisk": "high",
-      "podRelevance": 0,
-      "printable": false,
-      "reasons": [
-        "Coverage from nhl.com — league/studio/label IP very likely."
-      ]
-    },
-    {
-      "title": "cj carr",
-      "traffic": 500,
-      "trafficLabel": "500+",
-      "pubDate": "Fri, 1 Jan 2027 09:30:00 -0800",
-      "geo": "CA",
-      "newsItems": [
-        {
-          "title": "QB Carr '100 percent' in for Irish CFP quarterfinal game with Iowa",
-          "url": "https://www.espn.com/college-football/story/_/id/50933078/cj-carr-notre-dame-cfp-quarterfinal-iowa",
-          "source": "ESPN"
-        },
-        {
-          "title": "CJ Carr’s Family Tree Ties Notre Dame QB to Michigan Roots",
-          "url": "https://heavy.com/sports/college-football/notre-dame-fighting-irish/cj-carr-family-tree-notre-dame-qb-michigan/",
-          "source": "Heavy.com"
-        },
-        {
-          "title": "CJ Carr’s injury status for Cotton Bowl after rumors of back injury",
-          "url": "https://sports.yahoo.com/college-football/articles/cj-carr-injury-status-cotton-154655940.html",
-          "source": "Yahoo Sports"
-        }
-      ],
-      "trademarkRisk": "high",
-      "podRelevance": 0,
-      "printable": false,
-      "reasons": [
-        "Coverage from espn.com — league/studio/label IP very likely."
-      ]
-    },
-    {
-      "title": "temps",
-      "traffic": 500,
-      "trafficLabel": "500+",
-      "pubDate": "Fri, 1 Jan 2027 09:30:00 -0800",
-      "geo": "CA",
-      "newsItems": [
-        {
-          "title": "Météo. Quel temps est-il prévu à Pessac et ses environs le vendredi 1 janvier 2027 ?",
-          "url": "https://www.ouest-france.fr/meteo/nouvelle-aquitaine/pessac-33600/la-meteo-du-jour-a-pessac-dc1d81b5-8f0a-491d-a842-ce12863cef11",
-          "source": "Ouest-France"
-        },
-        {
-          "title": "France : la tempête Éric perturbe l'entrée dans la nouvelle année",
-          "url": "https://www.tvanouvelles.ca/2027/01/01/france--la-tempete-eric-perturbe-lentree-dans-la-nouvelle-annee",
-          "source": "TVA Nouvelles"
-        },
-        {
-          "title": "EN DIRECT, tempête Eric : la Gironde et les Landes sont passés en vigilance rouge pluie-inondation ; des craintes autour des déplacements des vacanciers en montagne",
-          "url": "https://www.lemonde.fr/planete/live/2027/01/01/en-direct-tempete-eric-la-gironde-et-les-landes-sont-passes-en-vigilance-rouge-pluie-inondation-des-craintes-autour-des-deplacements-des-vacanciers-en-montagne_6827295_3244.html",
-          "source": "Le Monde.fr"
-        }
-      ],
-      "trademarkRisk": "medium",
-      "podRelevance": 0.1,
-      "printable": false,
-      "reasons": [
-        "Short proper-noun query — likely a person or brand (likeness/name rights).",
-        "Reads as news/current affairs (\"météo\") rather than an aesthetic."
-      ]
-    },
-    {
-      "title": "australian driving licence",
-      "traffic": 500,
-      "trafficLabel": "500+",
-      "pubDate": "Fri, 1 Jan 2027 07:40:00 -0800",
-      "geo": "AU",
-      "newsItems": [
-        {
-          "title": "Driver's licence rule scrapped in more Australian states from today in nationwide backflip",
-          "url": "https://au.news.yahoo.com/drivers-licence-rule-scrapped-in-more-australian-states-from-today-in-nationwide-backflip-180000598.html",
-          "source": "Yahoo News Australia"
-        },
-        {
-          "title": "Major road rule changes coming in 2027 and what they mean for Australian motorists",
-          "url": "https://7news.com.au/travel/transport/major-road-rule-changes-coming-in-2027-and-what-they-mean-for-australian-motorists-c-23346725",
-          "source": "7NEWS"
-        },
-        {
-          "title": "New overseas driver licence rules take effect across SA",
-          "url": "https://glamadelaide.com.au/new-overseas-driver-licence-rules-take-effect-across-sa/",
-          "source": "Glam Adelaide"
-        }
-      ],
-      "trademarkRisk": "medium",
-      "podRelevance": 0.25,
-      "printable": false,
-      "reasons": [
-        "Short proper-noun query — likely a person or brand (likeness/name rights)."
-      ]
-    },
-    {
-      "title": "bristol city vs west ham",
-      "traffic": 500,
-      "trafficLabel": "500+",
-      "pubDate": "Fri, 1 Jan 2027 06:50:00 -0800",
-      "geo": "AU",
-      "newsItems": [
-        {
-          "title": "Bristol City 1-2 West Ham, Middlesbrough 7-1 Preston, Gabriel ‘fulfilling dream’: football news – live",
-          "url": "https://www.theguardian.com/football/live/2027/jan/01/transfer-window-opens-full-efl-programme-premier-league-news-and-more-football-live?page=with:block-6b37e5668f08571f4744e648",
-          "source": "The Guardian"
-        },
-        {
-          "title": "Match Report | Kanté strikes late to give Hammers winning start to 2027",
-          "url": "https://www.whufc.com/en/news/match-report-or-kante-strikes-late-to-give-hammers-winning-start-to-2027",
-          "source": "West Ham United"
-        },
-        {
-          "title": "Bristol City vs West Ham - Prediction, where to watch, kick-off time and line-ups 01-01-2027",
-          "url": "https://onefootball.com/en/betting/predictions/bristol-city-vs-west-ham-01-01-2027",
-          "source": "OneFootball"
-        }
-      ],
-      "trademarkRisk": "high",
-      "podRelevance": 0,
-      "printable": false,
-      "reasons": [
-        "Coverage from whufc.com — league/studio/label IP very likely.",
-        "Mainstream news coverage — event-driven, not a durable merch niche."
-      ]
-    },
-    {
-      "title": "british royal family 2027 challenges",
-      "traffic": 500,
-      "trafficLabel": "500+",
-      "pubDate": "Fri, 1 Jan 2027 05:30:00 -0800",
-      "geo": "AU",
-      "newsItems": [
-        {
-          "title": "Harry and Meghan’s blueprint for a Great British reset",
-          "url": "https://www.telegraph.co.uk/news/2027/01/01/harry-meghan-blueprint-britain-2027/",
-          "source": "The Telegraph"
-        },
-        {
-          "title": "Prince Harry and Meghan Markle's big move as they prepare for fresh start",
-          "url": "https://www.yahoo.com/entertainment/celebrity/royals/articles/prince-harry-meghan-markles-big-170659480.html",
-          "source": "Yahoo"
-        },
-        {
-          "title": "Inside Meghan Markle and Prince Harry’s most turbulent year ever",
-          "url": "https://www.express.co.uk/news/royal/2276774/inside-meghan-markle-prince-harry-turbulent-year",
-          "source": "Daily Express"
-        }
-      ],
-      "trademarkRisk": "low",
-      "podRelevance": 0.25,
-      "printable": false,
-      "reasons": []
-    },
-    {
-      "title": "tony diaz iowa",
-      "traffic": 200,
-      "trafficLabel": "200+",
-      "pubDate": "Fri, 1 Jan 2027 10:20:00 -0800",
-      "geo": "US",
-      "newsItems": [
-        {
-          "title": "Iowa Defensive Tackle Emmanuel Olagbaju Plans to Enter Transfer Portal",
-          "url": "https://247sports.com/college/iowa/article/iowa-defensive-tackle-emmanuel-olagbaju-plans-to-enter-transfer-portal-294806795/",
+          "title": "Rutgers vs Purdue Preview: How to watch, tv, radio, live thread",
+          "url": "https://247sports.com/college/rutgers/article/rutgers-vs-purdue-preview-how-to-watch-tv-radio-live-thread-295136849/",
           "source": "247Sports"
         },
         {
-          "title": "Iowa Football Transfer Portal Target Already Has Strong Hawkeye Ties",
-          "url": "https://sports.yahoo.com/college-football/articles/iowa-football-transfer-portal-target-122002607.html",
+          "title": "Where to watch Rutgers basketball vs Purdue: Start time Saturday, Jan. 2",
+          "url": "https://www.indystar.com/story/sports/college/purdue/2027/01/01/purdue-basketball-game-tonight-vs-rutgers-where-to-watch-start-time-btn/93443165007/",
+          "source": "IndyStar"
+        },
+        {
+          "title": "Rutgers Basketball vs. Purdue Game Thread",
+          "url": "https://sports.yahoo.com/mens-college-basketball/articles/rutgers-basketball-vs-purdue-game-152824807.html",
           "source": "Yahoo Sports"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Contains \"vs\" — commonly a protected mark or event name."
+      ]
+    },
+    {
+      "title": "mardi gras 2027",
+      "traffic": 1000,
+      "trafficLabel": "1000+",
+      "pubDate": "Sat, 2 Jan 2027 08:50:00 -0800",
+      "geo": "US",
+      "newsItems": [
+        {
+          "title": "Your guide to Mardi Gras 2027 in New Orleans",
+          "url": "https://www.wwltv.com/article/entertainment/events/mardi-gras/your-guide-to-mardi-gras-2027-in-new-orleans/289-bcdc4562-8ad8-43e4-8ef5-26490033da37",
+          "source": "WWLTV.com"
         },
         {
-          "title": "The transfer portal has claimed its first player before Iowa's season officially ends",
-          "url": "https://dearoldgold.com/the-transfer-portal-has-claimed-its-first-player-before-iowa-s-season-officially-ends-01mar9wc19gk",
-          "source": "Dear Old Gold"
+          "title": "Preparations begin for the 2027 Carnival Season",
+          "url": "https://www.wdsu.com/article/preparations-begin-for-the-2027-carnival-season/74828046",
+          "source": "WDSU"
+        },
+        {
+          "title": "From the Editor",
+          "url": "https://www.myneworleans.com/from-the-editor-january-2027/",
+          "source": "New Orleans Magazine"
         }
       ],
       "trademarkRisk": "medium",
@@ -692,114 +266,86 @@
       ]
     },
     {
-      "title": "adria arjona",
-      "traffic": 200,
-      "trafficLabel": "200+",
-      "pubDate": "Fri, 1 Jan 2027 10:20:00 -0800",
+      "title": "texas tech basketball",
+      "traffic": 1000,
+      "trafficLabel": "1000+",
+      "pubDate": "Sat, 2 Jan 2027 08:50:00 -0800",
       "geo": "US",
       "newsItems": [
         {
-          "title": "James Gunn’s Man Of Tomorrow First Look At Adria Arjona’s Mystery Character Unveiled",
-          "url": "https://screenrant.com/superman-man-of-tomorrow-adria-arjona-photo/",
-          "source": "ScreenRant"
+          "title": "Cincinnati vs. Texas Tech: What to watch for as the Bearcats open Big 12 play against the Red Raiders",
+          "url": "https://247sports.com/college/cincinnati/article/cincinnati-vs-texas-tech-what-to-watch-for-as-the-bearcats-open-big-12-play-against-the-red-raiders-295085053/",
+          "source": "247Sports"
         },
         {
-          "title": "Man Of Tomorrow Will Feature [Spoiler] And [Spoiler]; Has Adria Arjona Revealed Who She's Playing?",
-          "url": "https://www.imdb.com/news/ni66173896/?ref_=tt_nwr_2",
-          "source": "IMDb"
+          "title": "Cincinnati puts 11-game win streak on line vs. No. 16 Texas Tech",
+          "url": "https://www.cbssports.com/college-basketball/news/cincinnati-puts-11-game-win-streak-on-line-vs-no-16-texas-tech/",
+          "source": "CBS Sports"
         },
         {
-          "title": "Man Of Tomorrow Will Feature [Spoiler] And [Spoiler]; Has Adria Arjona Revealed Who She's Playing?",
-          "url": "https://comicbookmovie.com/superman/man-of-tomorrow/man-of-tomorrow-will-feature-spoiler-and-spoiler-has-adria-arjona-revealed-who-shes-playing-a231797",
-          "source": "ComicBookMovie.com"
+          "title": "Texas Tech vs Cincinnati Prediction, Odds, Time: Expert College Basketball Picks for Saturday, Jan. 2",
+          "url": "https://www.actionnetwork.com/ncaab/texas-tech-red-raiders-vs-cincinnati-bearcats-prediction-pick-odds-college-basketball-saturday-january-2",
+          "source": "Action Network"
         }
       ],
       "trademarkRisk": "medium",
       "podRelevance": 0.25,
       "printable": false,
       "reasons": [
-        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+        "Contains \"vs\" — commonly a protected mark or event name."
       ]
     },
     {
-      "title": "elon musk spacex shares gift",
-      "traffic": 200,
-      "trafficLabel": "200+",
-      "pubDate": "Fri, 1 Jan 2027 10:10:00 -0800",
-      "geo": "US",
+      "title": "brentford vs palace",
+      "traffic": 1000,
+      "trafficLabel": "1000+",
+      "pubDate": "Sat, 2 Jan 2027 06:50:00 -0800",
+      "geo": "AU",
       "newsItems": [
         {
-          "title": "Musk’s Trump Accounts gift reaches 13 million children. An automatic deposit would reach all 70 million",
-          "url": "https://fortune.com/article/trump-accounts-musk-spacex-stock-automatic-deposit-children/",
-          "source": "Fortune"
+          "title": "[LIVE-TV]*Nottingham vs Fulham LIVE streams from anywhere",
+          "url": "https://steady.page/en/88fa164b-41ea-483e-838c-6275447a4700/posts/5797b8ba-751e-46bf-be7d-f6847f64fff1",
+          "source": "Steady"
         },
         {
-          "title": "Elon Musk Calls It a Gift ‘From Me Personally’: Here’s What June 14 Means for SpaceX Investors",
-          "url": "https://www.barchart.com/story/news/9504481/elon-musk-calls-it-a-gift-from-me-personally-heres-what-june-14-means-for-spacex-investors",
-          "source": "Barchart.com"
+          "title": "[[FREE-REDDIT!] English Premier League 𝐋𝐈ＶＥ Ｆｒｅｅ Ｓｔｒｅａｍｓ Football",
+          "url": "https://buttondown.com/directtv/archive/free-reddit-english-premier-league-live-free/?jgh",
+          "source": "Buttondown"
         },
         {
-          "title": "Bessent, citing Musk’s deposits, says 4 million more Trump Accounts claimed",
-          "url": "https://thehill.com/homenews/administration/6306081-scott-bessent-elon-musk-trump-accounts-claimed/",
-          "source": "The Hill"
-        }
-      ],
-      "trademarkRisk": "low",
-      "podRelevance": 0.25,
-      "printable": false,
-      "reasons": []
-    },
-    {
-      "title": "what time is luke littler playing tonight",
-      "traffic": 200,
-      "trafficLabel": "200+",
-      "pubDate": "Fri, 1 Jan 2027 10:20:00 -0800",
-      "geo": "GB",
-      "newsItems": [
-        {
-          "title": "Darts has a Luke Littler problem",
-          "url": "https://inews.co.uk/sport/luke-littler-world-darts-championship-2-4988585",
-          "source": "The i Paper"
-        },
-        {
-          "title": "Luke Littler targets 9 dart finish in historic world title quest",
-          "url": "https://www.independent.co.uk/bulletin/sport/luke-littler-9-darter-pdc-world-championship-b3110670.html",
-          "source": "The Independent"
-        },
-        {
-          "title": "Luke Littler explains fiery moments in World Darts Championship win over Cor Dekker in fourth round",
-          "url": "https://www.skysports.com/darts/news/13628560/luke-littler-explains-fiery-moments-in-world-darts-championship-win-over-cor-dekker-in-fourth-round",
-          "source": "Sky Sports"
+          "title": "How to watch the Premier League this weekend: TV channels for all five live games",
+          "url": "https://www.squawka.com/en/news/how-to-watch-premier-league-this-weekend-01-01-2027/",
+          "source": "Squawka"
         }
       ],
       "trademarkRisk": "high",
       "podRelevance": 0,
       "printable": false,
       "reasons": [
-        "Coverage from skysports.com — league/studio/label IP very likely."
+        "Contains \"vs\" — commonly a protected mark or event name."
       ]
     },
     {
-      "title": "olivia colman",
-      "traffic": 200,
-      "trafficLabel": "200+",
-      "pubDate": "Fri, 1 Jan 2027 10:10:00 -0800",
+      "title": "arsenal fixtures",
+      "traffic": 500,
+      "trafficLabel": "500+",
+      "pubDate": "Sat, 2 Jan 2027 08:50:00 -0800",
       "geo": "GB",
       "newsItems": [
         {
-          "title": "Olivia Colman Wore Wide-Leg Jeans With a Blazer. One Detail Made Them Look Like Suit Pants",
-          "url": "https://graziamagazine.com/us/articles/olivia-colman-wide-leg-jeans-suit-pants/",
-          "source": "Grazia"
+          "title": "Arteta offers Saka injury update before Christmas fixtures",
+          "url": "https://www.arsenal.com/news/arteta-offers-saka-injury-update-before-christmas-fixtures-ayfxA5V48pYD",
+          "source": "Arsenal.com"
         },
         {
-          "title": "Olivia Colman, 52, used this simple photo habit to improve her diet – try the 3-day method for yourself",
-          "url": "https://www.womenshealthmag.com/uk/food/healthy-eating/a74639134/olivia-colman-food-photo-diary-habit/",
-          "source": "Women's Health"
+          "title": "Arsenal injury update: Saka, Kepa, Lewis-Skelly latest return dates",
+          "url": "https://www.standard.co.uk/sport/football/arsenal-injury-update-saka-kepa-lewisskelly-latest-news-return-dates-b1310354.html",
+          "source": "London Evening Standard"
         },
         {
-          "title": "“Olivia Colman at her best”: 9 \"5-star” TV shows & films to watch on 30 December on ITV, Netflix, BBC & more",
-          "url": "https://www.goodhousekeeping.com/uk/lifestyle/a74747795/best-tv-films-to-watch-30-december/",
-          "source": "Good Housekeeping"
+          "title": "'Part of our DNA' - Mikel Arteta on Bukayo Saka's value and showing teeth",
+          "url": "https://www.goal.com/en/news/mikel-arteta-bukayo-saka-dna-arsenal-legends/blt5b59255c60c7a347",
+          "source": "Goal.com"
         }
       ],
       "trademarkRisk": "medium",
@@ -810,147 +356,26 @@
       ]
     },
     {
-      "title": "the rookie season 9",
-      "traffic": 200,
-      "trafficLabel": "200+",
-      "pubDate": "Fri, 1 Jan 2027 10:10:00 -0800",
-      "geo": "GB",
-      "newsItems": [
-        {
-          "title": "ABC Is Already Lining Up John Nolan's Replacement for The Rookie Season 9",
-          "url": "https://www.cbr.com/abc-the-rookie-setting-up-john-nolan-replacement/",
-          "source": "Comic Book Resources"
-        },
-        {
-          "title": "Nathan Fillion Confirms The Rookie Season 9 Giving Nolan Another Story Change",
-          "url": "https://screenrant.com/the-rookie-season-9-nolan-story-change-dog-partner-nathan-fillion/",
-          "source": "ScreenRant"
-        },
-        {
-          "title": "'The Rookie' S9: Eric Winter On Tim & Lucy's Post-Proposal Nightmare",
-          "url": "https://deadline.com/2026/12/the-rookie-season-9-eric-winter-tim-lucy-interview-1237257957/",
-          "source": "Deadline"
-        }
-      ],
-      "trademarkRisk": "high",
-      "podRelevance": 0,
-      "printable": false,
-      "reasons": [
-        "Contains \"season\" — commonly a protected mark or event name."
-      ]
-    },
-    {
-      "title": "china ai safety draft laws",
-      "traffic": 200,
-      "trafficLabel": "200+",
-      "pubDate": "Fri, 1 Jan 2027 10:10:00 -0800",
-      "geo": "GB",
-      "newsItems": [
-        {
-          "title": "China threatens to destroy AI if it goes rogue",
-          "url": "https://www.telegraph.co.uk/business/2027/01/01/china-threatens-to-destroy-ai-if-it-goes-rogue/",
-          "source": "The Telegraph"
-        },
-        {
-          "title": "China proposes law to curb runaway AI models, raising hope of US safety pact",
-          "url": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact",
-          "source": "The Guardian"
-        },
-        {
-          "title": "China calls on AI developers to ‘control extreme risks’",
-          "url": "https://www.ft.com/content/7d4760de-a28f-4aba-804f-4adae6beb946?syn-25a6b1a6=1",
-          "source": "Financial Times"
-        }
-      ],
-      "trademarkRisk": "low",
-      "podRelevance": 0.1,
-      "printable": false,
-      "reasons": [
-        "Mainstream news coverage — event-driven, not a durable merch niche."
-      ]
-    },
-    {
-      "title": "ben affleck",
-      "traffic": 200,
-      "trafficLabel": "200+",
-      "pubDate": "Fri, 1 Jan 2027 10:10:00 -0800",
-      "geo": "GB",
-      "newsItems": [
-        {
-          "title": "Fans React To Internet Reports That Ben Affleck And Jennifer Lopez Are Hooking Up Again: 'Can't Tell If This Is My Dream Or Nightmare'",
-          "url": "https://www.yahoo.com/entertainment/celebrity/articles/fans-react-internet-reports-ben-120059644.html",
-          "source": "Yahoo"
-        },
-        {
-          "title": "Jennifer Lopez and Ben Affleck Spark Reconciliation Rumors After Divorce as Source Says ‘Their Chemistry Has Always Been Insane’: Experts Weigh In",
-          "url": "https://www.newsbreak.com/ok-magazine-561398/5097739963910-jennifer-lopez-and-ben-affleck-spark-reconciliation-rumors-after-divorce-as-source-says-their-chemistry-has-always-been-insane-experts-weigh-in",
-          "source": "NewsBreak: Local News & Alerts"
-        },
-        {
-          "title": "Jennifer Lopez and Ben Affleck Spark Reconciliation Rumors After Divorce as Source Says 'Their Chemistry Has Always Been Insane': Experts Weigh In",
-          "url": "https://www.aol.com/articles/jennifer-lopez-ben-affleck-spark-180240000.html",
-          "source": "AOL.com"
-        }
-      ],
-      "trademarkRisk": "medium",
-      "podRelevance": 0.25,
-      "printable": false,
-      "reasons": [
-        "Short proper-noun query — likely a person or brand (likeness/name rights)."
-      ]
-    },
-    {
-      "title": "alejandro garnacho",
-      "traffic": 200,
-      "trafficLabel": "200+",
-      "pubDate": "Fri, 1 Jan 2027 10:10:00 -0800",
-      "geo": "GB",
-      "newsItems": [
-        {
-          "title": "Alejandro Garnacho agrees deal with Serie A giants to escape Aston Villa – journalist",
-          "url": "https://www.football365.com/news/alejandro-garnacho-agrees-deal-roma-aston-villa-escape",
-          "source": "Football365"
-        },
-        {
-          "title": "Alejandro Garnacho: Unai Emery says Argentina forward wants to leave Aston Villa in January",
-          "url": "https://www.bbc.co.uk/sport/football/articles/ckx22vxv7l0xo",
-          "source": "BBC"
-        },
-        {
-          "title": "Garnacho says 'yes' to Roma but Chelsea risk repeating £43m Aston Villa transfer mistake",
-          "url": "https://www.sportsmole.co.uk/football/chelsea/transfer-talk/news/garnacho-agrees-roma-move-as-chelsea-risk-repeat-of-gbp43m-mistake_612247.html",
-          "source": "Sports Mole"
-        }
-      ],
-      "trademarkRisk": "medium",
-      "podRelevance": 0.1,
-      "printable": false,
-      "reasons": [
-        "Short proper-noun query — likely a person or brand (likeness/name rights).",
-        "Mainstream news coverage — event-driven, not a durable merch niche."
-      ]
-    },
-    {
-      "title": "burnley vs sheffield united",
-      "traffic": 200,
-      "trafficLabel": "200+",
-      "pubDate": "Fri, 1 Jan 2027 10:00:00 -0800",
+      "title": "bournemouth vs aston villa",
+      "traffic": 500,
+      "trafficLabel": "500+",
+      "pubDate": "Sat, 2 Jan 2027 08:50:00 -0800",
       "geo": "CA",
       "newsItems": [
         {
-          "title": "Burnley v Sheffield United: Championship stats & head-to-head",
-          "url": "https://www.bbc.com/sport/football/live/ck3ww874z2zpt",
+          "title": "Bournemouth vs Aston Villa: Premier League preview, team news, stats & head-to-head",
+          "url": "https://www.bbc.com/sport/football/live/cxm22j7gz4dpt",
           "source": "BBC"
         },
         {
-          "title": "Live Commentary - Burnley vs Sheff Utd | 01.01.2027",
-          "url": "https://www.skysports.com/football/burnley-vs-sheffield-united/live/560788",
-          "source": "Sky Sports"
+          "title": "Aston Villa predicted XI: Will Unai Emery bring João Gomes straight back in?",
+          "url": "https://ca.sports.yahoo.com/news/aston-villa-predicted-xi-unai-063943133.html",
+          "source": "Yahoo"
         },
         {
-          "title": "Pick of the stats: Burnley v Sheffield United",
-          "url": "https://ca.sports.yahoo.com/news/pick-stats-burnley-v-sheffield-114021214.html",
-          "source": "Yahoo"
+          "title": "Premier League predictions & Jones Knows' best bets: Bournemouth vs Aston Villa, Chelsea vs Newcastle and more!",
+          "url": "https://www.skysports.com/football/news/13629103/premier-league-predictions-and-jones-knows-best-bets-leeds-vs-everton-live-on-friday-night-football",
+          "source": "Sky Sports"
         }
       ],
       "trademarkRisk": "high",
@@ -962,87 +387,239 @@
       ]
     },
     {
-      "title": "samsung galaxy s27 ultra price",
-      "traffic": 200,
-      "trafficLabel": "200+",
-      "pubDate": "Fri, 1 Jan 2027 09:40:00 -0800",
+      "title": "mike kelly",
+      "traffic": 500,
+      "trafficLabel": "500+",
+      "pubDate": "Sat, 2 Jan 2027 08:50:00 -0800",
       "geo": "CA",
       "newsItems": [
         {
-          "title": "Galaxy S27 Ultra and Galaxy S27 Pro dummy units show off Samsung's new design - GSMArena.com news",
-          "url": "https://www.gsmarena.com/galaxy_s27_ultra_and_galaxy_s27_pro_dummy_units_show_off_samsungs_new_design-news-76135.php",
-          "source": "GSMArena.com"
+          "title": "Maple Leafs hiring Mike Kelly as assistant coach under Gerald Gallant",
+          "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-hiring-mike-kelly-as-assistant-coach-under-gerald-gallant/",
+          "source": "Sportsnet.ca"
         },
         {
-          "title": "Galaxy S27 Ultra Release Date: Leaker Says 3x Zoom Looks 'Even Worse'",
-          "url": "https://www.forbes.com/sites/paulmonckton/2026/12/30/samsung-galaxy-s27-ultra-3x-zoom-leak/",
-          "source": "Forbes"
+          "title": "Maple Leafs Make Another Coaching Change On Saturday.",
+          "url": "https://sports.yahoo.com/nhl/articles/maple-leafs-another-coaching-change-161314127.html",
+          "source": "Yahoo Sports"
         },
         {
-          "title": "Galaxy S27 Ultra vs Galaxy S26 Ultra: Should You Upgrade?",
-          "url": "https://sammyguru.com/galaxy-s27-ultra-vs-galaxy-s26-ultra/",
-          "source": "SammyGuru"
+          "title": "Report: Leafs hire longtime Gallant assistant Kelly",
+          "url": "https://www.thescore.com/nhl/news/3698956/report-leafs-hire-longtime-gallant-assistant-kelly",
+          "source": "theScore"
         }
       ],
       "trademarkRisk": "medium",
       "podRelevance": 0.25,
       "printable": false,
       "reasons": [
-        "Contains \"vs\" — commonly a protected mark or event name."
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
       ]
     },
     {
-      "title": "college football",
-      "traffic": 200,
-      "trafficLabel": "200+",
-      "pubDate": "Fri, 1 Jan 2027 10:20:00 -0800",
+      "title": "gracie abrams",
+      "traffic": 500,
+      "trafficLabel": "500+",
+      "pubDate": "Sat, 2 Jan 2027 07:30:00 -0800",
       "geo": "AU",
       "newsItems": [
         {
-          "title": "College Football Playoff: Live updates, schedule, scores for the quarterfinals",
-          "url": "https://www.ncaa.com/live-updates/football/fbs/college-football-playoff-live-updates-schedule-scores-quarterfinals",
-          "source": "NCAA.com"
+          "title": "Gracie Abrams announces engagement to actor Paul Mescal",
+          "url": "https://www.bbc.com/news/articles/cqlyygk5gmglo",
+          "source": "BBC"
         },
         {
-          "title": "QB Carr '100 percent' in for Irish CFP quarterfinal game with Iowa",
-          "url": "https://www.espn.com/college-football/story/_/id/50933078/cj-carr-notre-dame-cfp-quarterfinal-iowa",
-          "source": "ESPN"
+          "title": "Paul Mescal and Gracie Abrams Are Engaged After 2 Years of Dating",
+          "url": "https://people.com/paul-mescal-gracie-abrams-engaged-after-2-years-of-dating-photos-11753434",
+          "source": "People.com"
         },
         {
-          "title": "Cotton Bowl tickets remain the CFP’s most expensive as Notre Dame, Iowa quarterfinal kickoff nears",
-          "url": "https://www.foxnews.com/outkick-sports/cotton-bowl-tickets-remain-cfp-most-expensive-notre-dame-iowa-quarterfinal-kickoff-nears",
-          "source": "Fox News"
+          "title": "Gracie Abrams reveals Paul Mescal engagement. See the ring, photos",
+          "url": "https://www.usatoday.com/story/entertainment/celebrities/2027/01/02/paul-mescal-gracie-abrams-engagement-photo-ring/93454167007/",
+          "source": "USA Today"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.1,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights).",
+        "Mainstream news coverage — event-driven, not a durable merch niche."
+      ]
+    },
+    {
+      "title": "sunderland vs hull",
+      "traffic": 500,
+      "trafficLabel": "500+",
+      "pubDate": "Sat, 2 Jan 2027 06:40:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "Sunderland vs Hull City: Team News and Confirmed Lineups for January 2",
+          "url": "https://lastwordonsports.com/football/2027/01/02/sunderland-vs-hull-city-2/",
+          "source": "Last Word On Sports"
+        },
+        {
+          "title": "Football Live Scores: Sunderland AFC vs Hull City, English Premier League, 2026/27 | Nine Wide World of Sports",
+          "url": "https://www.nine.com.au/sport/football/live-scores/sunderland-afc-v-hull-city/epl/190689",
+          "source": "Nine.com.au"
+        },
+        {
+          "title": "Angulo To Play From The Start | 3-4-2-1 Sunderland Predicted Lineup Vs Hull City",
+          "url": "https://onefootball.com/en/news/angulo-to-play-from-the-start-3-4-2-1-sunderland-predicted-lineup-vs-hull-city-44053568",
+          "source": "OneFootball"
         }
       ],
       "trademarkRisk": "high",
       "podRelevance": 0,
       "printable": false,
       "reasons": [
-        "Coverage from ncaa.com — league/studio/label IP very likely.",
+        "Contains \"vs\" — commonly a protected mark or event name."
+      ]
+    },
+    {
+      "title": "jason witten",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Sat, 2 Jan 2027 09:00:00 -0800",
+      "geo": "US",
+      "newsItems": [
+        {
+          "title": "Jason Witten focused on process, but ‘Pandora’s Box has been opened’ with OU offense during Citrus Bowl prep",
+          "url": "https://247sports.com/college/oklahoma/article/pandoras-box-opened-but-jason-witten-focused-on-process-for-ou-in-citrus-bowl-295114243/",
+          "source": "247Sports"
+        },
+        {
+          "title": "Jason Witten's pitch to portal QBs for OU football: 'It's Oklahoma'",
+          "url": "https://www.oklahoman.com/story/sports/college/sooners/2026/12/31/ou-football-offensive-coordinator-jason-witten-portal-qb-recruiting-oklahoma-sooners/93435683007/",
+          "source": "The Oklahoman"
+        },
+        {
+          "title": "Jason Witten explains his pitch to future quarterbacks at Oklahoma",
+          "url": "https://www.on3.com/teams/oklahoma-sooners/news/jason-witten-explains-his-pitch-to-future-quarterbacks-at-oklahoma/",
+          "source": "On3"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "football games on today",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Sat, 2 Jan 2027 09:00:00 -0800",
+      "geo": "US",
+      "newsItems": [
+        {
+          "title": "Are there NFL games today on Saturday? Schedule, TV channels for Week 17",
+          "url": "https://www.democratandchronicle.com/story/sports/football/nfl/2027/01/02/nfl-games-today-saturday-january-2-schedule-tv-channels/93453781007/",
+          "source": "Democrat and Chronicle"
+        },
+        {
+          "title": "How to watch NFL Week 17 Saturday doubleheader on NBC and Peacock",
+          "url": "https://www.nbcwashington.com/news/sports/nfl/saturday-doubleheader-week-17-watch-stream-commanders-jaguars-chiefs-chargers/4200466/",
+          "source": "NBC4 Washington"
+        },
+        {
+          "title": "NFL Week 17 schedule rankings: 5 weekend games that could decide this season’s awards",
+          "url": "https://www.nytimes.com/athletic/7895351/2027/01/02/nfl-week-17-schedule-mvp-award-race/",
+          "source": "The New York Times"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.1,
+      "printable": false,
+      "reasons": [
+        "Contains \"season\" — commonly a protected mark or event name.",
         "Mainstream news coverage — event-driven, not a durable merch niche."
       ]
     },
     {
-      "title": "championship",
+      "title": "azerbaijan",
       "traffic": 200,
       "trafficLabel": "200+",
-      "pubDate": "Fri, 1 Jan 2027 07:50:00 -0800",
-      "geo": "AU",
+      "pubDate": "Sat, 2 Jan 2027 09:00:00 -0800",
+      "geo": "US",
       "newsItems": [
         {
-          "title": "Middlesbrough 7-1 Preston: Championship leaders run riot",
-          "url": "https://www.bbc.com/sport/football/live/cm4gg762v334t",
+          "title": "Kyrgyzstan Urges Immediate Halt to Military Escalation in Middle East",
+          "url": "https://caspianpost.com/kyrgyzstan/kyrgyzstan-urges-immediate-halt-to-military-escalation-in-middle-east",
+          "source": "Caspian Post"
+        },
+        {
+          "title": "Azerbaijan expresses ‘deep concern’ over fresh US-Israeli attacks on Iran",
+          "url": "https://www.anews.com.tr/world/2027/01/02/azerbaijan-expresses-deep-concern-over-fresh-us-israeli-attacks-on-iran",
+          "source": "A News"
+        },
+        {
+          "title": "Top stories update",
+          "url": "https://azertag.az/en/xeber/top_stories_update-4577907",
+          "source": "Azərtac"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "world juniors schedule",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Sat, 2 Jan 2027 09:00:00 -0800",
+      "geo": "US",
+      "newsItems": [
+        {
+          "title": "2027 World Junior quarter-finals preview",
+          "url": "https://www.iihf.com/news-press-releases/2027-world-junior-quarter-finals-preview",
+          "source": "IIHF"
+        },
+        {
+          "title": "World juniors hockey quarterfinals predictions: Who advances to semis?",
+          "url": "https://www.usatoday.com/story/sports/hockey/juniors/2027/01/02/world-juniors-hockey-predictions-quarterfinals/93449493007/",
+          "source": "USA Today"
+        },
+        {
+          "title": "On Tap: 2027 World Junior Championship quarterfinals",
+          "url": "https://www.nhl.com/news/topic/world-junior-championship/on-tap-world-junior-championship-news-and-notes-january-2-2027",
+          "source": "NHL.com"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Coverage from nhl.com — league/studio/label IP very likely.",
+        "Mainstream news coverage — event-driven, not a durable merch niche."
+      ]
+    },
+    {
+      "title": "axel disasi",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Sat, 2 Jan 2027 09:00:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "Premier League: Crystal Palace v Arsenal - Thomas Frank post-match interview",
+          "url": "https://www.bbc.co.uk/sport/football/videos/cqkggnrgrx58o",
           "source": "BBC"
         },
         {
-          "title": "Championship roundup: Middlesbrough tighten grip at top with 7-1 mauling of Preston",
-          "url": "https://www.theguardian.com/football/2027/jan/01/championship-roundup-millwall-wolves-middlesbrough-southampton-west-ham",
-          "source": "The Guardian"
+          "title": "Arsenal's draw with Palace another sign that their defense is starting to falter",
+          "url": "https://www.espn.co.uk/football/story/_/id/50895000/arsenal-crystal-palace-premier-league-defence-fallible",
+          "source": "ESPN"
         },
         {
-          "title": "Match Review: Boro 7 Preston North End 1",
-          "url": "https://www.mfc.co.uk/news/2027/january/01/match-review--boro-7-preston-north-end-1/",
-          "source": "Middlesbrough FC"
+          "title": "Every word from Mikel Arteta's post-Crystal Palace presser",
+          "url": "https://www.arsenal.com/news/every-word-from-mikel-artetas-post-crystal-palace-presser-adzmF4b9KoZU",
+          "source": "Arsenal.com"
         }
       ],
       "trademarkRisk": "medium",
@@ -1054,112 +631,26 @@
       ]
     },
     {
-      "title": "wrexham vs bolton",
+      "title": "real sociedad vs osasuna",
       "traffic": 200,
       "trafficLabel": "200+",
-      "pubDate": "Fri, 1 Jan 2027 07:20:00 -0800",
-      "geo": "AU",
+      "pubDate": "Sat, 2 Jan 2027 09:00:00 -0800",
+      "geo": "GB",
       "newsItems": [
         {
-          "title": "Wrexham 1-2 Bolton: Trotters rise into top half of Championship with win",
-          "url": "https://www.bbc.com/sport/football/live/cq8jj8w13wk8t",
-          "source": "BBC"
+          "title": "Preview: Real Sociedad vs Osasuna - prediction, team news, lineups",
+          "url": "https://www.sportsmole.co.uk/football/real-sociedad/preview/real-sociedad-vs-osasuna-prediction-team-news-lineups_612219.html",
+          "source": "Sports Mole"
         },
         {
-          "title": "Wrexham 1-2 Bolton (Jan 1, 2027) Game Analysis",
-          "url": "https://www.espn.com/soccer/report/_/gameId/401880564",
-          "source": "ESPN"
+          "title": "Real Sociedad vs Osasuna Prediction, Betting Tips, Lineups & Odds | 02 Jan 2027",
+          "url": "https://www.sportsgambler.com/betting-tips/football/real-sociedad-vs-osasuna-prediction-lineups-odds-2027-01-02/",
+          "source": "Sportsgambler"
         },
         {
-          "title": "Wrexham news: Forward struggles caught up with Red Dragons - Parkinson",
-          "url": "https://www.bbc.co.uk/sport/football/articles/ck8dd1gmpqmlo",
-          "source": "BBC"
-        }
-      ],
-      "trademarkRisk": "high",
-      "podRelevance": 0,
-      "printable": false,
-      "reasons": [
-        "Coverage from espn.com — league/studio/label IP very likely.",
-        "Mainstream news coverage — event-driven, not a durable merch niche."
-      ]
-    },
-    {
-      "title": "robinio vaz",
-      "traffic": 200,
-      "trafficLabel": "200+",
-      "pubDate": "Fri, 1 Jan 2027 04:30:00 -0800",
-      "geo": "AU",
-      "newsItems": [
-        {
-          "title": "Premier League striker goes AWOL, manager: 'I haven't seen him'",
-          "url": "https://www.espn.com.au/football/story/_/id/50936181/hull-city-robinio-vaz-sergej-jakirovic",
-          "source": "ESPN"
-        },
-        {
-          "title": "\"I don't know where he is\" - Hull City boss Sergej Jakirovic slams AWOL striker after 13-DAYS disappearance",
-          "url": "https://www.goal.com/en-au/news/hull-city-sergej-jakirovic-robinio-vaz-awol-13-days/blt71c314f54daac08a",
-          "source": "Goal.com"
-        }
-      ],
-      "trademarkRisk": "medium",
-      "podRelevance": 0.25,
-      "printable": false,
-      "reasons": [
-        "Contains \"city\" — commonly a protected mark or event name."
-      ]
-    },
-    {
-      "title": "jesse palmer",
-      "traffic": 100,
-      "trafficLabel": "100+",
-      "pubDate": "Fri, 1 Jan 2027 10:20:00 -0800",
-      "geo": "CA",
-      "newsItems": [
-        {
-          "title": "What happens to 'The Bachelor' filming if Sam Hartman and Commanders reach Payoffs?",
-          "url": "https://www.geo.tv/latest/697288-what-happens-to-the-bachelor-filming-if-sam-hartman-team-reach-payoffs",
-          "source": "Geo News"
-        },
-        {
-          "title": "Jesse Palmer teases ‘unbelievable’ new Bachelor season after 2026 franchise hiatus",
-          "url": "https://www.newsbreak.com/the-mirror-us-1900780/5095338121612-jesse-palmer-teases-unbelievable-new-bachelor-season-after-2026-franchise-hiatus",
-          "source": "NewsBreak: Local News & Alerts"
-        },
-        {
-          "title": "Jesse Palmer Predicts NFL Teammates Will Roast Sam Hartman",
-          "url": "https://cwibc.co.id/en/palmer-predicts-hartman-teammate-reaction",
-          "source": "cwibc.co.id"
-        }
-      ],
-      "trademarkRisk": "medium",
-      "podRelevance": 0.25,
-      "printable": false,
-      "reasons": [
-        "Contains \"season\" — commonly a protected mark or event name."
-      ]
-    },
-    {
-      "title": "al ahly vs suez petrojet",
-      "traffic": 100,
-      "trafficLabel": "100+",
-      "pubDate": "Fri, 1 Jan 2027 09:40:00 -0800",
-      "geo": "CA",
-      "newsItems": [
-        {
-          "title": "Al Ahly SC vs Suez Petrojet prediction and betting tips 01 January 2027",
-          "url": "https://dailysports.net/predictions/al-ahly-have-not-lost-to-petrojet-in-eight-years-al-ahly-vs-petrojet-prediction/",
-          "source": "Dailysports"
-        },
-        {
-          "title": "Yasser Ibrahim and Omar El Saai give Qomsan new options for Al Ahly cup tie",
-          "url": "https://jadwallive.com/en/news/23871",
-          "source": "jadwallive.com"
-        },
-        {
-          "title": "Egypt Cup quarter-final schedule confirmed after Al Ahly defeat Petrojet",
-          "url": "https://foot-africa.com/en/news/egypt-cup-quarter-final-schedule-confirmed-after-al-ahly-defeat-petrojet-1465001/",
-          "source": "Foot-Africa.com"
+          "title": "Real Sociedad - CA Osasuna Live - La Liga: Football Scores & Highlights - 02/01/2027",
+          "url": "https://www.tntsports.co.uk/football/la-liga/2026-2027/real-sociedad-ca-osasuna_mtc21891242/live.shtml",
+          "source": "TNT Sports"
         }
       ],
       "trademarkRisk": "high",
@@ -1170,56 +661,118 @@
       ]
     },
     {
-      "title": "kelowna",
-      "traffic": 100,
-      "trafficLabel": "100+",
-      "pubDate": "Fri, 1 Jan 2027 09:40:00 -0800",
-      "geo": "CA",
+      "title": "dominik szoboszlai",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Sat, 2 Jan 2027 09:00:00 -0800",
+      "geo": "GB",
       "newsItems": [
         {
-          "title": "Polar Bear Swims taking place around the Okanagan",
-          "url": "https://www.castanet.net/news/Kelowna/642658/Polar-Bear-Swims-taking-place-around-the-Okanagan",
-          "source": "Castanet"
+          "title": "Liverpool Fans Want ‘Dreadful’ Ace Sold After Narrow Win vs Coventry City",
+          "url": "https://www.givemesport.com/liverpool-fans-want-dreadful-ace-sold-coventry-dominik-szoboszlai/",
+          "source": "GiveMeSport"
         },
         {
-          "title": "Kelowna crisis line responders available around the clock over the holidays",
-          "url": "https://www.castanet.net/news/Kelowna/642094/Kelowna-crisis-line-responders-available-around-the-clock-over-the-holidays",
-          "source": "Castanet"
+          "title": "Liverpool vs Coventry City: Premier League preview, team news, stats & head-to-head",
+          "url": "https://www.bbc.co.uk/sport/football/live/cm0eegnjp1jyt",
+          "source": "BBC"
         },
         {
-          "title": "Dozens of signed NHL jerseys stolen from B.C. car dealership, RCMP say",
-          "url": "https://www.ctvnews.ca/vancouver/article/dozens-of-signed-nhl-jerseys-stolen-from-bc-car-dealership-rcmp-say/",
-          "source": "CTV News"
+          "title": "Liverpool 2, Coventry City 1- Match Recap: Mac Allister’s Late Goal Wins It",
+          "url": "https://liverpooloffside.sbnation.com/english-premier-league/86251/liverpool-2-coventry-city-1-match-recap-mac-allister-nyoni-epl-2027-report-goals",
+          "source": "The Liverpool Offside"
         }
       ],
       "trademarkRisk": "medium",
-      "podRelevance": 0.25,
+      "podRelevance": 0.1,
       "printable": false,
       "reasons": [
-        "Contains \"nhl\" — commonly a protected mark or event name."
+        "Contains \"vs\" — commonly a protected mark or event name.",
+        "Mainstream news coverage — event-driven, not a durable merch niche."
       ]
     },
     {
-      "title": "twitch",
-      "traffic": 100,
-      "trafficLabel": "100+",
-      "pubDate": "Fri, 1 Jan 2027 08:10:00 -0800",
-      "geo": "AU",
+      "title": "cardiff rugby vs ospreys",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Sat, 2 Jan 2027 08:50:00 -0800",
+      "geo": "GB",
       "newsItems": [
         {
-          "title": "Twitch streamers rake in thousands from 24/7 reruns dubbed “free money”",
-          "url": "https://www.dexerto.com/twitch/twitch-streamers-rake-in-thousands-from-24-7-reruns-dubbed-free-money-3440050/",
-          "source": "Dexerto"
+          "title": "Cardiff recall Wilde from Ospreys ahead of Welsh derby",
+          "url": "https://www.bbc.com/sport/rugby-union/articles/c3y005vkxr2lo",
+          "source": "BBC"
         },
         {
-          "title": "Old streams, new money",
-          "url": "https://www.tubefilter.com/newsletter/old-streams-new-money/",
-          "source": "Tubefilter"
+          "title": "Clwb Rygbi on S4C HD: full details and when it's on",
+          "url": "https://www.tvguide.co.uk/schedule/a2f48ff7-a48b-55d9-ba6e-e96256502434/clwb-rygbi",
+          "source": "TVGuide.co.uk"
         },
         {
-          "title": "Why does Asmongold want Twitch to ban 24/7 rerun channels? Streamer explains how they are harming the pla",
-          "url": "https://timesofindia.indiatimes.com/world/us-streamers/why-does-asmongold-want-twitch-to-ban-24/7-rerun-channels-streamer-explains-how-they-are-harming-the-platform/articleshow/137204253.cms",
-          "source": "The Times of India"
+          "title": "!$>[LIVE!#NOW]* Cardiff Rugby vs Ospreys Live Free Rugby Football January 2, 2027",
+          "url": "https://steady.page/en/foxtvlive/posts/17949b4d-4108-4a46-ac27-2cc0971e3307",
+          "source": "Steady"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Contains \"vs\" — commonly a protected mark or event name.",
+        "Mainstream news coverage — event-driven, not a durable merch niche."
+      ]
+    },
+    {
+      "title": "bukayo saka",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Sat, 2 Jan 2027 08:50:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "Team news: Saka returns to squad for Ipswich clash",
+          "url": "https://www.arsenal.com/news/team-news-saka-returns-to-squad-for-ipswich-clash-alpaf6F8nyEA",
+          "source": "Arsenal.com"
+        },
+        {
+          "title": "Bukayo Saka: Arsenal boss Mikel Arteta reveals England forward could return from injury against Ipswich on Saturday",
+          "url": "https://www.skysports.com/football/news/13628882/bukayo-saka-arsenal-boss-mikel-arteta-reveals-england-forward-could-return-from-injury-against-ipswich-on-saturday",
+          "source": "Sky Sports"
+        },
+        {
+          "title": "Bukayo Saka injury update as Arsenal stars spotted ahead of Ipswich game",
+          "url": "https://www.standard.co.uk/sport/football/arsenal-fc-saka-injury-update-b1310914.html",
+          "source": "London Evening Standard"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Coverage from skysports.com — league/studio/label IP very likely."
+      ]
+    },
+    {
+      "title": "angelina jolie",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Sat, 2 Jan 2027 08:50:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "Exclusive | Brad Pitt’s nasty legal battle over Angelina Jolie’s Miraval winery sale takes shocking new turn",
+          "url": "https://pagesix.com/2026/12/31/celebrity-news/brad-pitts-nasty-legal-battle-over-angelina-jolies-miraval-winery-sale-takes-shocking-new-turn/",
+          "source": "Page Six"
+        },
+        {
+          "title": "Brad Pitt drops claim in $64 million winery fight with billionaire Yuri Shefler",
+          "url": "https://www.billionaires.africa/2027/01/02/brad-pitt-drops-claim-in-64-million-winery-fight-with-billionaire-yuri-shefler/",
+          "source": "Billionaires.Africa"
+        },
+        {
+          "title": "Brad Pitt’s major win against Angelina Jolie sparks fresh hope of reunion with estranged kids – as biggest regret is revealed",
+          "url": "https://uk.style.yahoo.com/brad-pitt-major-win-against-120000482.html",
+          "source": "Yahoo Life UK"
         }
       ],
       "trademarkRisk": "medium",
@@ -1230,26 +783,88 @@
       ]
     },
     {
-      "title": "neom vs al-ahli",
-      "traffic": 100,
-      "trafficLabel": "100+",
-      "pubDate": "Fri, 1 Jan 2027 07:10:00 -0800",
-      "geo": "AU",
+      "title": "glasgow warriors",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Sat, 2 Jan 2027 08:50:00 -0800",
+      "geo": "GB",
       "newsItems": [
         {
-          "title": "Last-Minute-Ausgleich für Neom nach VAR-Wahnsinn um Ex-Bochumer Masouras! | Neom SC - Al-Ahli",
-          "url": "https://onefootball.com/en/video/last-minute-ausgleich-fuer-neom-nach-var-wahnsinn-um-ex-bochumer-masouras-neom-sc-al-ahli-44056452",
-          "source": "OneFootball"
+          "title": "Eight changes ahead of Zebre Parma trip",
+          "url": "https://glasgowwarriors.org/news-and-features/eight-changes-ahead-of-zebre-parma-trip/",
+          "source": "Glasgow Warriors"
         },
         {
-          "title": "Prediction NEOM SC vs Al Ahli: analysis, odds and betting tips",
-          "url": "https://betmines.com/match-preview/neom-sc-vs-al-ahli-prediction-match-preview-and-analysis-pro-league-01-01-2027",
-          "source": "BetMines"
+          "title": "LIVESTREAMs!!FREE*Dragons vs Scarlets Live STreams Free On January, 02, 2027",
+          "url": "https://buttondown.com/digitalmedia/archive/livestreamsfreedragons-vs-scarlets-live-streams/",
+          "source": "Buttondown"
         },
         {
-          "title": "NEOM SC releases tickets for match against Al-Ahli",
-          "url": "https://www.ysscores.com/en/news/14136807/neom-sc-releases-tickets-for-match-against-al-ahli",
-          "source": "YSscores"
+          "title": "【WATCHLIVE】FREE]Saracens vs Bath Rugby Live fREE On RUGBY",
+          "url": "https://steady.page/en/live-free-streaming/posts/3ccda0de-dd2b-412b-a39e-26750b7d244d",
+          "source": "Steady"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Contains \"vs\" — commonly a protected mark or event name."
+      ]
+    },
+    {
+      "title": "democrats congress",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Sat, 2 Jan 2027 09:00:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "U.S. Congress set to transfer power on Sunday. Some experts express worry for the future",
+          "url": "https://www.ctvnews.ca/world/article/us-congress-set-to-transfer-power-on-sunday-some-experts-express-worry-for-the-future/",
+          "source": "CTV News"
+        },
+        {
+          "title": "Democrats’ First Targets as They Take Charge: Wars, Healthcare and Trump",
+          "url": "https://www.wsj.com/politics/policy/democrats-first-targets-as-they-take-charge-wars-healthcare-and-trump-d962285a",
+          "source": "WSJ"
+        },
+        {
+          "title": "The first day of the Democratic Congress will go like this",
+          "url": "https://www.politico.com/news/2027/01/01/democratic-congress-first-day-01231639",
+          "source": "Politico"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights).",
+        "Mainstream news coverage — event-driven, not a durable merch niche.",
+        "Reads as news/current affairs (\"congress\") rather than an aesthetic."
+      ]
+    },
+    {
+      "title": "roma vs frosinone",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Sat, 2 Jan 2027 09:00:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "Probable Formation: Roma vs Frosinone",
+          "url": "https://www.chiesaditotti.com/roma-matchday-coverage/44851/probable-formation-roma-vs-frosinone",
+          "source": "Chiesa Di Totti"
+        },
+        {
+          "title": "Licensable picture: Serie A - AS Roma v Frosinone",
+          "url": "https://www.reutersconnect.com/item/serie-a-as-roma-v-frosinone/dGFnOnJldXRlcnMuY29tLDIwMjc6bmV3c21sX1VQMUVOMTIxOVZVUlQ",
+          "source": "Reuters Connect"
+        },
+        {
+          "title": "Mario Hermoso Injury: Ruled out for Frosinone match",
+          "url": "https://www.rotowire.com/soccer/headlines/mario-hermoso-injury-ruled-out-for-frosinone-match-556119",
+          "source": "RotoWire"
         }
       ],
       "trademarkRisk": "high",
@@ -1258,36 +873,432 @@
       "reasons": [
         "Contains \"vs\" — commonly a protected mark or event name."
       ]
+    },
+    {
+      "title": "arsenal f.c.",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Sat, 2 Jan 2027 08:40:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "Fulham 1-2 Arsenal: Arsenal move six points clear at top of Premier League",
+          "url": "https://www.bbc.com/sport/football/live/cqj66z19e67gt",
+          "source": "BBC"
+        },
+        {
+          "title": "Premier League roundup: Man U moves further away from relegation zone",
+          "url": "https://www.sportsnet.ca/premier-league/article/premier-league-roundup-man-u-moves-further-away-from-relegation-zone/",
+          "source": "Sportsnet.ca"
+        },
+        {
+          "title": "Bench Cam: Watch Mikel's Fulham reactions",
+          "url": "https://www.arsenal.com/news/bench-cam-watch-mikels-fulham-reactions-aH3Fj6V4mcWY",
+          "source": "Arsenal.com"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.1,
+      "printable": false,
+      "reasons": [
+        "Contains \"premier league\" — commonly a protected mark or event name.",
+        "Mainstream news coverage — event-driven, not a durable merch niche."
+      ]
+    },
+    {
+      "title": "al wasl vs al nasr",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Sat, 2 Jan 2027 08:30:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "How to get Al-Wasl vs Al-Nasr SC tickets: ADNOC Pro League prices, fixture information, last-minute sales & more",
+          "url": "https://www.goal.com/en-za/tickets-travel/match/al-wasl-al-nasr-sc-tickets/A~blt53445bfbca5be9f5",
+          "source": "Goal.com"
+        },
+        {
+          "title": "How to get Ajman vs Al-Nasr SC tickets: ADNOC Pro League prices, fixture information, last-minute sales & more",
+          "url": "https://www.goal.com/en-ae/tickets-travel/match/ajman-al-nasr-sc-tickets/A~blt62bc5c43b8799e07",
+          "source": "Goal.com"
+        },
+        {
+          "title": "Today’s match schedule and TV channels: Al Wasl host Al Nasr as Espanyol face Barcelona",
+          "url": "https://www.voiceofemirates.com/en/sport/2027/01/02/todays-match-schedule-and-tv-channels-al-wasl-host-al-nasr-as-espanyol-face-barcelona/",
+          "source": "صوت الإمارات"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Contains \"vs\" — commonly a protected mark or event name."
+      ]
+    },
+    {
+      "title": "bournemouth vs aston villa",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Sat, 2 Jan 2027 08:50:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "Watch AFC Bournemouth vs Aston Villa live today: Who is broadcasting the match on TV and via live stream?",
+          "url": "https://www.goal.com/en-au/news/live-stream-online-tv-where-to-watch-afc-bournemouth-v-aston-villa/blt2a15d3b45de3bbdb",
+          "source": "Goal.com"
+        },
+        {
+          "title": "Football Live Scores: AFC Bournemouth vs Aston Villa, English Premier League, 2026/27 | Nine Wide World of Sports",
+          "url": "https://www.nine.com.au/sport/football/live-scores/afc-bournemouth-v-aston-villa/epl/190681",
+          "source": "Nine.com.au"
+        },
+        {
+          "title": "Alysson to score anytime vs Bournemouth: Backing the Brazilian at 16/5 (4.20) carries real value",
+          "url": "https://footballwhispers.com/blog/alysson-to-score-anytime-vs-bournemouth-backing-the-brazilian-at-carries-real-value/",
+          "source": "Football Whispers"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Contains \"vs\" — commonly a protected mark or event name."
+      ]
+    },
+    {
+      "title": "premier league standings",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Sat, 2 Jan 2027 08:50:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "Supercomputer Predicts Final Premier League Standings on New Year’s Day",
+          "url": "https://www.si.com/soccer/supercomputer-predicts-final-premier-league-standings-new-year-day-2027",
+          "source": "Sports Illustrated"
+        },
+        {
+          "title": "Supercomputer Predicted Entire 2026-27 Premier League Table in August - Man Utd 4th",
+          "url": "https://www.givemesport.com/supercomputer-predicted-entire-2026-27-premier-league-table-august/",
+          "source": "GiveMeSport"
+        },
+        {
+          "title": "EPL Predictions: Arsenal backed to win as Chelsea, Manchester United and City face tight tests",
+          "url": "https://k24.digital/sports/epl/epl-predictions-arsenal-backed-to-win-as-chelsea-manchester-united-and-city-face-tight-tests",
+          "source": "K24 Digital"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Contains \"united\" — commonly a protected mark or event name."
+      ]
+    },
+    {
+      "title": "nottm forest vs fulham",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Sat, 2 Jan 2027 07:10:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "Nottingham Forest vs Fulham - Prediction, where to watch, kick-off time and line-ups 02-01-2027",
+          "url": "https://onefootball.com/en/betting/predictions/nottingham-forest-vs-fulham-02-01-2027",
+          "source": "OneFootball"
+        },
+        {
+          "title": "𝚆𝙰𝚃𝙲𝙷.SOCCER ‍‍‍Nottingham Forest vs Fulham Game PREMIER LEAGUE…",
+          "url": "https://steady.page/en/ussports/posts/1984ecfa-5159-4d3b-946e-13412fbfa0cd",
+          "source": "Steady"
+        },
+        {
+          "title": "Football Live Scores: Nottingham Forest vs Fulham, English Premier League, 2026/27 | Nine Wide World of Sports",
+          "url": "https://www.nine.com.au/sport/football/live-scores/nottingham-forest-v-fulham/epl/190688",
+          "source": "Nine.com.au"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0.5,
+      "printable": false,
+      "reasons": [
+        "Contains \"vs\" — commonly a protected mark or event name.",
+        "Matches print-on-demand vocabulary (\"forest\")."
+      ]
+    },
+    {
+      "title": "fiorentina vs lazio",
+      "traffic": 200,
+      "trafficLabel": "200+",
+      "pubDate": "Sat, 2 Jan 2027 06:20:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "European football: Fiorentina stun leaders Lazio; Atlético edge past Rayo",
+          "url": "https://www.theguardian.com/football/2027/jan/02/european-football-fiorentina-lazio-roma-barcelona-milan",
+          "source": "The Guardian"
+        },
+        {
+          "title": "Watch Fiorentina vs Lazio live today: TV channel and live stream",
+          "url": "https://www.goal.com/en-au/news/watch-fiorentina-vs-lazio-live-today-tv-channel-and-live-stream/blt7679f4dbbfda1632",
+          "source": "Goal.com"
+        },
+        {
+          "title": "Vanoli's team doubts: only Pellegrino certain, midfield spot up for grabs",
+          "url": "https://onefootball.com/en/news/vanolis-team-doubts-only-pellegrino-certain-midfield-spot-up-for-grabs-44059158",
+          "source": "OneFootball"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Contains \"vs\" — commonly a protected mark or event name.",
+        "Mainstream news coverage — event-driven, not a durable merch niche."
+      ]
+    },
+    {
+      "title": "cpfc",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Sat, 2 Jan 2027 09:00:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "How To Watch Crystal Palace vs Chelsea",
+          "url": "https://dave.sport/news/how-to-watch-crystal-palace-vs-chelsea/",
+          "source": "Dave.Sport"
+        },
+        {
+          "title": "Crystal Palace vs Chelsea pre-match breakdown and analysis: preview, H2H, form & stats",
+          "url": "https://m.dongqiudi.com/en/preview/54483881",
+          "source": "懂球帝"
+        },
+        {
+          "title": "Crystal Palace vs Chelsea Kick-off Time, TV Channel, Form, H2H & Injuries | Premier League",
+          "url": "https://m.dongqiudi.com/en/qa/match/54483881",
+          "source": "懂球帝"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Contains \"vs\" — commonly a protected mark or event name."
+      ]
+    },
+    {
+      "title": "brentford score",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Sat, 2 Jan 2027 08:50:00 -0800",
+      "geo": "GB",
+      "newsItems": [
+        {
+          "title": "Premier League: Liverpool squeeze past Coventry, Arsenal win, Palace draw 4-4 at Brentford",
+          "url": "https://www.bbc.co.uk/sport/football/live/cr62p8ldl0ypt",
+          "source": "BBC"
+        },
+        {
+          "title": "Brentford vs Crystal Palace: Premier League preview, team news, stats & head-to-head",
+          "url": "https://www.bbc.co.uk/sport/football/live/cwx22glmj04dt",
+          "source": "BBC"
+        },
+        {
+          "title": "Premier League: Palace lead Brentford, Arsenal and Liverpool in action",
+          "url": "https://www.bbc.com/sport/football/live/cr62p8ldl0ypt?page=3",
+          "source": "BBC"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.1,
+      "printable": false,
+      "reasons": [
+        "Contains \"vs\" — commonly a protected mark or event name.",
+        "Mainstream news coverage — event-driven, not a durable merch niche."
+      ]
+    },
+    {
+      "title": "denzel washington",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Sat, 2 Jan 2027 08:50:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "Denzel Washington’s Very R-Rated Thriller Remake Is Coming Back To Streaming Tomorrow",
+          "url": "https://screenrant.com/denzel-washington-the-taking-pelham-123-remake-netflix-streaming-release-date/",
+          "source": "ScreenRant"
+        },
+        {
+          "title": "Denzel Washington’s Speed Meets Heat by Top Gun Director Officially Returns to Netflix",
+          "url": "https://fandomwire.com/denzel-washington-the-taking-of-pelham-123-netflix-streaming/",
+          "source": "FandomWire"
+        },
+        {
+          "title": "The Taking of Pelham 123 Returns to Netflix in 2027",
+          "url": "https://peradaban.id/en/taking-pelham-123-netflix-return",
+          "source": "Peradaban.id"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "canada vs slovakia",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Sat, 2 Jan 2027 08:30:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "Maddox Schultz nearing Canadian WJC history",
+          "url": "https://toronto.citynews.ca/2027/01/01/maddox-schultz-canada-world-juniors-hockey/",
+          "source": "CityNews Toronto"
+        },
+        {
+          "title": "Schultz receiving lofty comparisons as 16-year-old looks to help Canada deliver in medal round at World Juniors",
+          "url": "https://www.tsn.ca/world-juniors/article/schultz-receiving-lofty-comparisons-as-16-year-old-looks-to-help-canada-deliver-in-medal-round-at-world-juniors/",
+          "source": "TSN"
+        },
+        {
+          "title": "Maddox Schultz promoted to Team Canada’s top power-play unit at World Juniors",
+          "url": "https://globalnews.ca/news/12212556/maddox-schultz-team-canada-power-play-unit/",
+          "source": "Global News"
+        }
+      ],
+      "trademarkRisk": "high",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Contains \"vs\" — commonly a protected mark or event name."
+      ]
+    },
+    {
+      "title": "avalanche",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Sat, 2 Jan 2027 08:30:00 -0800",
+      "geo": "CA",
+      "newsItems": [
+        {
+          "title": "Avalanche Death Toll Crosses 70 as Heavy Snow and Brutal Weather Conditions Strain Rescue Operations",
+          "url": "https://people.com/avalanche-death-toll-in-india-crosses-70-heavy-snow-and-brutal-weather-strain-rescues-12440095",
+          "source": "People.com"
+        },
+        {
+          "title": "Kashmir's locals become lifeline for tourists stranded in snowfall",
+          "url": "https://www.bbc.com/news/articles/c5x220xz21k4o",
+          "source": "BBC"
+        },
+        {
+          "title": "Rescuers brave freezing cold in third day of searching after Kashmir avalanches kill 72",
+          "url": "https://www.foxnews.com/world/rescuers-brave-freezing-cold-third-day-searching-after-kashmir-avalanches-kill-72",
+          "source": "Fox News"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights).",
+        "Mainstream news coverage — event-driven, not a durable merch niche.",
+        "Reads as news/current affairs (\"death\") rather than an aesthetic."
+      ]
+    },
+    {
+      "title": "liverpool f.c.",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Sat, 2 Jan 2027 08:40:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "What does Jeremie Frimpong offer Borussia Dortmund?",
+          "url": "https://bvbbuzz.com/what-does-jeremie-frimpong-offer-borussia-dortmund-01mb8zr4rshe",
+          "source": "BVB Buzz"
+        },
+        {
+          "title": "Liverpool reach decision on selling Jeremie Frimpong to Borussia Dortmund in January",
+          "url": "https://www.football365.com/news/liverpool-will-not-jeremie-frimpong-to-borussia-dortmund-in-january",
+          "source": "Football365"
+        },
+        {
+          "title": "Borussia Dortmund reportedly considering loan move for Liverpool's Jeremie Frimpong",
+          "url": "https://www.goal.com/en/news/an-explosive-rumour-could-a-former-leverkusen-player-join-borussia-dortmund-news-and-rumours/blt45a2a227b2e549b2",
+          "source": "Goal.com"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Short proper-noun query — likely a person or brand (likeness/name rights)."
+      ]
+    },
+    {
+      "title": "jack hinshelwood",
+      "traffic": 100,
+      "trafficLabel": "100+",
+      "pubDate": "Sat, 2 Jan 2027 06:20:00 -0800",
+      "geo": "AU",
+      "newsItems": [
+        {
+          "title": "Hinshelwood backed for England call-up by Hurzeler",
+          "url": "https://www.beinsports.com/en-us/soccer/premier-league/articles/hinshelwood-backed-for-england-call-up-by-hurzeler-2026-12-27",
+          "source": "beIN SPORTS"
+        },
+        {
+          "title": "'Beyond my wildest dreams!' - Fabian Hurzeler reveals Christmas quiz secret as top-three Brighton eye England call-up",
+          "url": "https://www.goal.com/en-us/news/fabian-hurzeler-jack-hinshelwood-brighton-top-three-fulham/blt6c3f62a967b21955",
+          "source": "Goal.com"
+        },
+        {
+          "title": "Pascal Gross hails Hinshelwood’s “unteachable” knack for scoring goals as Brighton beat Man United",
+          "url": "https://sports.yahoo.com/soccer/articles/pascal-gross-hails-hinshelwood-unteachable-144600634.html",
+          "source": "Yahoo Sports"
+        }
+      ],
+      "trademarkRisk": "medium",
+      "podRelevance": 0.25,
+      "printable": false,
+      "reasons": [
+        "Contains \"united\" — commonly a protected mark or event name."
+      ]
     }
   ],
   "youtube": [],
   "printfulBestsellers": [],
   "etsyNiches": [],
   "drawBrief": {
-    "generatedFor": "2027-01-01",
+    "generatedFor": "2027-01-02",
     "basis": "model-inferred",
     "disclaimer": "Model-inferred design direction, not demand data. Evergreen niches lead; trending searches only modulate them, because daily trending topics are mostly news and sport and rarely make sellable (or legally safe) merch.",
     "lead": {
-      "niche": "Cosy reading",
+      "niche": "Outdoors / van life",
       "motifs": [
-        "cat on a book stack",
-        "tea and paperback",
-        "library window light"
+        "retro park badge",
+        "mountain line art",
+        "camper silhouette"
       ],
       "suggestedProducts": [
+        "graphic tee",
         "mug",
-        "tote bag",
-        "graphic tee"
+        "sticker"
       ],
       "why": "Evergreen rotation.",
       "market": null
     },
     "support": {
-      "niche": "Goblincore / whimsy",
+      "niche": "Seasonal spooky",
       "motifs": [
-        "frog in a hat",
-        "snail and moss",
-        "toadstool ring"
+        "friendly ghost",
+        "vintage pumpkin label",
+        "black cat crescent"
       ],
       "market": null
     },
